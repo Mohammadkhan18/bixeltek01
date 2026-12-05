@@ -81,6 +81,8 @@ export const Whiteheader = () => {
                         { name: "Social Media Marketing", link: "/social-media-marketing-agency-hyderabad" },
                         { name: "Web Design and Development", link: "/web-design-services-hyderabad" },
                         { name: "Search Engine Optimisation", link: "/seo-agency-hyderabad" },
+                        { name: "Mobile App Development", link: "/india/hyderabad/mobile-app-development" },
+                        { name: "Meta Ads", link: "/india/hyderabad/meta-ads" },
                     ],
                 },
                 // {

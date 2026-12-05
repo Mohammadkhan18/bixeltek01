@@ -1,0 +1,30 @@
+/* Bixeltek city-service template tokens.
+   ASSUMPTION: derived from the purple SaaS hero reference. Swap these RGB triplets to match brand tokens. */
+:root {
+  --bx-primary: 103 14 247;       /* #670EF7 — Bixeltek homepage electric purple */
+  --bx-primary-deep: 88 8 216;    /* #5808D8 — deeper hover/gradient purple */
+  --bx-primary-soft: 240 232 255;
+  --bx-ink: 17 15 30;
+  --bx-night: 14 11 31;
+  --bx-muted: 104 100 128;
+  --bx-line: 228 224 245;
+  --bx-tint: 250 249 255;
+  --bx-pink: 244 140 200;
+}
+.bx-grid-bg {
+  background-image: linear-gradient(to right, rgb(var(--bx-primary) / .07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--bx-primary) / .07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+.bx-dot-bg { background-image: radial-gradient(rgb(var(--bx-primary) / .22) 1.2px, transparent 1.2px); background-size: 18px 18px; }
+.bx-noscroll::-webkit-scrollbar { display: none }
+
+.bx-city-page {
+  font-family: 'Poppins', sans-serif;
+}
+.bx-city-page h1,
+.bx-city-page h2,
+.bx-city-page h3,
+.bx-city-page h4 {
+  font-family: 'Inter', sans-serif;
+}
