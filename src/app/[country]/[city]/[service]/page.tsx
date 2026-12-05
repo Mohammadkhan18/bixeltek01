@@ -13,6 +13,7 @@ import {
   META_ADS_CITY_ROUTES,
   findMetaAdsCityRoute,
 } from "@/data/meta-ads-city/registry";
+import { Whiteheader } from "@/components/Whiteheader";
 
 interface RouteParams {
   country: string;
@@ -89,7 +90,7 @@ export default function DynamicCityServicePage({
   if (cityServiceEntry) {
     return (
       <>
-        <Header />
+        <Whiteheader />
         <CityServiceClientPage
           data={cityServiceEntry.data}
           template={cityServiceEntry.template}
@@ -104,7 +105,7 @@ export default function DynamicCityServicePage({
   if (metaAdsEntry) {
     return (
       <>
-        <Header />
+        <Whiteheader />
         <MetaAdsCityClientPage data={metaAdsEntry.data} />
         <Footer />
       </>
