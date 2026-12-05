@@ -1,11 +1,14 @@
 import type { Config } from "tailwindcss";
 
+const c = (v: string) => `rgb(var(${v}) / <alpha-value>)`;
+
 const config: Config = {
   content: [
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/sections/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/data/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/mobile-app-development/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {   
     container: {
@@ -60,6 +63,17 @@ const config: Config = {
         paper: { DEFAULT: "#FFFFFF", soft: "#F6F7F9", line: "#E4E7EC" },
         brand: { DEFAULT: "#2447F5", dark: "#1A35C4", tint: "#EDF0FF" },
         night: { DEFAULT: "#0A0F1E", card: "#111833", line: "#222B4D" },
+        bx: {
+          primary: c('--bx-primary'),
+          deep: c('--bx-primary-deep'),
+          soft: c('--bx-primary-soft'),
+          ink: c('--bx-ink'),
+          night: c('--bx-night'),
+          muted: c('--bx-muted'),
+          line: c('--bx-line'),
+          tint: c('--bx-tint'),
+          pink: c('--bx-pink'),
+        },
       },
       fontSize: {
         "display-xl": ["clamp(2.5rem, 5.4vw, 4.5rem)", { lineHeight: "1.04", letterSpacing: "-0.03em" }],
@@ -78,10 +92,15 @@ const config: Config = {
             transform: 'rotate(-360deg)',
           },
         },
+        marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
+        floaty: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+        pulseRing: { '0%': { transform: 'scale(.8)', opacity: '.6' }, '100%': { transform: 'scale(2.2)', opacity: '0' } },
       },
       animation:{
         'border-spin': 'border-spin 7s linear infinite',
-        // 'spin-slow': 'spin 4s linear infinite',
+        marquee: 'marquee 40s linear infinite',
+        floaty: 'floaty 6s ease-in-out infinite',
+        pulseRing: 'pulseRing 2.4s ease-out infinite',
       }
     },
   },

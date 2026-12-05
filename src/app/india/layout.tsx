@@ -1,7 +1,5 @@
 import React, { ReactNode } from 'react';
 import { Metadata } from 'next';
-import { Header } from '@/sections/Header';
-import { Footer } from '@/sections/Footer';
 
 export const metadata: Metadata = {
   title: 'Digital Marketing Agency in India | SEO, Google Ads & Web Design – Bixeltek',
@@ -159,9 +157,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Header />
-      <main className="min-h-screen overflow-hidden -mt-[128px]">{children}</main>
-      <Footer />
+      {children}
     </>
   );
 };

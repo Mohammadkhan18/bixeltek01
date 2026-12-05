@@ -32,6 +32,8 @@ import WhyChooseUs from "@/components/India/WhyChooseUs";
 import { Testimonials } from "@/components/India/Testimonials";
 import { LeadsForm } from "@/components/India/LeadForms";
 import FaqsSection from "@/components/India/Faqs";
+import { Header } from "@/sections/Header";
+import { Footer } from "@/sections/Footer";
 
 const stats = [
   { value: "700M+", label: "Indian Internet Users" },
@@ -288,25 +290,31 @@ const painPoints = [
 export default function IndiaHubPage() {
  
   return (
-    <div className="bg-[#080808] text-white min-h-screen overflow-x-hidden">
-      <div
-        className="fixed inset-0 pointer-events-none z-0"
-        style={{
-          backgroundImage: `linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px)`,
-          backgroundSize: "80px 80px",
-        }}
-      />
+    <>
+      <Header />
+      <main className="min-h-screen overflow-hidden -mt-[128px]">
+        <div className="bg-[#080808] text-white min-h-screen overflow-x-hidden">
+          <div
+            className="fixed inset-0 pointer-events-none z-0"
+            style={{
+              backgroundImage: `linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px)`,
+              backgroundSize: "80px 80px",
+            }}
+          />
 
-      <IndiaHero stats={stats} heroBg={heroBg} />
-      <WhyItMatters/>
-      <PainPoints painPoints={painPoints}/>
-      <Services services={services} />  
-      <Cities cities={cities} />
-      <Industries industries={industries} />
-      <WhyChooseUs trustPillars={trustPillars} />
-      <Testimonials testimonials={testimonials} />
-      <LeadsForm/>
-      <FaqsSection faqs={faqs} />
-    </div>
+          <IndiaHero stats={stats} heroBg={heroBg} />
+          <WhyItMatters/>
+          <PainPoints painPoints={painPoints}/>
+          <Services services={services} />  
+          <Cities cities={cities} />
+          <Industries industries={industries} />
+          <WhyChooseUs trustPillars={trustPillars} />
+          <Testimonials testimonials={testimonials} />
+          <LeadsForm/>
+          <FaqsSection faqs={faqs} />
+        </div>
+      </main>
+      <Footer />
+    </>
   );
 }
