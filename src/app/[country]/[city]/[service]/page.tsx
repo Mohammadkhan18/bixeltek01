@@ -1,8 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Whiteheader } from "@/components/Whiteheader";
-import { Header } from "@/components/navbar/Header";
+import { Header } from "@/sections/Header";
 import { Footer } from "@/sections/Footer";
 import CityServiceClientPage from "@/mobile-app-development/CityServiceClientPage";
 import {
@@ -90,7 +89,7 @@ export default function DynamicCityServicePage({
   if (cityServiceEntry) {
     return (
       <>
-        <Whiteheader />
+        <Header />
         <CityServiceClientPage
           data={cityServiceEntry.data}
           template={cityServiceEntry.template}
