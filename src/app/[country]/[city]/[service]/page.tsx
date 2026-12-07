@@ -13,6 +13,11 @@ import {
   META_ADS_CITY_ROUTES,
   findMetaAdsCityRoute,
 } from "@/data/meta-ads-city/registry";
+import EcommerceCityClientPage from "@/ecommerce-development/EcommerceCityClientPage";
+import {
+  ECOMMERCE_CITY_ROUTES,
+  findEcommerceCityRoute,
+} from "@/ecommerce-development/data/registry";
 import { Whiteheader } from "@/components/Whiteheader";
 
 interface RouteParams {
@@ -29,6 +34,11 @@ export function generateStaticParams(): RouteParams[] {
       service,
     })),
     ...META_ADS_CITY_ROUTES.map(({ country, city, service }) => ({
+      country,
+      city,
+      service,
+    })),
+    ...ECOMMERCE_CITY_ROUTES.map(({ country, city, service }) => ({
       country,
       city,
       service,
@@ -76,6 +86,23 @@ export function generateMetadata({
     };
   }
 
+  const ecommerceEntry = findEcommerceCityRoute(country, city, service);
+  if (ecommerceEntry) {
+    const { data } = ecommerceEntry;
+    return {
+      title: data.seo.title,
+      description: data.seo.description,
+      alternates: {
+        canonical: data.seo.url,
+      },
+      openGraph: {
+        title: data.seo.title,
+        description: data.seo.description,
+        url: data.seo.url,
+      },
+    };
+  }
+
   return {};
 }
 
@@ -107,6 +134,18 @@ export default function DynamicCityServicePage({
       <>
         <Whiteheader />
         <MetaAdsCityClientPage data={metaAdsEntry.data} />
+        <Footer />
+      </>
+    );
+  }
+
+  const ecommerceEntry = findEcommerceCityRoute(country, city, service);
+
+  if (ecommerceEntry) {
+    return (
+      <>
+        <Whiteheader />
+        <EcommerceCityClientPage data={ecommerceEntry.data} />
         <Footer />
       </>
     );

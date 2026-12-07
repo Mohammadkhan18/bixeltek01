@@ -11,6 +11,15 @@
   --bx-tint: 250 249 255;
   --bx-pink: 244 140 200;
 }
+
+.bx-city-page [data-sa-green="true"] {
+  --bx-primary: 0 122 61;         /* #007A3D — Saudi green */
+  --bx-primary-deep: 0 92 46;     /* #005C2E — deeper Saudi green */
+  --bx-primary-soft: 232 248 239; /* #E8F8EF — soft mint tint */
+  --bx-line: 214 238 224;         /* #D6EEE0 — subtle green border */
+  --bx-tint: 247 252 249;         /* #F7FCF9 — subtle green section tint */
+  --bx-pink: 52 211 153;          /* #34D399 — emerald accent */
+}
 .bx-grid-bg {
   background-image: linear-gradient(to right, rgb(var(--bx-primary) / .07) 1px, transparent 1px),
     linear-gradient(to bottom, rgb(var(--bx-primary) / .07) 1px, transparent 1px);

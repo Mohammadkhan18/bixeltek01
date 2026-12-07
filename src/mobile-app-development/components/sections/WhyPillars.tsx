@@ -129,11 +129,11 @@ function /*  */PhoneMockup({
               {/* Center City Pin */}
               <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center">
                 <span className="absolute inset-0 -m-2 animate-ping rounded-full bg-bx-primary/20 [animation-duration:3s]" />
-                <span className="relative grid h-13 w-13 place-items-center rounded-full bg-gradient-to-br from-bx-primary to-bx-deep text-white shadow-md shadow-bx-primary/30">
-                  <span>
-                    <MapPin size={12} className="mx-auto" />
-                    <b className="block text-[8.5px] tracking-tight">{d.city}</b>
-                  </span>
+                <span className="relative inline-flex min-w-[3.5rem] flex-col items-center justify-center rounded-full bg-gradient-to-br from-bx-primary to-bx-deep px-3.5 py-2 text-white shadow-md shadow-bx-primary/30">
+                  <MapPin size={12} className="mx-auto" />
+                  <b className="mt-0.5 block whitespace-nowrap text-[8.5px] leading-none tracking-tight">
+                    {d.city}
+                  </b>
                 </span>
               </div>
 
@@ -250,8 +250,9 @@ export default function WhyPillars({ data }: { data: WhyData }) {
                 {data.title}
               </h2>
 
-              <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-white/85 lg:mx-0">
-                {data.pillars[activePillar]?.body ??
+              <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/85 lg:mx-0 lg:max-w-none lg:text-lg">
+                {data.intro ??
+                  data.pillars[activePillar]?.body ??
                   'We architect mobile apps alongside the APIs, admin tools, and web journeys your business already runs on.'}
               </p>
 
@@ -262,48 +263,12 @@ export default function WhyPillars({ data }: { data: WhyData }) {
           </div>
         </div>
 
-        {/* Bottom 4-Pillar Grid (with extra top margin to clear the protruding phone bottom) */}
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:mt-32 lg:grid-cols-4 lg:gap-7">
-          {data.pillars.map((p, i) => {
-            const active = activePillar === i
-            return (
-              <Reveal key={p.lead} delay={i * 0.07}>
-                <button
-                  type="button"
-                  onClick={() => setActivePillar(i)}
-                  className={cx(
-                    'h-full w-full rounded-3xl border p-6 text-left transition duration-300',
-                    active
-                      ? '-translate-y-1 border-bx-primary bg-white shadow-[0_24px_50px_-28px_rgb(var(--bx-primary)/0.55)]'
-                      : 'border-bx-line bg-white/85 hover:-translate-y-1 hover:border-bx-primary/40 hover:bg-white'
-                  )}
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="font-mono text-sm font-bold text-bx-primary">
-                      0{i + 1}
-                    </span>
-                    {active && (
-                      <span className="h-2 w-2 rounded-full bg-bx-primary" />
-                    )}
-                  </div>
-                  <h3 className="mt-3 text-lg font-bold leading-snug text-bx-ink">
-                    {p.lead}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-bx-muted">
-                    {p.body}
-                  </p>
-                </button>
-              </Reveal>
-            )
-          })}
-        </div>
-
         {/* Locality Footer Note */}
-        <Reveal className="mt-6 text-center text-xs text-bx-muted">
+        <Reveal className="mt-10 text-center text-xs text-bx-muted lg:mt-44">
           Serving teams across {data.localities.areas.join(', ')} —{' '}
-          {/* <TextLink href={data.localities.link.href}>
+          <TextLink href={data.localities.link.href}>
             explore {data.localities.link.label}
-          </TextLink> */}
+          </TextLink>
           .
         </Reveal>
       </div>

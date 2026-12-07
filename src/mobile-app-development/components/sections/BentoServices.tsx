@@ -5,12 +5,13 @@ import { Button, Reveal, Section, SectionHeading, TextLink, cx } from '../ui/pri
 
 /* ---------- Tile styling: one colour per tile, heading/body tuned to the fill ---------- */
 const TILES = [
-  { bg: 'bg-[rgb(var(--bx-primary)/.22)]', head: 'text-bx-deep', body: 'text-bx-deep/75', span: 'md:col-span-2 lg:col-span-4 lg:row-span-2', wide: false },
-  { bg: 'bg-[#F6A6C1]', head: 'text-[#6E1442]', body: 'text-[#6E1442]/75', span: 'md:col-span-2 lg:col-span-8', wide: true },
-  { bg: 'bg-[#CFE3A8]', head: 'text-[#2C5A1B]', body: 'text-[#2C5A1B]/75', span: 'lg:col-span-4', wide: false },
-  { bg: 'bg-[#FFE28A]', head: 'text-[#5E4500]', body: 'text-[#5E4500]/75', span: 'lg:col-span-4', wide: false },
-  { bg: 'bg-[#F7B07C]', head: 'text-[#702A0B]', body: 'text-[#702A0B]/75', span: 'md:col-span-2 lg:col-span-8', wide: true },
-  { bg: 'bg-[#B8CBDD]', head: 'text-[#1C3A58]', body: 'text-[#1C3A58]/75', span: 'md:col-span-2 lg:col-span-4', wide: false },
+  { bg: 'bg-[rgb(var(--bx-primary)/.22)]', head: 'text-bx-deep', body: 'text-bx-deep/75' },
+  { bg: 'bg-[#F6A6C1]', head: 'text-[#6E1442]', body: 'text-[#6E1442]/75' },
+  { bg: 'bg-[#CFE3A8]', head: 'text-[#2C5A1B]', body: 'text-[#2C5A1B]/75' },
+  { bg: 'bg-[#FFE28A]', head: 'text-[#5E4500]', body: 'text-[#5E4500]/75' },
+  { bg: 'bg-[#F7B07C]', head: 'text-[#702A0B]', body: 'text-[#702A0B]/75' },
+  { bg: 'bg-[#B8CBDD]', head: 'text-[#1C3A58]', body: 'text-[#1C3A58]/75' },
+  { bg: 'bg-[#E3D9F7]', head: 'text-[#31157A]', body: 'text-[#31157A]/80' },
 ]
 
 /* ---------- Visuals: small product mockups, cropped by the tile edge ---------- */
@@ -18,7 +19,7 @@ function Visual({ item }: { item: ServiceItem }) {
   switch (item.visual) {
     case 'roles':
       return (
-        <div className="relative mx-auto w-full max-w-[19rem] lg:mt-auto">
+        <div className="relative mx-auto mt-auto w-full max-w-[19rem]">
           <div className="-rotate-3 rounded-2xl bg-white p-4 shadow-xl shadow-black/10">
             <p className="text-xs font-semibold text-bx-ink">Who uses the app</p>
             {[
@@ -46,7 +47,7 @@ function Visual({ item }: { item: ServiceItem }) {
       )
     case 'wireframe':
       return (
-        <div className="relative flex min-h-[13rem] items-end justify-center gap-3 lg:-mb-14 lg:min-h-0 lg:flex-1 lg:justify-end">
+        <div className="relative -mb-14 flex flex-1 items-end justify-center gap-3">
           {[-6, 0, 6].map((deg, k) => (
             <div key={k} className="w-24 shrink-0 rounded-[1.4rem] bg-white p-2 shadow-xl shadow-black/10 md:w-28" style={{ transform: `rotate(${deg}deg) translateY(${k === 1 ? -14 : 8}px)` }}>
               <div className="h-14 rounded-xl bg-[#FBD3E1]" />
@@ -58,7 +59,7 @@ function Visual({ item }: { item: ServiceItem }) {
               <div className="mt-3 h-6 rounded-full bg-bx-ink" />
             </div>
           ))}
-          <span className="absolute right-2 top-0 hidden rounded-full bg-white px-3 py-1.5 text-xs font-semibold text-[#6E1442] shadow-lg lg:block">Approved before coding</span>
+          <span className="absolute right-2 top-0 rounded-full bg-white px-3 py-1.5 text-xs font-semibold text-[#6E1442] shadow-lg lg:block">Approved before coding</span>
         </div>
       )
     case 'platforms':
@@ -96,7 +97,7 @@ function Visual({ item }: { item: ServiceItem }) {
       const tilt = [-4, 3, -2, 5, -3, 2, -5]
       const dot = ['#F6A6C1', '#CFE3A8', '#FFE28A', '#B8CBDD', '#CDBDEF', '#F7B07C', '#9ED8D0']
       return (
-        <div className="flex flex-wrap content-center justify-center gap-3 lg:flex-1 lg:justify-end">
+        <div className="flex flex-1 flex-wrap content-center justify-center gap-3">
           {item.chips?.map((c, k) => (
             <span key={c} className="flex items-center gap-2.5 rounded-2xl bg-white px-4 py-3 text-sm font-semibold text-bx-ink shadow-lg shadow-black/10" style={{ transform: `rotate(${tilt[k % 7]}deg)` }}>
               <span className="h-3 w-3 rounded-md" style={{ background: dot[k % 7] }} />{c}
@@ -115,6 +116,16 @@ function Visual({ item }: { item: ServiceItem }) {
           ))}
         </div>
       )
+    case 'support':
+      return (
+        <div className="flex flex-1 flex-wrap content-center justify-center gap-3">
+          {['Bug fixes', 'OS updates', 'Performance tuning', 'New features'].map((s) => (
+            <span key={s} className="flex items-center gap-2 rounded-2xl bg-white px-4 py-3 text-sm font-semibold text-bx-ink shadow-lg shadow-black/10">
+              <Check size={14} className="text-emerald-500" />{s}
+            </span>
+          ))}
+        </div>
+      )
   }
 }
 
@@ -123,18 +134,17 @@ export default function BentoServices({ data }: { data: ServicesData }) {
     <Section id="services">
       <SectionHeading eyebrow={data.eyebrow} title={data.title} intro={data.intro} />
 
-      {/* Breaks out of the Section container so the grid is 90% of the viewport */}
-      <div className="relative left-1/2 mt-14 grid w-[min(90vw,1440px)] -translate-x-1/2 gap-4 md:grid-cols-2 lg:grid-cols-12">
+      {/* Breaks out of the Section container so the grid is 90% of the viewport.
+          Uniform cards: 1 column on mobile, 2 on tablet, 3 on desktop (2 rows of 3). */}
+      <div className="relative left-1/2 mt-14 grid w-[min(90vw,1440px)] -translate-x-1/2 gap-4 md:grid-cols-2 lg:grid-cols-3">
         {data.items.map((it, i) => {
           const t = TILES[i % TILES.length]
           return (
-            <Reveal key={it.title} className={t.span}>
-              <article className={cx('relative flex h-full min-h-[20rem] flex-col overflow-hidden rounded-[2rem] p-7 md:p-9', t.bg, t.wide && 'lg:flex-row lg:items-stretch lg:gap-10')}>
-                <div className={cx(t.wide && 'lg:w-2/5 lg:shrink-0')}>
-                  <h3 className={cx('font-serif text-3xl font-bold tracking-tight', t.head)}>{it.title}</h3>
-                  <p className={cx('mt-3 max-w-sm text-[15px] leading-relaxed', t.body)}>{it.body}</p>
-                </div>
-                <div className={cx('mt-8 flex flex-1 flex-col', t.wide && 'lg:mt-0')}>
+            <Reveal key={it.title} delay={(i % 3) * 0.05}>
+              <article className={cx('relative flex h-[26rem] flex-col overflow-hidden rounded-[2rem] p-7 md:p-9', t.bg)}>
+                <h3 className={cx('font-serif text-3xl font-bold tracking-tight', t.head)}>{it.title}</h3>
+                <p className={cx('mt-3 max-w-sm text-[15px] leading-relaxed', t.body)}>{it.body}</p>
+                <div className="mt-6 flex min-h-0 flex-1 flex-col">
                   <Visual item={it} />
                 </div>
               </article>
@@ -142,6 +152,13 @@ export default function BentoServices({ data }: { data: ServicesData }) {
           )
         })}
       </div>
+
+      {/* {(data.scopeNote || data.cta) && (
+        <Reveal className="relative left-1/2 mt-8 flex w-[min(90vw,1440px)] -translate-x-1/2 flex-col items-start justify-between gap-4 rounded-2xl border border-bx-line bg-bx-tint px-6 py-5 sm:flex-row sm:items-center">
+          {data.scopeNote && <p className="max-w-3xl text-sm text-bx-muted">{data.scopeNote}</p>}
+          {data.cta && <Button cta={data.cta} />}
+        </Reveal>
+      )} */}
     </Section>
   )
 }

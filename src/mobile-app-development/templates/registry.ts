@@ -4,8 +4,9 @@
  * Adding a new template = adding an entry here. Adding a new section = one component + one case in CityServicePage.
  */
 export type SectionKey =
-  | 'hero' | 'trust' | 'appTypes' | 'decision' | 'services' | 'route' | 'timing' | 'process' | 'launch'
-  | 'why' | 'proof' | 'connected' | 'faq' | 'finalCta'
+  | 'hero' | 'trust' | 'projectRisks' | 'appFit' | 'appTypes' | 'decision'
+  | 'services' | 'route' | 'engagement' | 'partnerChecklist' | 'timing'
+  | 'process' | 'costTimeline' | 'launch' | 'why' | 'proof' | 'connected' | 'faq' | 'finalCta'
   | 'slot:logos' | 'slot:techStack' | 'slot:industries'
 
 export interface Template { id: string; label: string; order: SectionKey[] }
@@ -14,7 +15,12 @@ export const TEMPLATES: Record<string, Template> = {
   /** Decision-heavy services (apps, software, platforms): the full flow. */
   'consult-build': {
     id: 'consult-build', label: 'Consult + Build (full)',
-    order: ['hero', 'trust', 'slot:logos', 'appTypes', 'services', 'why', 'route', 'timing', 'slot:techStack', 'process', 'launch', 'proof', 'connected', 'faq', 'finalCta'],
+    order: ['hero', 'slot:logos', 'appTypes', 'why', 'services', 'route', 'timing', 'slot:techStack', 'process', 'launch', 'proof', 'connected', 'faq', 'finalCta'],
+  },
+  /** Bangalore mobile app page: problem-led + situation-led + engagement + partner checklist + cost/timeline. */
+  'bangalore-consult': {
+    id: 'bangalore-consult', label: 'Bangalore Consult + Build',
+    order: ['hero', 'trust', 'slot:logos', 'projectRisks', 'appFit', 'services', 'route', 'engagement', 'partnerChecklist', 'process', 'costTimeline', 'proof', 'connected', 'faq', 'finalCta'],
   },
   /** Lean variant for simpler services (e.g. city SEO / ads pages): fewer steps, proof earlier. */
   'lean-growth': {

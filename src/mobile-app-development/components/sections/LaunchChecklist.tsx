@@ -1,6 +1,7 @@
 'use client'
 
 import { ArrowRight, Check, TriangleAlert } from 'lucide-react'
+import { SiApple, SiGoogleplay } from 'react-icons/si'
 import type { LaunchData } from '../../data/types'
 import { ICONS } from '../../lib/icons'
 import { Reveal, SectionHeading, cx } from '../ui/primitives'
@@ -18,6 +19,12 @@ function Card({
 }) {
   const Icon = ICONS[it.icon]
   const stepNum = String(index + 1).padStart(2, '0')
+  const iconClass = featured ? 'text-white' : 'text-bx-primary'
+  const renderTagIcon = () => {
+    if (it.icon === 'apple') return <SiApple size={14} className={iconClass} />
+    if (it.icon === 'play') return <SiGoogleplay size={13} className={iconClass} />
+    return <Icon size={14} className={iconClass} />
+  }
 
   return (
     <article
@@ -44,7 +51,7 @@ function Card({
                 : 'border-bx-line bg-white text-bx-deep'
             )}
           >
-            <Icon size={14} className={featured ? 'text-white' : 'text-bx-primary'} />
+            {renderTagIcon()}
             {it.tag}
           </span>
 

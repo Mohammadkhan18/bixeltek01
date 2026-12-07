@@ -1,5 +1,9 @@
 import type { PageData } from "./types";
 import hyderabadMobileAppData from "./hyderabad-mobile-app.data";
+import bangaloreMobileAppData from "./bangalore-mobile-app.data";
+import riyadhMobileAppData from "./riyadh-mobile-app-development.data";
+import dammamMobileAppData from "./dammam-mobile-app-development.data";
+import khobarMobileAppData from "./khobar-mobile-app-development.data";
 
 export interface CityServiceRouteEntry {
   country: string;
@@ -16,6 +20,41 @@ export const CITY_SERVICE_ROUTES: CityServiceRouteEntry[] = [
     service: "mobile-app-development",
     template: "consult-build",
     data: hyderabadMobileAppData,
+  },
+  {
+    country: "india",
+    city: "bangalore",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: bangaloreMobileAppData,
+  },
+  {
+    country: "india",
+    city: "banglore",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: bangaloreMobileAppData,
+  },
+  {
+    country: "saudi-arabia",
+    city: "riyadh",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: riyadhMobileAppData,
+  },
+  {
+    country: "saudi-arabia",
+    city: "dammam",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: dammamMobileAppData,
+  },
+  {
+    country: "saudi-arabia",
+    city: "khobar",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: khobarMobileAppData,
   },
 ];
 

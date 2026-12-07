@@ -12,6 +12,8 @@ interface GrowthAuditModalProps {
 }
 
 const SERVICE_OPTIONS = [
+  'Mobile App Development',
+  'Meta Ads',
   'Google Ads and PPC',
   'Search Engine Optimization',
   'Social Media Management',
