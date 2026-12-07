@@ -8,12 +8,17 @@ import './theme.css'
 
 import Hero from './components/sections/Hero'
 import TrustBar from './components/sections/TrustBar'
+import ProjectRisks from './components/sections/ProjectRisks'
+import AppFitSection from './components/sections/AppFitSection'
 import AppTypesShowcase from './components/sections/AppTypesShowcase'
 import DecisionSplit from './components/sections/DecisionSplit'
 import BentoServices from './components/sections/BentoServices'
 import RouteSelector from './components/sections/RouteSelector'
+import EngagementModels from './components/sections/EngagementModels'
+import PartnerChecklist from './components/sections/PartnerChecklist'
 import StackedTriggers from './components/sections/StackedTriggers'
 import ProcessTimeline from './components/sections/ProcessTimeline'
+import CostTimelineSection from './components/sections/CostTimelineSection'
 import LaunchChecklist from './components/sections/LaunchChecklist'
 import WhyPillars from './components/sections/WhyPillars'
 import ProofWall from './components/sections/ProofWall'
@@ -43,14 +48,20 @@ export default function CityServicePage({ data, template = DEFAULT_TEMPLATE, onB
     if (slots[k]) return slots[k]
     switch (k) {
       case 'hero': return <Hero data={data.hero} breadcrumb={data.breadcrumb} />
+      case 'trust': return data.trust ? <TrustBar data={data.trust} /> : null
+      case 'projectRisks': return data.projectRisks ? <ProjectRisks data={data.projectRisks} /> : null
+      case 'appFit': return data.appFit ? <AppFitSection data={data.appFit} /> : null
       case 'appTypes': return data.appTypes ? <AppTypesShowcase data={data.appTypes} /> : null
       case 'decision': return data.decision ? <DecisionSplit data={data.decision} /> : null
       case 'services': return <BentoServices data={data.services} />
       case 'route': return <RouteSelector data={data.route} />
-      case 'timing': return <StackedTriggers data={data.timing} />
+      case 'engagement': return data.engagement ? <EngagementModels data={data.engagement} /> : null
+      case 'partnerChecklist': return data.partnerChecklist ? <PartnerChecklist data={data.partnerChecklist} /> : null
+      case 'timing': return data.timing ? <StackedTriggers data={data.timing} /> : null
       case 'process': return <ProcessTimeline data={data.process} />
-      case 'launch': return <LaunchChecklist data={data.launch} />
-      case 'why': return <WhyPillars data={data.why} />
+      case 'costTimeline': return data.costTimeline ? <CostTimelineSection data={data.costTimeline} /> : null
+      case 'launch': return data.launch ? <LaunchChecklist data={data.launch} /> : null
+      case 'why': return data.why ? <WhyPillars data={data.why} /> : null
       case 'proof': return <ProofWall data={data.proof} />
       case 'connected': return <ConnectedRail data={data.connected} />
       case 'faq': return <FaqSplit data={data.faq} />
@@ -59,11 +70,21 @@ export default function CityServicePage({ data, template = DEFAULT_TEMPLATE, onB
     }
   }
 
+  const isSaudi = data.service.country === 'SA'
+  const greenSections = new Set<SectionKey>(['hero', 'why', 'launch'])
+
   return (
     <PageCtx.Provider value={ctx}>
       {schema.map((s, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />)}
       <main className="bx-city-page bg-white font-poppins text-bx-ink antialiased">
-        {t.order.map((k) => <div key={k}>{render(k)}</div>)}
+        {t.order.map((k) => (
+          <div
+            key={k}
+            data-sa-green={isSaudi && greenSections.has(k) ? 'true' : undefined}
+          >
+            {render(k)}
+          </div>
+        ))}
       </main>
     </PageCtx.Provider>
   )

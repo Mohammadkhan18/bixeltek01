@@ -2,14 +2,15 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { MousePointer2, ChevronRight } from 'lucide-react'
-import { SiAndroid, SiApple, SiFlutter, SiReact } from 'react-icons/si'
+import { SiApple, SiFlutter, SiReact } from 'react-icons/si'
+import { DiAndroid } from "react-icons/di";
 import type { HeroData } from '../../data/types'
 import { ICONS } from '../../lib/icons'
 import { Button, EyebrowPill, GlowBlob, PlaceholderTag, cx } from '../ui/primitives'
 
 function chipIcon(label: string) {
   const k = label.toLowerCase()
-  if (k.includes('android')) return <SiAndroid className="h-[18px] w-[18px] shrink-0" />
+  if (k.includes('android')) return <DiAndroid className="h-[18px] w-[18px] shrink-0" />
   if (k.includes('ios') || k.includes('apple')) return <SiApple className="h-[18px] w-[18px] shrink-0" />
   if (k.includes('flutter')) return <SiFlutter className="h-4 w-4 shrink-0" />
   if (k.includes('react')) return <SiReact className="h-[18px] w-[18px] shrink-0" />

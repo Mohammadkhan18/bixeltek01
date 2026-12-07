@@ -9,6 +9,7 @@ const config: Config = {
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/data/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/mobile-app-development/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/ecommerce-development/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {   
     container: {

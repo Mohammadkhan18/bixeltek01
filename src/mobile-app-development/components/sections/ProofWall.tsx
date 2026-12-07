@@ -148,11 +148,13 @@ export default function ProofWall({ data }: { data: ProofData }) {
         </Reveal>
 
         {/* Testimonials Marquee */}
-        <div className="relative mt-12 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
-          <div className={cx('flex w-max gap-5 py-2 hover:[animation-play-state:paused] motion-safe:animate-marquee')}>
-            {loop.map((t, i) => <TCard key={i} t={t} />)}
+        {data.testimonials.length > 0 && (
+          <div className="relative mt-12 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+            <div className={cx('flex w-max gap-5 py-2 hover:[animation-play-state:paused] motion-safe:animate-marquee')}>
+              {loop.map((t, i) => <TCard key={i} t={t} />)}
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </section>
   )

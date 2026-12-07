@@ -2,7 +2,9 @@ import {
   Compass, LayoutTemplate, Smartphone, Server, Plug, Rocket, Repeat, Users, ShoppingCart, RefreshCw, FlaskConical,
   Globe, Search, Megaphone, Workflow, Apple, Play, ShieldCheck, Layers, Code2, MapPin, Phone, Mail, MessageCircle,
   Check, Star, Award, Clock, Lock, Sparkles, LayoutGrid, ShoppingBag, CalendarCheck, Truck, BriefcaseBusiness,
-  GraduationCap, Store, type LucideIcon,
+  GraduationCap, Store, AlertCircle, Target, MonitorSmartphone, Network, LifeBuoy, Handshake, ClipboardCheck, Palette,
+  FileCheck, WifiOff, Utensils, Percent, Building2,
+  type LucideIcon,
 } from 'lucide-react'
 import type { IconName } from '../data/types'
 
@@ -14,4 +16,8 @@ export const ICONS: Record<IconName, LucideIcon> = {
   star: Star, award: Award, clock: Clock, lock: Lock, sparkles: Sparkles,
   'grid-2x2': LayoutGrid, 'shopping-bag': ShoppingBag, 'calendar-check': CalendarCheck, truck: Truck,
   'briefcase-business': BriefcaseBusiness, 'graduation-cap': GraduationCap, store: Store,
+  'alert-circle': AlertCircle, target: Target, 'flask-conical': FlaskConical, 'monitor-smartphone': MonitorSmartphone,
+  network: Network, 'life-buoy': LifeBuoy, handshake: Handshake, 'code-2': Code2, 'refresh-cw': RefreshCw,
+  'clipboard-check': ClipboardCheck, palette: Palette, 'message-circle': MessageCircle,
+  'file-check': FileCheck, 'wifi-off': WifiOff, utensils: Utensils, percent: Percent, 'building-2': Building2,
 }
