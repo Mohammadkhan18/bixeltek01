@@ -11,8 +11,8 @@ export const Footer = () => {
       <div className="mx-auto max-w-[97%] px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 min-[690px]:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-6 xl:gap-8 pt-14 pb-10 max-w-xs min-[690px]:max-w-3xl lg:max-w-full mx-auto">
           <div className="col-span-full mb-10 lg:col-span-1  lg:mb-0">
-            <Image src='/BIXELTEKLOGO.png' alt="logo" width={100}
-              height={100} className="w-auto h-12 object-cover"/>
+            <Image src='/BIXELTEKLOGO.png' alt="logo" width={180}
+              height={48} className="h-auto max-h-12 w-auto max-w-full object-contain object-left"/>
 
             <p className="py-5 text-gray-100 lg:max-w-xs text-left">Trusted by brands. Certified by Google. Focused on ROI.</p>
             {/* <div className="text-sm text-white mb-4">
