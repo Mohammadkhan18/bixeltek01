@@ -335,9 +335,11 @@ export default function ContactFromNew() {
                         <div className="absolute left-0 z-10 mt-2 w-full origin-top rounded-md bg-white border border-gray-300 shadow-lg ring-1 ring-black ring-opacity-5">
                             {[
                                 "Google Ads and PPC",
+                                "Meta Ads",
                                 "Search Engine Optimization",
                                 "Social Media Management",
                                 "Web Design and Development",
+                                "Mobile App Development",
                                 "E-commerce Solutions",
                                 "Content Marketing",
                                 "Graphic Designing and Branding",
