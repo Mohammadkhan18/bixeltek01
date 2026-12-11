@@ -50,8 +50,9 @@ export const locationRegions: LocationRegion[] = [
     icon: <HiOutlineGlobeAlt size={18} />,
     cities: [
       { name: "UAE", link: "/uae" },
-      { name: "United States", link: "/united-states" },
-      { name: "United Kingdom & Ireland", link: "/uk" },
+      { name: "United States", link: "/usa" },
+      { name: "United Kingdom", link: "/uk" },
+      { name: "Ireland", link: "/ireland" },
     ],
     viewAllLabel: "View All Locations",
     viewAllLink: "/locations",
