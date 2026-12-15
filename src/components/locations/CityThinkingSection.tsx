@@ -117,7 +117,7 @@ export default function CityThinkingSection({
               </span>
             </div>
 
-            <h2 className="mt-5 font-inter text-3xl font-extrabold leading-[1.1] tracking-tight text-[#08080C] sm:text-4xl lg:text-[44px]">
+            <h2 className="mt-5 font-inter text-3xl font-extrabold leading-[1.06] tracking-tight text-[#08080C] sm:text-4xl lg:text-[44px]">
               {thinking.heading}
             </h2>
 

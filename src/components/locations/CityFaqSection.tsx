@@ -34,7 +34,7 @@ export default function CityFaqSection({ faq }: CityFaqSectionProps) {
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#670EF7]/20 bg-[#F3EEFF] px-3.5 py-1.5 font-poppins text-xs font-semibold uppercase tracking-wider text-[#670EF7]">
             {faq.eyebrow}
           </div>
-          <h2 className="font-inter text-3xl font-bold tracking-tight text-[#08080C] md:text-4xl lg:text-5xl">
+          <h2 className="font-inter text-3xl font-bold leading-[1.06] tracking-tight text-[#08080C] md:text-4xl lg:text-5xl">
             {faq.heading}
           </h2>
         </div>

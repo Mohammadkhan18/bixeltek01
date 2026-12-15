@@ -126,7 +126,7 @@ export default function CityIndustriesSection({
             </span>
           </div>
 
-          <h2 className="mb-4 font-inter text-2xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h2 className="mb-4 font-inter text-2xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-4xl lg:text-5xl">
             {industries.heading}
           </h2>
 

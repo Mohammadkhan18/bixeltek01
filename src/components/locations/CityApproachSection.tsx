@@ -82,7 +82,7 @@ export default function CityApproachSection({
           >
             {approach.eyebrow}
           </span>
-          <h2 className="font-inter text-3xl font-extrabold tracking-tight text-[#08080C] sm:text-4xl md:text-5xl">
+          <h2 className="font-inter text-3xl font-extrabold leading-[1.06] tracking-tight text-[#08080C] sm:text-4xl md:text-5xl">
             {approach.heading}
           </h2>
           <p className="mx-auto mt-5 max-w-3xl font-poppins text-base leading-relaxed text-neutral-600 sm:text-lg">

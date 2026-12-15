@@ -86,7 +86,7 @@ export default function CityLocalSection({
               <span>{localRelevance.eyebrow}</span>
             </div>
 
-            <h2 className="font-inter text-3xl font-extrabold leading-[1.12] tracking-tight text-[#08080C] sm:text-4xl lg:text-[44px]">
+            <h2 className="font-inter text-3xl font-extrabold leading-[1.06] tracking-tight text-[#08080C] sm:text-4xl lg:text-[44px]">
               {localRelevance.heading}
             </h2>
 

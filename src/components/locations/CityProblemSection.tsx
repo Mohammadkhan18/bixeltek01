@@ -70,7 +70,7 @@ export default function CityProblemSection({
               <span>{problem.eyebrow}</span>
             </div>
 
-            <h2 className="mt-5 text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.12] font-inter text-[#08080C]">
+            <h2 className="mt-5 text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.06] font-inter text-[#08080C]">
               <span>{headingLead}</span>
               {headingAccent && (
                 <span

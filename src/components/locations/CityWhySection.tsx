@@ -57,7 +57,7 @@ export default function CityWhySection({
         <div className="grid items-end gap-6 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Eyebrow accentTone={accentTone}>{whyBixeltek.eyebrow}</Eyebrow>
-            <h2 className="mt-4 font-inter text-3xl font-extrabold leading-[1.12] tracking-tight text-[#08080C] sm:text-4xl lg:text-5xl">
+            <h2 className="mt-4 font-inter text-3xl font-extrabold leading-[1.06] tracking-tight text-[#08080C] sm:text-4xl lg:text-5xl">
               {whyBixeltek.heading}
             </h2>
           </div>
