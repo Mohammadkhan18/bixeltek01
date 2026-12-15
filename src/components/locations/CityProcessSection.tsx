@@ -40,7 +40,7 @@ export default function CityProcessSection({ process }: CityProcessSectionProps)
             <span className="w-1.5 h-1.5 rounded-full bg-[#670EF7]" />
             <span>{process.eyebrow}</span>
           </div>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.15] mb-5">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.06] mb-5">
             {process.heading}
           </h2>
           <p className="text-base md:text-lg text-neutral-600 font-poppins leading-relaxed">

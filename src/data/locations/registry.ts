@@ -6,6 +6,7 @@ import { delhiCityData } from "./india/delhi";
 import { mumbaiCityData } from "./india/mumbai";
 import { puneCityData } from "./india/pune";
 import { riyadhCityData } from "./saudi-arabia/riyadh";
+import { jeddahCityData } from "./saudi-arabia/jeddah";
 import { dammamCityData } from "./saudi-arabia/dammam";
 import { khobarCityData } from "./saudi-arabia/khobar";
 
@@ -24,6 +25,7 @@ export const CITY_PAGE_REGISTRY: CityPageData[] = [
   mumbaiCityData,
   puneCityData,
   riyadhCityData,
+  jeddahCityData,
   dammamCityData,
   khobarCityData,
 ];

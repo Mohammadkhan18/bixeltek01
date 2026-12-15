@@ -17,7 +17,7 @@ export default function CityTrustStrip({ trustStrip }: CityTrustStripProps) {
           {/* Left copy */}
           <div className="max-w-2xl">
             <Eyebrow>{trustStrip.eyebrow}</Eyebrow>
-            <h2 className="mt-3 text-4xl sm:text-[44px] lg:text-[54px] xl:text-[58px] font-extrabold tracking-tight leading-[1.28] font-inter text-[#08080C]">
+            <h2 className="mt-3 text-4xl sm:text-[44px] lg:text-[54px] xl:text-[58px] font-extrabold tracking-tight leading-[1.05] font-inter text-[#08080C]">
               {trustStrip.heading}
             </h2>
             <p className="mt-4 text-lg sm:text-xl lg:text-[21px] leading-relaxed text-neutral-600 font-poppins">
