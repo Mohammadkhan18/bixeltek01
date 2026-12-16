@@ -60,7 +60,6 @@ export const servicesColumns: NavColumn[] = [
     title: "Creative & Brand",
     icon: <AiOutlinePicture size={20} />,
     items: [
-      { name: "Branding", link: "/services/branding" },
       { name: "Graphic Design", link: "/services/graphic-design" },
       { name: "Content Creation", link: "/services/content-creation" },
     ],
@@ -71,8 +70,6 @@ export const servicesFeatured: FeaturedCardData = {
   badge: "FEATURED",
   title: "Digital Growth Audit",
   desc: "Get a personalized strategy to scale your business.",
-  ctaLabel: "Get Your Audit",
-  ctaLink: "/audit",
   icon: <HiOutlineSparkles size={22} />,
 };
 
@@ -81,7 +78,7 @@ export const servicesFooter: FooterBarData = {
   title: "Not sure what you need?",
   desc: "Get a Digital Growth Audit and discover the right strategy for your business.",
   ctaLabel: "Get Your Audit",
-  ctaLink: "/audit",
+  ctaAction: "booking",
   viewAllLabel: "View All Services",
   viewAllLink: "/services",
 };

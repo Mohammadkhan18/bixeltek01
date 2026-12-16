@@ -2,8 +2,10 @@
 
 import React from "react";
 import type { MetaAdsCityPageData } from "@/data/meta-ads-city/types";
+//@ts-ignore
+import "@/mobile-app-development/theme.css";
 import { MetaAdsCityTemplate } from "@/components/meta-ads-city";
-import ClientTrustMarquee from "@/components/Home2/ClientLogo";
+import ClientPartners from "@/country-page/sections/ClientPartners";
 import {
   ServiceRelatedServices,
   ServiceFAQ,
@@ -69,7 +71,7 @@ export default function MetaAdsCityClientPage({
     <MetaAdsCityTemplate
       data={data}
       external={{
-        logoStrip: <ClientTrustMarquee />,
+        logoStrip: <ClientPartners />,
         related: (
           <ServiceRelatedServices
             eyebrow={data.related.eyebrow}

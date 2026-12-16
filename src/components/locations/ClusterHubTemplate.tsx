@@ -6,7 +6,7 @@ import { ArrowRight, CheckCircle2, ChevronDown, Mail, MapPin, Clock } from "luci
 import PillarModalProvider, {
   usePillarModal,
 } from "@/components/pillar/PillarModalProvider";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 import { Footer } from "@/sections/Footer";
 import type { ClusterHubData, ClusterStage } from "@/data/cluster-hubs/types";
 
@@ -46,7 +46,7 @@ function ClusterHubInner({ data }: ClusterHubTemplateProps) {
 
   return (
     <div className="min-h-screen bg-[#0D051B] text-white flex flex-col">
-      <Whiteheader onTalkClick={openContactModal} />
+      <Header onTalkClick={openContactModal} />
 
       <main className="flex-1 w-full overflow-x-clip">
         {/* 1. HERO */}

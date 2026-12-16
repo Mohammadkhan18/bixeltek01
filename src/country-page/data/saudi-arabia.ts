@@ -618,7 +618,7 @@ personas: {
     intro: "Your city, your language and your trade shape how you sell. We start by looking at yours.",
     clusters: [
       { region: "Central", cities: ["Riyadh"], languages: ["Arabic", "English"], text: "The capital, and the region with the largest share of active commercial registrations in the Kingdom.", href: "/saudi-arabia/riyadh" },
-      { region: "West", cities: ["Jeddah"], languages: ["Arabic", "English"], text: "Makkah region commercial, retail, trade, logistics, hospitality and services hub." },
+      { region: "West", cities: ["Jeddah"], languages: ["Arabic", "English"], text: "Makkah region commercial, retail, trade, logistics, hospitality and services hub.", href: "/saudi-arabia/jeddah" },
       { region: "East", cities: ["Dammam", "Al Khobar", "Dhahran", "Jubail", "Al Hofuf", "Al Ahsa"], languages: ["Arabic", "English"], text: "Eastern Province energy, industrial supply, construction, healthcare and retail.", href: "/saudi-arabia/eastern-province" },
       { region: "West", cities: ["Medina", "Mecca", "Taif", "Yanbu"], languages: ["Arabic", "English"], text: "Hospitality, retail, healthcare and services for residents and visitors." },
       { region: "North", cities: ["Qassim", "Ha'il", "Tabuk"], languages: ["Arabic"], text: "Agriculture, trade, retail and regional services." },

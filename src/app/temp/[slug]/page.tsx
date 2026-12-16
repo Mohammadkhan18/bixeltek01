@@ -4,29 +4,17 @@ import { notFound } from "next/navigation";
 import CityPageTemplate from "@/components/locations/CityPageTemplate";
 import type { CityPageData } from "@/types/cityPage";
 import { hyd3CityData } from "@/data/locations/temp/hyd3";
-import { jeddah2CityData } from "@/data/locations/temp/jeddah2";
-import { riyadh2CityData } from "@/data/locations/temp/riyadh2";
-import { toronto2CityData } from "@/data/locations/temp/toronto2";
-import { vancouver2CityData } from "@/data/locations/temp/vancouver2";
-import { mississauga2CityData } from "@/data/locations/temp/mississauga2";
 
 /**
- * Dynamic temporary preview routes using the exact CityPageTemplate UI & structure
- * (same as `/hyd-2`) populated with the new Hyderabad, Jeddah, and Riyadh content:
+ * Dynamic temporary preview route using the exact CityPageTemplate UI & structure
+ * (same as `/hyd-2`) populated with the preview Hyderabad content:
  * - `/temp/hyd-3`
- * - `/temp/jeddah-2`
- * - `/temp/riyadh-2`
  *
  * Uses noindex/nofollow and omits canonical so preview URLs do not compete
  * with live location pages.
  */
 const TEMP_CITY_PREVIEWS: Record<string, CityPageData> = {
   "hyd-3": hyd3CityData,
-  "jeddah-2": jeddah2CityData,
-  "riyadh-2": riyadh2CityData,
-  "toronto-2": toronto2CityData,
-  "vancouver-2": vancouver2CityData,
-  "mississauga-2": mississauga2CityData,
 };
 
 interface TempRouteParams {

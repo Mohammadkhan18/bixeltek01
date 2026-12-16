@@ -4,6 +4,10 @@ import bangaloreMobileAppData from "./bangalore-mobile-app.data";
 import riyadhMobileAppData from "./riyadh-mobile-app-development.data";
 import dammamMobileAppData from "./dammam-mobile-app-development.data";
 import khobarMobileAppData from "./khobar-mobile-app-development.data";
+import jeddahMobileAppData from "./jeddah-mobile-app-development.data";
+import torontoMobileAppData from "./toronto-mobile-app-development.data";
+import mississaugaMobileAppData from "./mississauga-mobile-app-development.data";
+import vancouverMobileAppData from "./vancouer-mobile-app-development.data";
 
 export interface CityServiceRouteEntry {
   country: string;
@@ -55,6 +59,34 @@ export const CITY_SERVICE_ROUTES: CityServiceRouteEntry[] = [
     service: "mobile-app-development",
     template: "consult-build",
     data: khobarMobileAppData,
+  },
+  {
+    country: "saudi-arabia",
+    city: "jeddah",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: jeddahMobileAppData,
+  },
+  {
+    country: "canada",
+    city: "toronto",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: torontoMobileAppData,
+  },
+  {
+    country: "canada",
+    city: "mississauga",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: mississaugaMobileAppData,
+  },
+  {
+    country: "canada",
+    city: "vancouver",
+    service: "mobile-app-development",
+    template: "consult-build",
+    data: vancouverMobileAppData,
   },
 ];
 

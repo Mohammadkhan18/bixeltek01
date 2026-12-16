@@ -9,6 +9,9 @@ import { riyadhCityData } from "./saudi-arabia/riyadh";
 import { jeddahCityData } from "./saudi-arabia/jeddah";
 import { dammamCityData } from "./saudi-arabia/dammam";
 import { khobarCityData } from "./saudi-arabia/khobar";
+import { torontoCityData } from "./canada/toronto";
+import { vancouverCityData } from "./canada/vancouver";
+import { mississaugaCityData } from "./canada/mississauga";
 
 /**
  * Registry of all reusable [country]/[city] location pages.
@@ -28,6 +31,9 @@ export const CITY_PAGE_REGISTRY: CityPageData[] = [
   jeddahCityData,
   dammamCityData,
   khobarCityData,
+  torontoCityData,
+  vancouverCityData,
+  mississaugaCityData,
 ];
 
 export function findCityPageData(

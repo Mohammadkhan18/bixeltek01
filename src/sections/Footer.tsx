@@ -184,10 +184,10 @@ export const Footer = ({ hidePhoneNumbers = false }: { hidePhoneNumbers?: boolea
           <div className="lg:mx-auto text-left ">
             <h4 className="text-lg text-gray-100 font-medium mb-7">Locations</h4>
             <ul className="text-sm  transition-all duration-500">
-              <li className="mb-6"><Link href="/hyderabad" className="text-gray-300 hover:text-purple-700">Hyderabad</Link></li>
-              <li className="mb-6"><Link href="/toronto" className=" text-gray-300 hover:text-purple-700">Toronto</Link></li>
-              <li className="mb-6"><Link href="/vancouver" className=" text-gray-300 hover:text-purple-700">Vancouver</Link></li>
-              <li className="mb-6"><Link href="/mississauga" className=" text-gray-300 hover:text-purple-700">Mississauga</Link></li>
+              <li className="mb-6"><Link href="/india/hyderabad" className="text-gray-300 hover:text-purple-700">Hyderabad</Link></li>
+              <li className="mb-6"><Link href="/canada/toronto" className=" text-gray-300 hover:text-purple-700">Toronto</Link></li>
+              <li className="mb-6"><Link href="/canada/vancouver" className=" text-gray-300 hover:text-purple-700">Vancouver</Link></li>
+              <li className="mb-6"><Link href="/canada/mississauga" className=" text-gray-300 hover:text-purple-700">Mississauga</Link></li>
               <li className="mb-6"><Link href="/saudi-arabia/eastern-province" className=" text-gray-300 hover:text-purple-700">Eastern Province</Link></li>
               <li className="mb-6"><Link href="/saudi-arabia/riyadh" className=" text-gray-300 hover:text-purple-700">Riyadh</Link></li>
             </ul>

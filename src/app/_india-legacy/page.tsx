@@ -32,7 +32,7 @@ import WhyChooseUs from "@/components/India/WhyChooseUs";
 import { Testimonials } from "@/components/India/Testimonials";
 import { LeadsForm } from "@/components/India/LeadForms";
 import FaqsSection from "@/components/India/Faqs";
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import { Footer } from "@/sections/Footer";
 
 const stats = [
