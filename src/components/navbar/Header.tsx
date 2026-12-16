@@ -13,23 +13,34 @@ import { CaseStudiesMenu } from "./menus/CaseStudiesMenu";
 import { InsightsMenu } from "./menus/InsightsMenu";
 import { AboutMenu } from "./menus/AboutMenu";
 import { MobileMenu } from "./MobileMenu";
+import { NavbarBookingProvider, useNavbarBooking } from "./NavbarBookingContext";
 
 // Top-level nav items. `menu` is the component rendered on hover; omit it for plain links.
 type NavItemKey = "services" | "industries" | "locations" | "caseStudies" | "insights" | "company";
 
-const NAV_ITEMS: { key: NavItemKey; label: string; link: string; Menu: React.ComponentType }[] = [
+const NAV_ITEMS: { key: NavItemKey; label: string; link?: string; Menu: React.ComponentType }[] = [
   { key: "services", label: "Services", link: "/services", Menu: ServicesMenu },
   { key: "industries", label: "Industries", link: "/industries", Menu: IndustriesMenu },
-  { key: "locations", label: "Locations", link: "/locations", Menu: LocationsMenu },
+  { key: "locations", label: "Locations", Menu: LocationsMenu },
   { key: "caseStudies", label: "Case Studies", link: "/case-studies", Menu: CaseStudiesMenu },
   { key: "insights", label: "Insights", link: "/blog", Menu: InsightsMenu },
   { key: "company", label: "Company", link: "/about-us", Menu: AboutMenu },
 ];
 
-export const Header = () => {
+export const Header = ({ onTalkClick }: { onTalkClick?: () => void } = {}) => {
+  return (
+    <NavbarBookingProvider>
+      <HeaderInner onTalkClick={onTalkClick} />
+    </NavbarBookingProvider>
+  );
+};
+
+const HeaderInner = ({ onTalkClick }: { onTalkClick?: () => void }) => {
   // Single source of truth for which mega menu is open, instead of one boolean per menu.
   const [openMenu, setOpenMenu] = useState<NavItemKey | null>(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const openBooking = useNavbarBooking();
+  const handleCtaClick = onTalkClick ?? openBooking;
 
   return (
     <>
@@ -67,15 +78,28 @@ export const Header = () => {
                   onMouseEnter={() => setOpenMenu(key)}
                   onMouseLeave={() => setOpenMenu(null)}
                 >
-                  <Link
-                    href={link}
-                    className={`flex items-center gap-1 font-semibold transition ${
-                      openMenu === key ? "text-[#670ef7]" : "text-black hover:text-[#670ef7]"
-                    }`}
-                  >
-                    {label}
-                    <HiChevronDown className={`text-sm transition-transform ${openMenu === key ? "rotate-180" : ""}`} />
-                  </Link>
+                  {link ? (
+                    <Link
+                      href={link}
+                      className={`flex items-center gap-1 font-semibold transition ${
+                        openMenu === key ? "text-[#670ef7]" : "text-black hover:text-[#670ef7]"
+                      }`}
+                    >
+                      {label}
+                      <HiChevronDown className={`text-sm transition-transform ${openMenu === key ? "rotate-180" : ""}`} />
+                    </Link>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setOpenMenu(openMenu === key ? null : key)}
+                      className={`flex items-center gap-1 font-semibold transition ${
+                        openMenu === key ? "text-[#670ef7]" : "text-black hover:text-[#670ef7]"
+                      }`}
+                    >
+                      {label}
+                      <HiChevronDown className={`text-sm transition-transform ${openMenu === key ? "rotate-180" : ""}`} />
+                    </button>
+                  )}
 
                   {openMenu === key && <Menu />}
                 </li>
@@ -88,16 +112,21 @@ export const Header = () => {
               </li>
             </ul>
 
-            <Link href="/get-a-proposal">
-              <button className="bg-black text-white font-medium text-sm py-2.5 px-5 rounded-lg hover:bg-[#670ef7] transition whitespace-nowrap">
-                Get a Proposal
-              </button>
-            </Link>
+            <button
+              type="button"
+              onClick={() => {
+                setOpenMenu(null);
+                handleCtaClick();
+              }}
+              className="bg-black text-white font-medium text-sm py-2.5 px-5 rounded-lg hover:bg-[#670ef7] transition whitespace-nowrap cursor-pointer"
+            >
+              Get a Proposal
+            </button>
           </nav>
         </div>
       </header>
 
-      <MobileMenu isOpen={isMobileMenuOpen} onClose={() => setIsMobileMenuOpen(false)} />
+      <MobileMenu isOpen={isMobileMenuOpen} onClose={() => setIsMobileMenuOpen(false)} onTalkClick={handleCtaClick} />
     </>
   );
 };

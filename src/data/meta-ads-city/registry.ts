@@ -1,5 +1,6 @@
 import type { MetaAdsCityPageData } from "./types";
 import { hyderabadMetaAds } from "./hyderabad";
+import { bangaloreMetaAds } from "./banglore";
 
 export interface MetaAdsCityRouteEntry {
   country: string;
@@ -14,6 +15,18 @@ export const META_ADS_CITY_ROUTES: MetaAdsCityRouteEntry[] = [
     city: "hyderabad",
     service: "meta-ads",
     data: hyderabadMetaAds,
+  },
+  {
+    country: "india",
+    city: "bangalore",
+    service: "meta-ads",
+    data: bangaloreMetaAds,
+  },
+  {
+    country: "india",
+    city: "banglore",
+    service: "meta-ads",
+    data: bangaloreMetaAds,
   },
 ];
 

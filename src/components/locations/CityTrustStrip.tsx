@@ -1,9 +1,9 @@
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
 import Eyebrow from "@/components/pillar/Eyebrow";
 import type { CityPageData } from "@/types/cityPage";
 import CityActionButton from "./CityActionButton";
+import ftcciLogo from "@/assets/ftcci-logo.jpg";
 
 interface CityTrustStripProps {
   trustStrip: CityPageData["trustStrip"];
@@ -28,8 +28,8 @@ export default function CityTrustStrip({ trustStrip }: CityTrustStripProps) {
             </div>
           </div>
 
-          {/* Right verifiable partner badges */}
-          <div className="flex flex-wrap items-center gap-6 sm:gap-8 shrink-0">
+          {/* Right verifiable partner & chamber badges */}
+          <div className="grid grid-cols-2 gap-4 sm:gap-5 shrink-0">
             <a
               href={trustStrip.googlePartnerUrl}
               target="_blank"
@@ -42,7 +42,7 @@ export default function CityTrustStrip({ trustStrip }: CityTrustStripProps) {
                 alt={trustStrip.googlePartnerBadgeAlt}
                 width={200}
                 height={80}
-                className="h-20 sm:h-24 w-auto"
+                className="h-16 sm:h-20 w-auto"
               />
             </a>
             <a
@@ -56,37 +56,27 @@ export default function CityTrustStrip({ trustStrip }: CityTrustStripProps) {
                 alt={trustStrip.goodFirmsBadgeAlt}
                 width={170}
                 height={80}
-                className="h-20 sm:h-24 w-auto"
+                className="h-16 sm:h-20 w-auto"
               />
             </a>
-          </div>
-        </div>
-
-        {/* Approved Client Logos Band */}
-        <div className="mt-10 pt-8 border-t border-neutral-200/80">
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 items-center">
-            {trustStrip.clientLogos.map((logo) => {
-              const card = (
-                <div className="flex h-16 items-center justify-center rounded-xl border border-neutral-200/90 bg-[#FAFBFF] px-4 py-2.5 transition-colors hover:border-[#670EF7]/40">
-                  <Image
-                    src={logo.src}
-                    alt={logo.name}
-                    width={140}
-                    height={52}
-                    className="max-h-10 w-auto object-contain grayscale opacity-80 transition-all duration-300 hover:grayscale-0 hover:opacity-100"
-                  />
-                </div>
-              );
-
-              if (logo.href) {
-                return (
-                  <Link key={logo.id} href={logo.href} aria-label={logo.name}>
-                    {card}
-                  </Link>
-                );
-              }
-              return <div key={logo.id}>{card}</div>;
-            })}
+            <div className="inline-flex items-center justify-center rounded-2xl border border-neutral-200 bg-[#FAFBFF] px-6 py-4">
+              <img
+                src="/new-logo.png"
+                alt="BigCommerce Partner"
+                width={120}
+                height={80}
+                className="h-16 sm:h-20 w-auto object-contain"
+              />
+            </div>
+            <div className="inline-flex items-center justify-center rounded-2xl border border-neutral-200 bg-[#FAFBFF] px-6 py-4">
+              <Image
+                src={ftcciLogo}
+                alt="FTCCI - Federation of Telangana Chambers of Commerce and Industry"
+                width={180}
+                height={64}
+                className="h-14 sm:h-16 w-auto object-contain"
+              />
+            </div>
           </div>
         </div>
       </div>

@@ -26,9 +26,8 @@ export const locationRegions: LocationRegion[] = [
     cities: [
       { name: "Riyadh", link: "/saudi-arabia/riyadh" },
       { name: "Dammam", link: "/saudi-arabia/dammam" },
-      { name: "Khobar", link: "/saudi-arabia/khobar" },
+      { name: "Khobar", link: "/saudi-arabia/al-khobar" },
       { name: "Jeddah", link: "/saudi-arabia/jeddah" },
-      { name: "Eastern Province", link: "/saudi-arabia/eastern-province" },
     ],
     viewAllLabel: "View All Saudi Locations",
     viewAllLink: "/saudi-arabia",
@@ -38,9 +37,9 @@ export const locationRegions: LocationRegion[] = [
     title: "Canada",
     icon: <span>🇨🇦</span>,
     cities: [
-      { name: "Toronto", link: "/toronto" },
-      { name: "Mississauga", link: "/mississauga" },
-      { name: "Vancouver", link: "/vancouver" },
+      { name: "Toronto", link: "/canada/toronto" },
+      { name: "Mississauga", link: "/canada/mississauga" },
+      { name: "Vancouver", link: "/canada/vancouver" },
     ],
     viewAllLabel: "View All Canada Locations",
     viewAllLink: "/canada",
@@ -55,16 +54,12 @@ export const locationRegions: LocationRegion[] = [
       { name: "United Kingdom", link: "/uk" },
       { name: "Ireland", link: "/ireland" },
     ],
-    viewAllLabel: "View All Locations",
-    viewAllLink: "/locations",
   },
 ];
 
 export const locationsFeatured: FeaturedCardData = {
   title: "Local Expertise, Global Reach",
   desc: "We have teams across multiple regions to serve you better.",
-  ctaLabel: "Our Global Presence",
-  ctaLink: "/locations",
   icon: <FaMapMarkerAlt size={20} />,
 };
 
@@ -73,6 +68,5 @@ export const locationsFooter: FooterBarData = {
   title: "Looking for a local team?",
   desc: "Get in touch with our regional experts and start your project today.",
   ctaLabel: "Get a Proposal",
-  ctaLink: "/get-a-proposal",
-
+  ctaAction: "booking",
 };

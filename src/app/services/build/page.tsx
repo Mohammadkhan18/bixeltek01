@@ -42,10 +42,9 @@ import {
 
 // Your existing components
 import { ServiceFAQ, ServiceSelectedWork } from "@/components/services/common";
-import { Header } from "@/sections/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 import ProofPointsBar from "@/components/Home2/ProofPointsBar";
 
 export const metadata: Metadata = {
@@ -87,7 +86,7 @@ export default function BuildPillarPage() {
   return (
     <PillarModalProvider>
       <main className="min-h-screen bg-white">
-        <Whiteheader />
+        <Header />
 
         {/* dark image hero, centered */}
         <PillarHero

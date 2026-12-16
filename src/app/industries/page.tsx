@@ -1,8 +1,10 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { BookingModalProvider } from '@/components/Common/BookingModalContext';
+//@ts-ignore
+import '@/mobile-app-development/theme.css';
 import { PillarHero } from '@/components/industries/PillarHero';
-import ClientTrustMarquee from '@/components/Home2/ClientLogo';
+import ClientPartners from '@/country-page/sections/ClientPartners';
 import { PillarBento } from '@/components/industries/PillarBento';
 import { PillarDirectory } from '@/components/industries/PillarDirectory';
 import { PillarProcess } from '@/components/industries/PillarProcess';
@@ -94,9 +96,6 @@ export default function IndustriesPage() {
         {/* Dynamic Glassmorphism Hero */}
         <PillarHero />
 
-        {/* Client Trust Marquee */}
-        <ClientTrustMarquee />
-
         {/* Category-Wise Full Image Industry Cards Directory */}
         <PillarDirectory />
 
@@ -105,6 +104,9 @@ export default function IndustriesPage() {
 
         {/* Proof Points Metric Bar */}
         <ProofPointsBar />
+
+        {/* Client Partners Marquee */}
+        <ClientPartners />
 
         {/* Industry FAQs */}
         <ServiceFAQ

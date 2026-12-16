@@ -63,7 +63,7 @@ export default function CityHero({
   }
 
   return (
-    <section className="relative overflow-hidden bg-[#08080C] text-white pt-32 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24 border-b border-white/[0.08]">
+    <section className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-[#08080C] text-white pt-32 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24 border-b border-white/[0.08]">
       {/* Dynamic City Background Image */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <Image
@@ -78,7 +78,7 @@ export default function CityHero({
       </div>
 
       {/* CENTERED HERO STACK */}
-      <div className="relative z-10 mx-auto w-full px-6 md:px-12 lg:max-w-5xl text-center">
+      <div className="relative z-10 mx-auto w-full px-6 md:px-12 lg:max-w-6xl text-center">
         <motion.div {...anim(0)} className="flex flex-col items-center">
           <p className="text-[11px] sm:text-xs font-semibold tracking-[0.2em] text-violet-300 font-poppins uppercase">
             {hero.eyebrow}
@@ -88,7 +88,7 @@ export default function CityHero({
         {/* Exact Approved H1 */}
         <motion.h1
           {...anim(0.08)}
-          className="mt-4 text-[36px] sm:text-[44px] md:text-[50px] lg:text-[58px] xl:text-[62px] font-extrabold font-inter tracking-[-0.035em] leading-[1.08] text-white"
+          className="mt-4 text-[36px] sm:text-[44px] md:text-[50px] lg:text-[58px] xl:text-[70px] font-extrabold font-inter tracking-[-0.035em] leading-[1.08] text-white"
         >
           <span>{h1Lead}</span>
           {h1Accent && (
@@ -105,7 +105,7 @@ export default function CityHero({
         {/* Single Concise Main Copy Block */}
         <motion.p
           {...anim(0.16)}
-          className="mx-auto mt-5 max-w-xl text-sm sm:text-base leading-relaxed text-neutral-200 font-poppins"
+          className="mx-auto mt-5 max-w-3xl text-sm sm:text-base md:text-xl leading-relaxed text-neutral-200 font-poppins"
         >
           {hero.body}
         </motion.p>

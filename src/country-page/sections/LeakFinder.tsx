@@ -26,7 +26,7 @@ function ProblemCard({ item, index }: { item: ProblemItem; index: number }) {
   );
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-[26px] bg-white p-5 text-bx-ink shadow-[0_30px_60px_-30px_rgba(20,0,60,0.55)] transition-transform duration-300 hover:-translate-y-1.5 sm:p-6 md:p-7">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-[26px] bg-white p-5 text-bx-ink transition-transform duration-300 hover:-translate-y-1.5 sm:p-6 md:p-7">
       <span aria-hidden className="pointer-events-none absolute -right-2 -top-5 select-none font-inter text-[110px] font-black leading-none tracking-tighter text-bx-primary/[0.05]">
         {String(index + 1).padStart(2, "0")}
       </span>

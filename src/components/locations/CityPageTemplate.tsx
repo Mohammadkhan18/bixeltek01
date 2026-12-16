@@ -1,10 +1,12 @@
 "use client";
 
 import React from "react";
+//@ts-ignore
+import "@/mobile-app-development/theme.css";
 import PillarModalProvider, {
   usePillarModal,
 } from "@/components/pillar/PillarModalProvider";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 import { Footer } from "@/sections/Footer";
 import type { CityPageData } from "@/types/cityPage";
 
@@ -13,7 +15,7 @@ import CityTrustStrip from "./CityTrustStrip";
 import CityProblemSection from "./CityProblemSection";
 import CityApproachSection from "./CityApproachSection";
 import CityServicesSection from "./CityServicesSection";
-import ScrollPinnedServiceShowcase from "./ScrollPinnedServiceShowcase";
+import CityServicesMarquee from "./CityServicesMarquee";
 import CityIndustriesSection from "./CityIndustriesSection";
 import CityProcessSection from "./CityProcessSection";
 import CityProofSection from "./CityProofSection";
@@ -22,6 +24,7 @@ import CityThinkingSection from "./CityThinkingSection";
 import CityLocalSection from "./CityLocalSection";
 import CityFaqSection from "./CityFaqSection";
 import CityFinalCtaSection from "./CityFinalCtaSection";
+import ClientPartners from "@/country-page/sections/ClientPartners";
 
 interface CityPageTemplateProps {
   data: CityPageData;
@@ -83,7 +86,7 @@ function CityPageInner({
       )}
 
       {/* Whiteheader with modal trigger so zero tel: links appear on this page */}
-      <Whiteheader onTalkClick={openContactModal} />
+      <Header onTalkClick={openContactModal} />
 
       <main className="flex-1 w-full overflow-x-clip">
         <CityHero
@@ -102,7 +105,7 @@ function CityPageInner({
           accentTone={data.visualProfile?.accentTone}
         />
         {data.serviceShowcase ? (
-          <ScrollPinnedServiceShowcase {...data.serviceShowcase} />
+          <CityServicesMarquee showcase={data.serviceShowcase} citySlug={data.slug.city} />
         ) : (
           <CityServicesSection services={data.services} />
         )}
@@ -115,6 +118,7 @@ function CityPageInner({
         />
         <CityThinkingSection thinking={data.thinking} />
         <CityLocalSection localRelevance={data.localRelevance} />
+        <ClientPartners />
         <CityFaqSection faq={data.faq} />
         <CityFinalCtaSection finalCta={data.finalCta} />
       </main>

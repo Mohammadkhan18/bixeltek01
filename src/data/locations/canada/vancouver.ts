@@ -24,7 +24,7 @@ import processAnalyticsImg from "@/assets/analytics-overview.webp";
 import processWebImg from "@/assets/webdev-overview.webp";
 import processDashboardImg from "@/assets/benefits-all-in-one-marketing-analytics-dashboard.webp";
 
-export const vancouver2CityData: CityPageData = {
+export const vancouverCityData: CityPageData = {
   slug: {
     country: "canada",
     city: "vancouver",

@@ -8,6 +8,9 @@ import durratLogo from "@/assets/durrat_logo.png";
 import omaLogo from "@/assets/OMA-Computer-System-Trading-2-2048x426.webp";
 
 import riyadhSkylineImg from "@/assets/Riyadh_Skyline.jpg";
+import bikeRepairImg from "@/assets/bike-repairing-services.jpg";
+import tumblewashImg from "@/assets/tumblewash.jpg";
+import dentalImg from "@/assets/google-ads-dentists-reporting-dashboard.webp";
 import googleAdsImg from "@/assets/grow.jpg";
 import seoImg from "@/assets/why-choose-bixeltek-for-seo.jpg";
 import webDesignImg from "@/assets/why-choose-bixeltek-for-webdesign.jpg";
@@ -29,702 +32,729 @@ export const riyadhCityData: CityPageData = {
   countryName: "Saudi Arabia",
   cityName: "Riyadh",
   visualProfile: {
-    heroDiagnosticTitle: "B2B Buyer Journey Diagnostic",
-    heroDiagnosticSubtitle: "Where enterprise enquiries stall between search and proposal",
+    heroDiagnosticTitle: "Click-to-Customer Diagnostic",
+    heroDiagnosticSubtitle: "Build · Advertise · Convert · Capture",
     accentTone: "green",
   },
   seo: {
-    title: "Digital Marketing Agency in Riyadh for B2B Firms – Bixeltek",
+    title: "Web Development & Digital Marketing in Riyadh | Bixeltek",
     description:
-      "Bixeltek helps technology firms and consultancies in Riyadh reach business buyers with SEO, paid campaigns, service websites and CRM follow-up.",
+      "Google Partner web development and digital marketing company serving Riyadh. We build the site, run the ads, then convert and capture every enquiry.",
     canonicalUrl: "https://bixeltek.com/saudi-arabia/riyadh",
     breadcrumbLabel: "Riyadh",
   },
   hero: {
-    eyebrow: "BUILD · GROW · AUTOMATE · RIYADH",
-    h1: "B2B Digital Marketing for Technology and Professional Services Firms in Riyadh",
+    eyebrow: "BUILD · ADVERTISE · CONVERT · CAPTURE · RIYADH, SAUDI ARABIA",
+    h1: "Web Development and Digital Marketing Company in Riyadh",
     supportingStatement:
-      "Give enterprise buyers a clear picture of the work you can deliver before they invite you to bid.",
-    body: "If you’re choosing a digital marketing agency in Riyadh to bring in more project work, start with the engagements you want to win. We build websites that explain those services, use search and paid campaigns to reach the people buying them, and connect enquiries to your CRM so the right consultant gets the brief.",
+      "We build the website, run the ads, and capture every enquiry.",
+    body: "Bixeltek is a Google Partner team of web developers, app developers and ad specialists serving businesses in Riyadh. We build your site or app in Arabic and English, bring in qualified traffic through Google Ads, Meta Ads, Snapchat and SEO, then track and follow up every call, form and WhatsApp message. One team, one plan, no hand-offs between vendors.",
     primaryCta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
+      label: "Book a growth audit",
+      kind: "modal",
     },
     secondaryCta: {
-      label: "Explore Our Work",
+      label: "Explore Our Services",
       kind: "scroll",
-      href: "#riyadh-work",
+      href: "#riyadh2-services",
     },
     recognitionLines: [
-      "A prospect cannot build a case for the shortlist?",
-      "Arabic campaigns opening a general English homepage?",
-      "Enquiries arriving without service scope or consultant routing?",
+      "A developer builds the site, an agency runs the ads, nobody owns the gap?",
+      "Enterprise and corporate buyers comparing suppliers without clear tracking?",
+      "Enquiries arriving without CRM routing or fast WhatsApp follow-up?",
     ],
-    visualAlt: "Riyadh skyline and B2B digital marketing strategy overview",
+    visualAlt:
+      "Bixeltek Riyadh web development and digital marketing overview",
     backgroundImage: riyadhSkylineImg,
   },
   trustStrip: {
     eyebrow: "WHAT YOU CAN VERIFY",
-    heading: "Two B2B website projects you can inspect",
-    body: "For InnovWayz, we rebuilt the pages buyers use to evaluate individual services. For Scorpion Arabia, we connected specialist infrastructure methods with project examples and a route to request a technical proposal.",
+    heading: "One team for the whole path from click to customer.",
+    body: "Bixeltek is a Google Partner digital marketing agency serving Riyadh businesses that also builds the bilingual website or app your ads send people to. Clients across India, Canada, the US and Saudi Arabia.",
     cta: {
-      label: "View the Projects",
+      label: "Explore Our Work",
       kind: "scroll",
-      href: "#riyadh-work",
+      href: "#riyadh2-proof",
     },
     googlePartnerUrl: "https://www.google.com/partners/agency?id=2188074075",
     googlePartnerBadgeAlt: "Google Partner badge for Bixeltek",
     goodFirmsUrl: "https://www.goodfirms.co/company/bixeltek",
     goodFirmsBadgeAlt: "Top Digital Marketing Company on GoodFirms",
     clientLogos: [
+      { id: "durrat", name: "Durrat", src: durratLogo },
+      { id: "oma", name: "OMA Computer System Trading", src: omaLogo },
       {
         id: "tumblewash",
         name: "TumbleWash",
         src: tumblewashLogo,
         href: "/case-studies/Tumblewash-Casestudy",
       },
-      {
-        id: "daddyshark",
-        name: "Daddy Shark",
-        src: daddysharkLogo,
-      },
-      {
-        id: "revita",
-        name: "Revita",
-        src: revitaLogo,
-      },
-      {
-        id: "markham",
-        name: "Markham Gateway Dentistry",
-        src: markhamLogo,
-      },
-      {
-        id: "durrat",
-        name: "Durrat",
-        src: durratLogo,
-      },
-      {
-        id: "oma",
-        name: "OMA Computer System",
-        src: omaLogo,
-        href: "/case-studies/oma-computers-ecommerce-website-case-study",
-      },
+      { id: "daddyshark", name: "Daddy Shark", src: daddysharkLogo },
+      { id: "revita", name: "Revita", src: revitaLogo },
+      { id: "markham", name: "Markham", src: markhamLogo },
     ],
   },
   problem: {
-    eyebrow: "THE BUSINESS PROBLEM AND ITS COST",
-    heading: "Your referral has to make sense to the people who weren’t in the meeting",
+    eyebrow: "THE GAP BETWEEN VENDORS",
+    heading: "One team for the whole path from click to customer",
     intro:
-      "Consider a technology firm bidding to migrate systems for a new regional office in Riyadh. The operations director has met the team and likes its approach. When she circulates the website, IT asks whether implementation includes cutover support. Procurement asks what the client must supply. If the page says only “end-to-end delivery”, she has to arrange another call just to establish the scope.",
-    listIntro:
-      "Here is what buyers see versus what they still need before shortlisting you:",
+      "Most businesses buy these pieces separately: a developer builds the site, an agency runs the ads, someone else owns the CRM. Each does its own job, and nobody owns the gap between them. That gap is where enquiries are lost.",
+    listIntro: "We run the whole path across four connected stages:",
     situations: [
       {
         step: "01",
-        stage: "Engagement Boundaries",
+        stage: "Build",
         description:
-          "What the buyer sees: One description for assessment, implementation and managed support. What they still need: The boundary between the three engagements, so they can ask for the right one.",
+          "Websites, ecommerce stores, landing pages and mobile apps in Arabic and English, designed to turn a visit into an enquiry.",
       },
       {
         step: "02",
-        stage: "Substantiated Proof",
+        stage: "Advertise",
         description:
-          "What the buyer sees: A client logo beside a project name. What they still need: The work your team owned and a result the client has approved for publication.",
+          "Google Ads, Meta Ads, Snapchat, TikTok and SEO that send people who are ready to buy to the pages we built for them.",
       },
       {
         step: "03",
-        stage: "Bilingual Continuity",
+        stage: "Convert",
         description:
-          "What the buyer sees: An Arabic campaign for a specific service that opens a general English homepage. What they still need: The same offer, evidence and enquiry option in the language they chose.",
+          "Call, form and WhatsApp tracking plus landing page testing, so you know which ad produced which enquiry.",
       },
       {
         step: "04",
-        stage: "Qualified Routing",
+        stage: "Capture",
         description:
-          "What the buyer sees: A request to book a call before the buyer knows who will join it. What they still need: A way to identify their requirement and reach someone equipped to discuss it.",
+          "CRM routing and WhatsApp follow-up that reach each lead within minutes and report outcomes back to your ad account.",
       },
     ],
     consequenceBody:
-      "When the first person who finds you cannot build a case for the shortlist, your team loses deals before a discovery call ever happens. Giving technical, procurement and leadership stakeholders clear scope and evidence turns referrals and search traffic into meetings with a clear project brief.",
+      "Riyadh adds its own pressure. As the capital, it is where the Kingdom's government-linked and corporate buyers sit, and where hundreds of global companies have set up regional headquarters. 99% of Saudi Arabia's population uses the internet, and WhatsApp reaches around nine in ten users — buyers compare suppliers on Google, Maps and Snapchat, and expect a reply on WhatsApp, often in Arabic.",
     diagnosticQuestion:
-      "If a prospect cannot tell which engagement fits their requirement, that is where we start.",
+      "Need only one stage? We do that too. If the real problem sits somewhere else, we will tell you before you spend anything.",
     cta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
+      label: "Book a growth audit",
+      kind: "modal",
     },
     bridgeLine:
-      "Build, Grow and Automate work together on a single engagement so buyers move from search to a scoped proposal.",
+      "See how our Build, Grow and Automate model maps directly to those four stages.",
   },
   approach: {
-    eyebrow: "THE BIXELTEK APPROACH",
-    heading: "How Build, Grow and Automate work on one engagement",
+    eyebrow: "THE MODEL",
+    heading: "Build. Advertise. Convert. Capture.",
     supportingStatement:
-      "For a cybersecurity assessment, for example, we align the service page, search targeting and CRM handover around the exact engagement you want to win.",
+      "We connect bilingual engineering, paid acquisition, conversion tracking and CRM automation under one accountable team.",
     pillars: [
       {
         id: "build",
         label: "BUILD",
-        title: "Explain the engagement clearly.",
+        title: "Bilingual Corporate Sites, Stores & Apps",
         summary:
-          "For a cybersecurity assessment, for example, create a page that explains what is reviewed, what the client supplies and what the final report contains.",
-        ctaLabel: "Explore Web Design & Development",
+          "Fast Arabic and English websites, Shopify/WooCommerce stores with local payment/delivery options, and iOS/Android RTL mobile apps.",
+        ctaLabel: "Explore Website Development",
         href: "/saudi-arabia/riyadh/web-design-services",
       },
       {
         id: "grow",
-        label: "GROW",
-        title: "Reach teams commissioning the work.",
+        label: "GROW · ADVERTISE & CONVERT",
+        title: "Google Ads, Social Ads, SEO & CRO",
         summary:
-          "Use SEO and Google Ads to reach teams commissioning an assessment. Review search terms that bring in students looking for a course.",
-        ctaLabel: "Explore Google Ads Management",
+          "Bilingual search, Meta/Snapchat/TikTok campaigns, and local SEO paired with call, form and WhatsApp conversion tracking.",
+        ctaLabel: "Explore Google Ads",
         href: "/saudi-arabia/riyadh/google-ads-management",
       },
       {
         id: "automate",
-        label: "AUTOMATE",
-        title: "Route the brief to the right consultant.",
+        label: "AUTOMATE · CAPTURE",
+        title: "CRM Routing & WhatsApp Follow-Up",
         summary:
-          "Send the requested assessment and preferred contact language to the consultant handling the enquiry. Record whether the conversation leads to a proposal.",
-        ctaLabel: "Explore Business Automation",
+          "Instant lead routing, follow-up reminders and closed-loop reporting so enterprise and commercial leads never go cold.",
+        ctaLabel: "Explore Automation",
         href: "/services/automation",
       },
     ],
-    matrixHeading: "One engagement, aligned across teams",
+    matrixHeading: "Where Riyadh enquiries leak — and what changes",
     matrixIntro:
-      "See how Build, Grow and Automate resolve common B2B lead and scope bottlenecks together.",
+      "Instead of blaming the ad agency or web vendor, we fix the exact stage that is leaking.",
     matrixRows: [
       {
-        problem: "A prospect cannot build a case for the shortlist",
+        problem: "Enterprise buyers research for weeks without clear service proof",
         whatChanges:
-          "Dedicated service pages with clear engagement boundaries, approved case evidence and matching campaign landing pages.",
+          "Credibility-led bilingual service pages built around how regional-HQ and corporate teams evaluate partners.",
         capabilities: ["Build", "Grow"],
       },
       {
-        problem: "Paid search attracts job seekers or students",
+        problem: "Calls and WhatsApp messages not traced back to campaigns",
         whatChanges:
-          "Campaigns grouped by the engagement you want to sell, negative keyword exclusions and landing pages built for enterprise buyers.",
-        capabilities: ["Grow", "Build"],
+          "Call, form and WhatsApp tracking so every riyal of ad spend traces to an enquiry.",
+        capabilities: ["Grow", "Automate"],
       },
       {
-        problem: "Arabic campaigns land on an English homepage",
+        problem: "High-value B2B or property leads waiting hours for a response",
         whatChanges:
-          "Consistent offer, evidence and enquiry options in the buyer's chosen language, routed to a consultant who speaks it.",
-        capabilities: ["Build", "Grow", "Automate"],
-      },
-      {
-        problem: "New briefs and support requests hit the same inbox",
-        whatChanges:
-          "Mapped routing rules, CRM field integration, assigned owners and proposal tracking from first enquiry.",
-        capabilities: ["Automate", "Build"],
+          "Instant CRM routing and WhatsApp follow-up reaching each account within minutes.",
+        capabilities: ["Automate"],
       },
     ],
     closingLine:
-      "One connected team aligning your service pages, campaigns and CRM handover — so enterprise enquiries become scoped proposals.",
+      "Not sure which stage is leaking? Book a growth audit and we will show you where.",
     bridgeLine:
-      "Here are the marketing and development capabilities we bring together for B2B sales in Riyadh.",
+      "Here are the eight services we connect in build-to-capture order.",
   },
   services: {
-    anchorId: "riyadh-services",
-    eyebrow: "SERVICES AND CAPABILITIES",
-    heading: "Marketing and development services for B2B sales",
+    anchorId: "riyadh2-services-list",
+    eyebrow: "SERVICES",
+    heading: "Web development and digital marketing services in Riyadh",
     supportingStatement:
-      "We build websites around the engagements a buyer can commission, reach decision-makers through search and social campaigns, and connect enquiries to your CRM.",
+      "Eight capabilities in build-to-capture order — tailored for Riyadh's corporate, healthcare, retail and real estate sectors.",
     items: [
       {
         id: "web-design",
         pillar: "BUILD",
-        name: "Web Design & Development",
-        problemAddressed:
-          "Buyers circulate your website internally, but vague service descriptions leave IT and procurement unsure what is included.",
-        whenYouNeedIt:
-          "An advisory or technology firm needs separate pages for a readiness assessment and an implementation project, each with its own scope and case evidence.",
+        name: "Website design and development",
+        problemAddressed: "Slow or unlocalised sites that lose bilingual buyers",
+        whenYouNeedIt: "You need fast Arabic and English pages built to convert",
         whatWeDo:
-          "We build websites around the engagements a buyer can commission. An advisory firm might need separate pages for a readiness assessment and an implementation project, each with its own scope and case evidence. If you also sell a fixed-price workshop or toolkit, we can build a checkout for that purchase and keep bespoke work on an enquiry route.",
-        whatItShouldImprove:
-          "Scope clarity for technical and procurement stakeholders, and qualified project enquiries.",
-        ctaLabel: "Explore Web Design & Development",
+          "Fast, bilingual Arabic and English sites on WordPress, headless CMS or custom builds.",
+        whatItShouldImprove: "Visit-to-enquiry conversion rate",
+        ctaLabel: "Website design and development",
         href: "/saudi-arabia/riyadh/web-design-services",
       },
       {
-        id: "seo-services",
-        pillar: "GROW",
-        name: "SEO Services",
-        problemAddressed:
-          "A product name alone rarely tells you what someone needs, and buyers searching for an implementation partner cannot find your delivery experience.",
-        whenYouNeedIt:
-          "You want enterprise buyers researching evaluation, rollout or ongoing support to reach your specialist service pages directly.",
+        id: "ecommerce",
+        pillar: "BUILD",
+        name: "Ecommerce development",
+        problemAddressed: "Checkout friction on mobile for Saudi shoppers",
+        whenYouNeedIt: "You need Arabic checkout and local payment/delivery options",
         whatWeDo:
-          "A product name alone rarely tells you what someone needs. We research the terms buyers use for evaluation, rollout and ongoing support, then organise pages and internal links around those needs. A buyer searching for an implementation partner can reach your delivery experience directly.",
-        whatItShouldImprove:
-          "Organic visibility for commercial evaluation terms and direct traffic to specialist service pages.",
-        ctaLabel: "Explore SEO Services",
-        href: "/saudi-arabia/riyadh/seo-services",
+          "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
+        whatItShouldImprove: "Checkout completion and order tracking",
+        ctaLabel: "Ecommerce development",
+        href: "/services/ecommerce-development",
+      },
+      {
+        id: "mobile-apps",
+        pillar: "BUILD",
+        name: "Mobile app development",
+        problemAddressed: "Lack of RTL Arabic mobile experiences",
+        whenYouNeedIt: "You need iOS/Android apps for retention or operations",
+        whatWeDo:
+          "iOS, Android and React Native / Flutter apps with right-to-left Arabic interfaces.",
+        whatItShouldImprove: "Customer retention and operational speed",
+        ctaLabel: "Mobile app development",
+        href: "/saudi-arabia/mobile-app-development",
       },
       {
         id: "google-ads",
         pillar: "GROW",
-        name: "Google Ads Management",
-        problemAddressed:
-          "Paid search campaigns attract job applications, student queries or existing customer support calls instead of enterprise buyers.",
-        whenYouNeedIt:
-          "You want to reach teams actively commissioning a specific engagement and compare what it costs to generate enquiries that sales accepts for a meeting.",
+        name: "Google Ads management",
+        problemAddressed: "Wasted spend on broad Arabic/English keywords",
+        whenYouNeedIt: "You want immediate high-intent enquiries in Riyadh",
         whatWeDo:
-          "We group campaigns by the engagement you want to sell. If ERP ads produce job applications or support calls, we review the searches behind them, refine exclusions and check the landing page. Your team can then compare what it costs to generate enquiries that sales accepts for a meeting.",
-        whatItShouldImprove:
-          "Search term relevance, cost per accepted sales meeting and proposal pipeline quality.",
-        ctaLabel: "Explore Google Ads Management",
+          "Intent-driven search campaigns in Arabic and English with call tracking and matched landing pages.",
+        whatItShouldImprove: "Qualified calls and enquiries",
+        ctaLabel: "Google Ads management",
         href: "/saudi-arabia/riyadh/google-ads-management",
       },
       {
-        id: "meta-ads",
+        id: "social-ads",
         pillar: "GROW",
-        name: "Meta Ads Management",
-        problemAddressed:
-          "Specialist workshops, executive briefings or niche B2B offers need targeted demand among the right decision-makers.",
-        whenYouNeedIt:
-          "You are promoting a specialist workshop or team session and want to test which message attracts potential buyers.",
+        name: "Social ads: Meta, Snapchat, TikTok",
+        problemAddressed: "Low-converting social campaigns disconnected from orders",
+        whenYouNeedIt: "You want to reach Saudi buyers where they spend time",
         whatWeDo:
-          "For a specialist workshop, a preview of an exercise can give the right person a reason to register on Facebook or Instagram. We can test the invitation and connect it to the registration page. Comparing sign-ups, attendance and requests for a team session shows which message attracted potential buyers.",
-        whatItShouldImprove:
-          "Workshop registrations, qualified attendance and requests for private team sessions.",
-        ctaLabel: "Explore Meta Ads Management",
-        href: "/services/meta-ads",
+          "Lead-generation and ecommerce campaigns across Meta, Snapchat and TikTok tied to real enquiries and orders.",
+        whatItShouldImprove: "Cost per qualified lead and ROAS",
+        ctaLabel: "Social media management",
+        href: "/saudi-arabia/riyadh/social-media-management",
       },
       {
-        id: "mobile-app-development",
-        pillar: "BUILD",
-        name: "Mobile App Development",
-        problemAddressed:
-          "Clients or field teams have a recurring operational task that a standard website cannot handle cleanly.",
-        whenYouNeedIt:
-          "Clients need to perform a task often, such as logging a site issue, adding a photograph and checking progress.",
+        id: "seo",
+        pillar: "GROW",
+        name: "SEO services",
+        problemAddressed: "Low visibility in Arabic and English search & Maps",
+        whenYouNeedIt: "You want compounding map pack and organic traffic in Riyadh",
         whatWeDo:
-          "An app earns its place when clients have a task they perform often. A facilities customer might need to log a site issue, add a photograph and check progress. We can design the mobile experience around those steps and scope how the request reaches the team handling it.",
-        whatItShouldImprove:
-          "Task completion speed, client self-service and structured request intake.",
-        ctaLabel: "Explore Mobile App Development",
-        href: "/services/custom-app-development/mobile-app-development",
+          "Arabic and English, local, technical and on-page SEO that puts you in the map pack across Riyadh.",
+        whatItShouldImprove: "Map pack rankings and organic leads",
+        ctaLabel: "SEO services",
+        href: "/saudi-arabia/riyadh/seo-services",
       },
       {
-        id: "business-automation",
+        id: "cro",
+        pillar: "GROW",
+        name: "Conversion tracking and CRO",
+        problemAddressed: "Untracked calls, forms and WhatsApp clicks",
+        whenYouNeedIt: "You cannot trace riyals spent to real enquiries",
+        whatWeDo:
+          "Call, form and WhatsApp tracking plus landing page testing.",
+        whatItShouldImprove: "Attribution accuracy and landing page conversion",
+        ctaLabel: "Conversion tracking and CRO",
+        href: "/analytics-and-cro-services",
+      },
+      {
+        id: "automation",
         pillar: "AUTOMATE",
-        name: "Business Automation",
-        problemAddressed:
-          "A new implementation brief and an existing customer’s support request arrive through the same form without clear ownership.",
-        whenYouNeedIt:
-          "Enquiries are forwarded manually between inboxes, or sales cannot see which opportunities are still awaiting a reply.",
+        name: "CRM and WhatsApp automation",
+        problemAddressed: "Slow manual follow-up on incoming enquiries",
+        whenYouNeedIt: "Leads go cold before sales responds",
         whatWeDo:
-          "A new implementation brief and an existing customer’s support request can arrive through the same form. We can map the routing rules, connect the form to your CRM where supported, and record an owner and next action. Sales can see which opportunities are still awaiting a reply.",
-        whatItShouldImprove:
-          "Consultant routing accuracy, response speed and visibility into open opportunities.",
-        ctaLabel: "Explore Business Automation",
+          "Instant lead routing, follow-up reminders and closed-loop reporting.",
+        whatItShouldImprove: "Speed-to-lead and close rate",
+        ctaLabel: "CRM and WhatsApp automation",
         href: "/services/automation",
       },
     ],
-    ctaPrompt:
-      "Not sure whether to start with a service page, search campaigns or CRM routing? Share your website and priority service, and we will tell you where we would look first.",
-    cta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
-    },
+    ctaPrompt: "Not sure which stage is leaking?",
+    cta: { label: "Book a growth audit", kind: "modal" },
     bridgeLine:
-      "What a buyer checks before shortlisting you depends on your line of work.",
+      "We find what is leaking before we recommend what to build.",
   },
   serviceShowcase: {
-    id: "riyadh-services",
+    id: "riyadh2-services",
     eyebrow: "CORE SERVICES",
-    heading: "Built to win enterprise briefs, not just clicks.",
-    headingAccent: "enterprise briefs",
+    heading: "Web development and digital marketing services in Riyadh",
+    headingAccent: "Riyadh",
     description:
-      "Seven core disciplines we connect for B2B firms in Riyadh — from service-led websites, ecommerce storefronts and mobile apps to search visibility, Google Ads, Meta Ads and CRM routing.",
+      "Eight capabilities in build-to-capture order — bilingual sites, ecommerce, RTL apps, Google Ads, Meta/Snapchat/TikTok Ads, SEO, CRO tracking and CRM/WhatsApp automation.",
     theme: "dark",
     columns: 4,
     pinDurationVh: 240,
-    cta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
-    },
+    cta: { label: "Book a growth audit", kind: "modal" },
     cards: [
       {
         id: "web-design",
         tag: "BUILD",
-        meta: "B2B Service Pages & Scope",
-        title: "Website Development",
+        meta: "Bilingual Arabic & English",
+        title: "Website design and development",
         description:
-          "Bilingual service websites structured around the engagements enterprise buyers commission and evaluate.",
+          "Fast, bilingual Arabic and English sites on WordPress, headless CMS or custom builds, made to turn visits into enquiries.",
         image: webDesignImg,
-        imageAlt: "B2B website design and service architecture for Riyadh firms",
+        imageAlt: "Website design and development in Riyadh",
         href: "/saudi-arabia/riyadh/web-design-services",
-        ctaLabel: "Explore Website Development",
+        ctaLabel: "Website design and development",
       },
       {
         id: "ecommerce-development",
         tag: "BUILD",
-        meta: "Online Stores & B2B Portals",
-        title: "Ecommerce Development",
+        meta: "Arabic Checkout & Local Payments",
+        title: "Ecommerce development",
         description:
-          "Dedicated ecommerce storefronts and checkout experiences for retail brands, workshops, toolkits and B2B ordering.",
+          "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
         image: ecomImg,
-        imageAlt: "Ecommerce development for Riyadh businesses",
+        imageAlt: "Ecommerce development in Riyadh",
         href: "/services/ecommerce-development",
-        ctaLabel: "Explore Ecommerce",
+        ctaLabel: "Ecommerce development",
       },
       {
         id: "mobile-app-development",
         tag: "BUILD",
-        meta: "iOS, Android & Enterprise Apps",
-        title: "Mobile App Development",
+        meta: "iOS, Android & Arabic RTL",
+        title: "Mobile app development",
         description:
-          "Custom iOS, Android and cross-platform mobile applications for enterprise clients, field teams and customer portals.",
+          "iOS, Android and React Native / Flutter apps with right-to-left Arabic interfaces for customer retention and operations.",
         image: mobileAppImg,
-        imageAlt: "Mobile app development for Riyadh enterprises",
+        imageAlt: "Mobile app development in Riyadh",
         href: "/saudi-arabia/mobile-app-development",
-        ctaLabel: "Explore Mobile Apps",
-      },
-      {
-        id: "seo-services",
-        tag: "GROW",
-        meta: "Evaluation & Rollout Search",
-        title: "SEO Services",
-        description:
-          "Pages and internal links organised around the terms enterprise buyers use for evaluation, rollout and ongoing support.",
-        image: seoImg,
-        imageAlt: "SEO strategy and B2B search visibility in Riyadh",
-        href: "/saudi-arabia/riyadh/seo-services",
-        ctaLabel: "Explore SEO",
+        ctaLabel: "Mobile app development",
       },
       {
         id: "google-ads",
-        tag: "GROW",
-        meta: "High-Intent Enterprise Search",
-        title: "Google Ads Management",
+        tag: "ADVERTISE",
+        meta: "Arabic & English Search",
+        title: "Google Ads management",
         description:
-          "Campaigns grouped by the engagement you want to sell, with search-term exclusions to filter out non-buyers.",
+          "Intent-driven search campaigns in Arabic and English with call tracking and matched landing pages, so spend reaches people ready to enquire.",
         image: googleAdsImg,
-        imageAlt: "Google Ads campaign performance and enterprise lead generation",
+        imageAlt: "Google Ads management in Riyadh",
         href: "/saudi-arabia/riyadh/google-ads-management",
-        ctaLabel: "Explore Google Ads",
+        ctaLabel: "Google Ads management",
       },
       {
-        id: "meta-ads",
-        tag: "GROW",
-        meta: "Paid Social & Retargeting",
-        title: "Meta Ads Management",
+        id: "social-ads",
+        tag: "ADVERTISE",
+        meta: "Meta, Snapchat & TikTok",
+        title: "Social ads: Meta, Snapchat, TikTok",
         description:
-          "Targeted Facebook and Instagram campaigns for B2B awareness, retargeting and qualified lead capture.",
+          "Lead-generation and ecommerce campaigns where Saudi audiences spend their time, tied to real enquiries and orders.",
         image: metaAdsImg,
-        imageAlt: "Meta Ads management for Riyadh businesses",
-        href: "/services/meta-ads",
-        ctaLabel: "Explore Meta Ads",
+        imageAlt: "Social ads Meta Snapchat TikTok in Riyadh",
+        href: "/saudi-arabia/riyadh/social-media-management",
+        ctaLabel: "Social media management",
+      },
+      {
+        id: "seo-services",
+        tag: "ADVERTISE",
+        meta: "Arabic, English & Maps",
+        title: "SEO services",
+        description:
+          "Arabic and English, local, technical and on-page SEO that puts you in the map pack and in front of searchers across Riyadh.",
+        image: seoImg,
+        imageAlt: "SEO services in Riyadh",
+        href: "/saudi-arabia/riyadh/seo-services",
+        ctaLabel: "SEO services",
+      },
+      {
+        id: "cro-tracking",
+        tag: "CONVERT",
+        meta: "Call, Form & WhatsApp Tracking",
+        title: "Conversion tracking and CRO",
+        description:
+          "Call, form and WhatsApp tracking plus landing page testing, so every riyal of ad spend traces to an enquiry.",
+        image: processAnalyticsImg,
+        imageAlt: "Conversion tracking and CRO in Riyadh",
+        href: "/analytics-and-cro-services",
+        ctaLabel: "Conversion tracking and CRO",
       },
       {
         id: "business-automation",
-        tag: "AUTOMATE",
-        meta: "CRM Routing & Handover",
-        title: "Business Automation",
+        tag: "CAPTURE",
+        meta: "CRM & WhatsApp Automation",
+        title: "CRM and WhatsApp automation",
         description:
-          "Mapped routing rules and CRM integration so every brief reaches the right consultant with an assigned owner.",
+          "Instant lead routing, follow-up reminders and closed-loop reporting so no enquiry goes cold.",
         image: automationImg,
-        imageAlt: "Business workflow and CRM lead routing automation",
+        imageAlt: "CRM and WhatsApp automation in Riyadh",
         href: "/services/automation",
-        ctaLabel: "Explore Automation",
+        ctaLabel: "CRM and WhatsApp automation",
       },
     ],
-  },
-  industries: {
-    eyebrow: "INDUSTRIES AND BUSINESS TYPES",
-    heading: "What a buyer needs to see in your line of work",
-    supportingStatement:
-      "These are examples of capability fit across B2B sectors in Riyadh. See our named case studies below for verified project work.",
-    rows: [
-      {
-        id: "technology-software",
-        sector: "Technology and software firms",
-        challenge:
-          "A finance lead wants to see how an approval moves through your product. IT needs to check the integration requirements.",
-        approach:
-          "Give the sponsor a workflow they can share, with approved technical details and a demo request that names the task to demonstrate.",
-        evidenceLabel: "Capability fit",
-        isCapabilityOnly: true,
-      },
-      {
-        id: "consultancies-advisory",
-        sector: "Consultancies and advisory firms",
-        challenge:
-          "A director comparing proposals needs to know whether they are buying a diagnosis, a roadmap or hands-on delivery.",
-        approach:
-          "Show a representative engagement from opening question to final deliverable. Explain what your consultants owned and what decision the work enabled.",
-        evidenceLabel: "Capability fit",
-        isCapabilityOnly: true,
-      },
-      {
-        id: "corporate-training",
-        sector: "Corporate training providers",
-        challenge:
-          "HR needs to check the level, language and format of a programme with the department head who will send the team.",
-        approach:
-          "Give team bookings their own route. Capture group size, starting skill level and what the employer wants participants to do afterwards.",
-        evidenceLabel: "Capability fit",
-        isCapabilityOnly: true,
-      },
-      {
-        id: "outsourced-business-services",
-        sector: "Outsourced business services",
-        challenge:
-          "A regional office may need temporary setup support now and ongoing operations later. Each involves different responsibilities.",
-        approach:
-          "Separate mobilisation from recurring work. Show the handover point and let the buyer enquire about the phase they need.",
-        evidenceLabel: "Capability fit",
-        isCapabilityOnly: true,
-      },
-    ],
-    contextLine:
-      "With regional headquarters and enterprise buyers evaluating vendors across Riyadh, giving each stakeholder clear technical and commercial detail helps your team reach the shortlist.",
-    cta: {
-      label: "Discuss Your Sector",
-      kind: "link",
-      href: "/contact-us",
-    },
-    bridgeLine:
-      "Before we recommend a larger build, we set the scope around one priority engagement.",
   },
   process: {
     eyebrow: "HOW WE WORK",
-    heading: "How we set the scope before you commit budget",
+    heading: "We find what is leaking before we recommend what to build",
     supportingStatement:
-      "We examine a recent opportunity, trace the current buyer route and test the sales handover before expanding the scope.",
+      "Before we ask for a larger commitment, we explain what we found, why it matters and what to do first.",
     stages: [
       {
         number: "01",
-        title: "Choose a priority",
+        title: "Understand the business",
         whatHappens:
-          "A recent opportunity you wanted, the questions the buyer asked and what made the work commercially worthwhile.",
-        whatToExpect: "Decides which engagement the first phase should support.",
+          "We start with your offer, your customers and how an enquiry becomes revenue.",
+        whatToExpect:
+          "You receive: a one-page summary of how money flows through your business, which we check with you.",
         image: processTeamImg,
       },
       {
         number: "02",
-        title: "Check the current route",
+        title: "Investigate the bottleneck",
         whatHappens:
-          "Follow a buyer from the search result to the page, its evidence and the first reply. Include both language routes where relevant.",
+          "We walk the whole path: the ad, the page, the tracking and the follow-up.",
         whatToExpect:
-          "Decides whether the first fix belongs in targeting, content, the form or the sales handover.",
+          "You receive: a short audit naming where enquiries are lost and what each leak costs.",
         image: processAuditImg,
       },
       {
         number: "03",
-        title: "Agree the scope",
+        title: "Agree the priorities",
         whatHappens:
-          "Identify the pages, campaigns and integrations that need work, along with who can approve technical claims and language.",
+          "We rank the fixes by commercial impact, not by service line.",
         whatToExpect:
-          "Decides what is included, what your team supplies and which changes can wait.",
-        image: processAnalyticsImg,
+          "You receive: a plan that says what to fix first and what to leave alone.",
+        image: processWebImg,
       },
       {
         number: "04",
-        title: "Test the handover",
+        title: "Implement the solution",
         whatHappens:
-          "Submit a representative enquiry. Check what the buyer sees and what the receiving consultant gets.",
+          "One team builds the site or app in Arabic and English, launches the campaigns, sets up tracking and connects the CRM or WhatsApp follow-up.",
         whatToExpect:
-          "Confirms whether the request arrives once, with the correct service and owner.",
-        image: processWebImg,
+          "You receive: working systems, not recommendations to hand to other vendors.",
+        image: processAnalyticsImg,
       },
       {
         number: "05",
-        title: "Review opportunities",
+        title: "Measure and improve",
         whatHappens:
-          "Examine actual enquiries with the sales lead. Separate meetings held, proposals requested and unsuitable requests.",
+          "We report on calls, enquiries and orders, not clicks, and adjust every month.",
         whatToExpect:
-          "Decides what to improve, pause or expand in the next phase.",
+          "You receive: a monthly report tied to your business results.",
         image: processDashboardImg,
       },
     ],
-    cta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
-    },
-    bridgeLine: "Here are two B2B website projects you can inspect.",
+    cta: { label: "Book a growth audit", kind: "modal" },
+    bridgeLine:
+      "A conversation about the commercial side of your business, not a sales pitch.",
   },
   proof: {
-    eyebrow: "PROOF AND CASE STUDIES",
-    heading: "What changed for InnovWayz and Scorpion Arabia",
+    eyebrow: "PROOF SECTION",
+    heading: "Results from sites we built and campaigns we ran",
     supportingStatement:
-      "Inspect how we structured service pages, resolved technical indexing issues and connected proposal requests to the information buyers use to evaluate the work.",
+      "These results show what happened in those projects (each labelled by market); they are not a forecast or guarantee.",
     caseStudies: [
       {
-        id: "innovwayz",
-        title: "InnovWayz: from a specialist service page to an enquiry",
-        client: "InnovWayz",
-        locationLabel: "B2B Services",
+        id: "dental-clinic",
+        title: "Dental clinic (India): 72 new patient leads in 30 days",
+        client: "Dental clinic (India)",
+        locationLabel: "India · Healthcare",
         isLocalCity: false,
-        headlineMetric: "Indexed",
-        headlineMetricLabel: "PDPL service page confirmed in search index",
+        headlineMetric: "72",
+        headlineMetricLabel: "New patient leads in 30 days (18 Mar–16 Apr 2025)",
         secondaryMetrics: [
-          { value: "Reusable", label: "Service page layouts" },
-          { value: "Connected", label: "Enquiry-to-email routing" },
+          { value: "36,000+", label: "Impressions" },
+          { value: "Build · Advertise · Convert", label: "Stages fixed" },
         ],
         challenge:
-          "InnovWayz needed a website it could maintain as its services evolved. One specialist service page also had an indexing issue.",
+          "A clinic in a crowded market wanted more patients searching for higher-value treatments such as root canals.",
         whatChanged:
-          "We built reusable service layouts, connected the enquiry forms to email and investigated why the PDPL service page was missing from the search index.",
+          "Google Ads around high-intent dental searches, a dedicated treatment landing page, improved local visibility and conversion tracking.",
         measuredOutcome:
-          "We confirmed that the affected page was indexed. The team also had a consistent layout for new services and a working email route for prospective clients.",
+          "72 new patient leads in 30 days (18 Mar–16 Apr 2025) from 36,000+ impressions.",
         whyItMatters:
-          "When a specialist service page is missing from the search index or hard to update, prospective buyers never see the work you can deliver.",
-        ctaLabel: "Read the InnovWayz Case Study",
-        href: "/case-studies/innovwayz-website-case-study",
-        image: processWebImg,
-        imageAlt: "InnovWayz service page with a project enquiry option",
+          "Connecting treatment-specific landing pages with high-intent search turns ad clicks into booked patients.",
+        ctaLabel: "Explore Case Studies",
+        href: "/case-studies",
+        image: dentalImg,
+        imageAlt: "Dental clinic Google Ads reporting dashboard",
       },
       {
-        id: "scorpion-arabia",
-        title: "Scorpion Arabia: helping a buyer request a technical proposal",
-        client: "Scorpion Arabia",
-        locationLabel: "Infrastructure & B2B",
+        id: "eazy-bike-repairs",
+        title: "Eazy Bike Repairs (India): 340+ phone calls in 30 days",
+        client: "Eazy Bike Repairs (India)",
+        locationLabel: "India · Local Services",
         isLocalCity: false,
-        headlineMetric: "More",
-        headlineMetricLabel: "Client-reported conversions and form submissions",
+        headlineMetric: "340+",
+        headlineMetricLabel: "Phone calls in 30 days",
         secondaryMetrics: [
-          { value: "By Application", label: "Methods organised for buyers" },
-          { value: "Integrated", label: "Technical proposal request route" },
+          { value: "19,500+", label: "Impressions" },
+          { value: "2,370+", label: "Website visits" },
         ],
         challenge:
-          "Scorpion Arabia offers several trenchless infrastructure methods. Prospective clients needed enough information to judge which method might suit a site before requesting a technical proposal.",
+          "A suspended Google Ads account after earlier agencies wasted spend on poor-quality leads.",
         whatChanged:
-          "We organised the methods by application, connected them with equipment and project examples, and placed the proposal request beside the information buyers used to evaluate the work.",
+          "Restored the account, rebuilt campaigns around high-intent searches such as doorstep bike servicing, set up call and analytics tracking.",
         measuredOutcome:
-          "Scorpion Arabia reported more conversions and form submissions after the rebuild.",
+          "340+ phone calls in 30 days from 19,500+ impressions and 2,370+ website visits.",
         whyItMatters:
-          "Putting technical method details, equipment context and project examples beside the proposal form helps buyers evaluate fit before reaching out.",
-        ctaLabel: "Read the Scorpion Arabia Case Study",
-        href: "/case-studies/scorpion-arabia-enterprise-website-case-study",
-        image: processDashboardImg,
-        imageAlt:
-          "Scorpion Arabia technical service and proposal request experience",
+          "Restoring account structure and call tracking recovers lost local demand fast.",
+        ctaLabel: "Explore Case Studies",
+        href: "/case-studies",
+        image: bikeRepairImg,
+        imageAlt: "Eazy Bike Repairs campaign results",
+      },
+      {
+        id: "tumblewash",
+        title: "TumbleWash (India): 436% reported ROAS and 477+ monthly calls",
+        client: "TumbleWash (India)",
+        locationLabel: "India · Local Services",
+        isLocalCity: false,
+        headlineMetric: "436%",
+        headlineMetricLabel: "Reported ROAS (Aug–Nov 2024)",
+        secondaryMetrics: [
+          { value: "170 → 477+", label: "Monthly calls" },
+          { value: "Advertise · Convert", label: "Stages fixed" },
+        ],
+        challenge: "Rs 2,000 a day in ads producing unqualified leads.",
+        whatChanged:
+          "Rebuilt the keyword structure, rewrote ads, redesigned the landing page with a shorter form, adjusted bids by device and time of day.",
+        measuredOutcome:
+          "436% reported ROAS; monthly calls up from 170 to 477+ (Aug–Nov 2024).",
+        whyItMatters:
+          "Matching keyword intent with a focused landing page turns wasted daily budget into steady call volume.",
+        ctaLabel: "Read TumbleWash Case Study",
+        href: "/case-studies/Tumblewash-Casestudy",
+        image: tumblewashImg,
+        imageAlt: "TumbleWash Google Ads and landing page results",
       },
     ],
+    pullQuote: {
+      quote:
+        "We thought Google Ads didn't work. Now, we're getting 15 to 20 quality calls every day.",
+      attribution: "TumbleWash",
+    },
     cta: {
-      label: "Explore All Case Studies",
+      label: "Explore all case studies",
       kind: "link",
       href: "/case-studies",
     },
     bridgeLine:
-      "Good reporting should match what your sales team actually experiences.",
+      "Whatever your sector, we start by finding where the path from click to customer leaks, then fix that first.",
   },
-  whyBixeltek: {
-    eyebrow: "WHY BIXELTEK",
-    heading: "When leads look good in the report and poor to sales",
+  industries: {
+    eyebrow: "INDUSTRIES",
+    heading: "Industries we build and market for in Riyadh",
     supportingStatement:
-      "Here is what your team notices when marketing and sales are disconnected, and where we can help:",
-    points: [
+      "Built for Riyadh's corporate, regional-HQ, healthcare, retail and real estate sectors.",
+    rows: [
       {
-        lead: "The campaign generates calls, but many come from existing customers.",
-        body: "Compare the searches and ads with the requests. Refine targeting and give existing customers a clear support route.",
+        id: "b2b-technology",
+        sector: "B2B and technology",
+        challenge:
+          "Enterprise and regional-headquarters buyers research suppliers for weeks, involve several decision-makers and judge credibility before they ever call.",
+        approach:
+          "A credibility-led bilingual site, intent-led Google Ads and SEO, CRM routing and fast follow-up that keeps each account warm.",
+        evidenceLabel: "Enterprise B2B Pipeline & CRM Routing",
+        isCapabilityOnly: true,
       },
       {
-        lead: "Suitable companies visit, but still ask what a package includes.",
-        body: "Work with your delivery lead to spell out the deliverable, the client’s responsibilities and a relevant example.",
+        id: "dental-healthcare",
+        sector: "Dental and healthcare",
+        challenge:
+          "Clinics across a very large city compete for the same \"near me\" searches in Arabic and English, and a missed call is a lost patient.",
+        approach:
+          "A bilingual treatment-led website, Google Ads and Maps visibility, call tracking and instant appointment follow-up on WhatsApp.",
+        evidenceLabel: "Dental clinic (India): 72 leads in 30 days",
+        evidenceHref: "/dental-marketing",
       },
       {
-        lead: "A suitable enquiry arrives, but the first reply sends the buyer to another inbox.",
-        body: "Review routing and field mapping so the consultant receives the service, source and requirement together.",
+        id: "ecommerce-d2c",
+        sector: "Ecommerce and D2C",
+        challenge:
+          "Paid traffic is easy to buy and hard to turn into profitable orders, and buyers expect Arabic pages and familiar local payment options.",
+        approach:
+          "A fast store build on Shopify or WooCommerce, Google, Snapchat and Meta campaigns tied to products, order and checkout tracking.",
+        evidenceLabel: "TumbleWash (India): 436% ROAS, 477+ calls/mo",
+        evidenceHref: "/case-studies/Tumblewash-Casestudy",
       },
       {
-        lead: "One campaign brings fewer forms but more proposal requests.",
-        body: "Review sales outcomes alongside spend before deciding which campaign deserves more budget.",
+        id: "real-estate-construction",
+        sector: "Real estate and construction",
+        challenge:
+          "Developers and brokers sell high-value units and contracts, and the first business to reply on WhatsApp usually wins the viewing or the tender conversation.",
+        approach:
+          "Project and listing pages, Google and Snapchat campaigns by district, and lead routing that reaches a sales agent in minutes.",
+        evidenceLabel: "District-level project lead capture",
+        isCapabilityOnly: true,
       },
     ],
     cta: {
-      label: "Explore All Case Studies",
-      kind: "link",
-      href: "/case-studies",
+      label: "Book a growth audit",
+      kind: "modal",
+    },
+    bridgeLine:
+      "Transparent pricing in SAR separates build, media and management.",
+  },
+  whyBixeltek: {
+    eyebrow: "PRICING STRUCTURE",
+    heading: "What web development and digital marketing cost in Riyadh",
+    supportingStatement:
+      "You pay for three separate things, and agencies often blur them together. Scope sets the price, not the size of the agency:",
+    points: [
+      {
+        lead: "Build: a one-off project fee for the website, store or app, set by scope.",
+        body: "Fixed scope and fixed price agreed before work starts — bilingual Arabic/English websites, ecommerce or RTL mobile apps.",
+      },
+      {
+        lead: "Media: the budget you pay Google, Snapchat, TikTok or Meta directly.",
+        body: "Saudi VAT is 15%, paid directly to the ad platforms.",
+      },
+      {
+        lead: "Management: the monthly fee for running ads, SEO and reporting.",
+        body: "Saudi market range (Abbacus Technologies 2026 guide): SAR 1,500–5,000 (small), SAR 5,000–15,000 (medium), SAR 20,000+ (enterprise), or 10%–20% of monthly ad spend.",
+      },
+      {
+        lead: "Growth audit & Automation setup.",
+        body: "We find where enquiries leak and what fixing it is worth, and price CRM and WhatsApp automation as a project or folded into the retainer.",
+      },
+    ],
+    cta: {
+      label: "Book a growth audit",
+      kind: "modal",
     },
   },
   thinking: {
-    eyebrow: "COMPANY PHILOSOPHY",
-    heading: "Be precise about the work",
+    eyebrow: "HOW WE ENGAGE",
+    heading: "Scope sets the price, not the size of the agency",
     paragraphs: [
-      "When we write about a project, we want to know what the client asked for, what your team delivered and what you can substantiate. “We migrated the reporting system and trained the finance team” gives a buyer something concrete to evaluate. That is the standard we bring to your service pages and to our own case studies.",
+      "We structure engagements in four clear parts: a Growth Audit to locate where enquiries leak, a fixed-scope Build Project for your bilingual site, store or app, Monthly Management with a short minimum term so you can judge results before committing longer, and Automation Setup for CRM and WhatsApp follow-up (Saudi PDPL compliant).",
     ],
     image: automationImg,
     cta: {
-      label: "Read Our Story",
-      kind: "link",
-      href: "/about-us",
+      label: "Book a growth audit",
+      kind: "modal",
     },
   },
   localRelevance: {
-    eyebrow: "SERVING RIYADH",
-    heading: "Built for enterprise buyers evaluating partners in Riyadh",
+    eyebrow: "AREAS WE SERVE",
+    heading: "Where we work across Riyadh",
     paragraphs: [
-      "Whether you are a technology firm, a consultancy, a corporate training provider or an outsourced business services team serving Riyadh, your website and campaigns need to give the first person who finds you enough evidence to recommend you to the colleagues who approve a proposal.",
-      "We align Arabic and English buyer routes, technical scope details and CRM follow-up so procurement, IT and leadership stakeholders get clear answers before the discovery call.",
+      "Our team works with businesses across Riyadh in Arabic and English, remotely and on site by arrangement. Riyadh is a very wide city, and local search results change from one district to the next, so we build campaigns and landing pages around where your customers actually are: Olaya & Central Riyadh (Olaya, Al Wurud, Al Sulaimaniyah, Al Mohammadiyah), North Riyadh & KAFD (King Abdullah Financial District, Al Malqa, Hittin, Al Yasmin, Al Narjis, Diriyah), East Riyadh (Al Malaz, Al Rawdah, Al Nuzha, Al Murabba), and South & Industrial (Al Aziziyah, Al Shifa, Second Industrial City).",
+      "Outside Riyadh? We also work with clients in Jeddah, Eastern Province, Hyderabad, Toronto, Vancouver and Mississauga.",
     ],
+    office: {
+      label: "Registered Office & Service Model",
+      address:
+        "Bixeltek, 3rd Floor, Nahid Plaza, beside AR Banquet, Salar Jung Colony, Toli Chowki, Hyderabad, Telangana 500008, India · Serving Riyadh remotely (UTC+3 / UTC+5:30)",
+    },
     cta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
+      label: "Book a growth audit",
+      kind: "modal",
     },
     bridgeLine:
-      "Here are the questions B2B teams in Riyadh ask about scope, language and measurement.",
+      "Here are the 10 questions Riyadh businesses ask before choosing a partner.",
     image: riyadhSkylineImg,
   },
   faq: {
     eyebrow: "FREQUENTLY ASKED QUESTIONS",
-    heading: "Questions about scope, language and measurement",
+    heading:
+      "Choosing a web development and digital marketing partner in Riyadh",
     items: [
       {
+        question: "What does a digital marketing agency in Riyadh actually do?",
+        answer:
+          "A good one finds where you lose enquiries before selling you channels. At Bixeltek that means building the website or app, running Google Ads, Meta Ads, Snapchat and SEO, then tracking and following up every call, form and WhatsApp message.",
+      },
+      {
+        question: "Can one team handle my website and my marketing?",
+        answer:
+          "Yes, and it is why we exist. When the landing page is the problem, the same team fixes the page, so you never wait while a developer and an ad agency pass blame between them.",
+      },
+      {
         question:
-          "How should we choose a digital marketing agency in Riyadh for B2B work?",
+          "How do I know whether my problem is the ads, the website or the follow-up?",
         answer:
-          "Ask each agency to walk through one service you sell. Which searches would it pursue? What would the buyer see? How would it learn whether the enquiry became a proposal? A relevant project and clear answers give you a practical way to compare agencies.",
+          "Send us your numbers in a growth audit. We trace one enquiry from the ad to the reply and show where it stalls: a mismatched page, untracked calls or slow follow-up.",
       },
       {
-        question: "Should we run campaigns in Arabic, English or both?",
+        question: "Should I start with Google Ads or SEO?",
         answer:
-          "Start with the language buyers use in calls, emails and project briefs. They may research in Arabic and circulate a technical document in English. We can plan search campaigns for both audiences. Agree the terminology, destination page and person handling replies in each language before launch.",
+          "Google Ads can bring enquiries within weeks if the site converts. SEO compounds over months and suits B2B buyers who research before they call. Many Riyadh businesses run both. The audit tells you which leak is larger, and we start there.",
       },
       {
         question:
-          "Can we improve one service page without rebuilding our website?",
+          "How much does web development and digital marketing cost in Riyadh?",
         answer:
-          "Yes, if the platform supports the change. A focused pilot can cover one service, its case evidence, a campaign destination and an enquiry form. A wider rebuild should address a specific limitation, such as being unable to maintain the pages or route enquiries reliably.",
+          "Three separate costs apply: a one-off build fee set by scope, the media you pay the ad platform, and a monthly management fee. See the pricing section above for the Saudi market range in SAR.",
       },
       {
-        question: "What if most of our work comes through referrals?",
+        question: "How do you measure results?",
         answer:
-          "Start with the page your contacts forward after introducing you. If it explains the engagement and demonstrates your role in similar work, it can support sales already in progress. Paid search becomes worth testing when you also want to reach buyers outside that referral network.",
+          "By calls, enquiries and orders, not clicks. We set up call, form and WhatsApp tracking before ads go live, and report outcomes monthly.",
       },
       {
-        question: "How do we judge campaigns when sales take months to close?",
+        question:
+          "Can you improve my existing website or campaigns instead of starting again?",
         answer:
-          "Record the meeting, proposal and contract separately. Compare groups of enquiries that have had similar time to progress. If a campaign has been live for three weeks and a typical sale takes six months, review the briefs and meetings first.",
+          "Often, yes. We audit what you have first. If the site or account is sound, we fix the weak points. If it is the thing holding growth back, we say so and explain what to rebuild.",
       },
       {
-        question: "What information helps you price the work?",
+        question:
+          "Can you build and run everything in Arabic as well as English?",
         answer:
-          "Share the priority service, target markets, languages, website and systems that receive enquiries. One campaign page has a different scope from a bilingual website with CRM integration. Ask for development, ongoing management and media spend to be itemised.",
+          "Yes: we build bilingual sites with right-to-left layouts, and write ads and landing pages in Arabic and English with native-speaking review rather than machine translation.",
+      },
+      {
+        question:
+          "Do you work with Riyadh businesses if your team is not in the city?",
+        answer:
+          "Yes. Bixeltek is based in Hyderabad and works with clients in Saudi Arabia, Canada and the US. We build campaigns around Riyadh customers, align to Saudi business hours, and meet by video call.",
+      },
+      {
+        question: "What happens when I get in touch?",
+        answer:
+          "We reply within one working day. A short call covers your offer, customers and what you have tried. Then you receive a growth audit that says where to start, including if the answer is something you do not need from us.",
       },
     ],
     cta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
+      label: "Book a growth audit",
+      kind: "modal",
     },
   },
   finalCta: {
-    eyebrow: "LET'S TALK",
-    heading: "Which service should be bringing you better enquiries?",
-    body: "Share your website and choose the service you’d like to discuss. For our first conversation, think of one recent enquiry your sales team wanted more of. It gives us a starting point for deciding whether to work on the campaign, the page or the follow-up.",
+    eyebrow: "BOOK A GROWTH AUDIT",
+    heading: "Tell us where your enquiries are getting stuck",
+    body: "Tell us what you sell, who buys it and what you have already tried. We will look at your website, your ads and how enquiries are handled, then tell you honestly where we would start, including if there is something you do not need from us.",
     primaryCta: {
-      label: "Discuss Your Project",
-      kind: "link",
-      href: "/contact-us",
+      label: "Book a growth audit",
+      kind: "modal",
     },
   },
 };

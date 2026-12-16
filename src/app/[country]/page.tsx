@@ -1,7 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 import { Footer } from "@/sections/Footer";
 import CountryClientPage from "@/country-page/CountryClientPage";
 import { COUNTRY_ROUTES, findCountryRoute } from "@/country-page/data/registry";
@@ -89,7 +89,7 @@ export default function CountryPage({ params }: { params: RouteParams }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }) }}
       />
-      <Whiteheader />
+      <Header />
       <CountryClientPage data={data} />
       <Footer />
     </>

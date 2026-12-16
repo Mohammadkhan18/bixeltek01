@@ -44,7 +44,7 @@ import heroImg from '@/assets/google-ads-hero.png'
 import overviewImg from "@/assets/google-ads-overview.jpg";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-google-ads.png";
 
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 

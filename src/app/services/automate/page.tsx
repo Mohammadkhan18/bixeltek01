@@ -35,7 +35,7 @@ import {
 import { ServiceFAQ } from "@/components/services/common";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 import ProofPointsBar from "@/components/Home2/ProofPointsBar";
 
 import automateHeroImg from "@/assets/automate-hero.png";
@@ -97,7 +97,7 @@ export default function AutomatePillarPage() {
   return (
     <PillarModalProvider>
       <main className="min-h-screen bg-white">
-        <Whiteheader />
+        <Header />
 
         {/* 01. Hero */}
         <PillarHero
