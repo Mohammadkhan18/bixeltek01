@@ -264,7 +264,7 @@ export const jeddahCityData: CityPageData = {
           "Lead-generation and ecommerce campaigns across Meta, Snapchat and TikTok tied to real enquiries and orders.",
         whatItShouldImprove: "Cost per qualified lead and ROAS",
         ctaLabel: "Meta, Snapchat & TikTok Ads",
-        href: "/services/meta-ads",
+        href: "/saudi-arabia/jeddah/meta-ads",
       },
       {
         id: "seo",
@@ -377,7 +377,7 @@ export const jeddahCityData: CityPageData = {
           "Lead-generation and ecommerce campaigns where Saudi audiences spend their time, tied to real enquiries and orders.",
         image: metaAdsImg,
         imageAlt: "Social ads Meta Snapchat TikTok in Jeddah",
-        href: "/services/meta-ads",
+        href: "/saudi-arabia/jeddah/meta-ads",
         ctaLabel: "Meta, Snapchat & TikTok Ads",
       },
       {

@@ -293,7 +293,7 @@ export const dammamCityData: CityPageData = {
         whatItShouldImprove:
           "Dealer specification views and qualified trade enquiries alongside video engagement.",
         ctaLabel: "Explore Meta Ads Management",
-        href: "/services/meta-ads",
+        href: "/saudi-arabia/dammam/meta-ads",
       },
       {
         id: "mobile-app-development",
@@ -423,7 +423,7 @@ export const dammamCityData: CityPageData = {
           "Targeted Facebook and Instagram campaigns for industrial awareness, event promotion and lead retargeting.",
         image: metaAdsImg,
         imageAlt: "Meta Ads management for Dammam businesses",
-        href: "/services/meta-ads",
+        href: "/saudi-arabia/dammam/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {
