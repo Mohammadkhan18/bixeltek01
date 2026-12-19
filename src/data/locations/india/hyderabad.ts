@@ -273,7 +273,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Demand generation, product discovery and enquiries or orders from social campaigns.",
         ctaLabel: "Explore Meta Ads Management",
-        href: "/services/meta-ads",
+        href: "/india/hyderabad/meta-ads",
       },
       {
         id: "seo-services",
@@ -408,7 +408,7 @@ export const hyderabadCityData: CityPageData = {
           "Full-funnel Facebook and Instagram campaigns with audience segmentation, creative testing and conversion tracking.",
         image: metaAdsImg,
         imageAlt: "Meta Ads campaign performance and paid social strategy in Hyderabad",
-        href: "/services/meta-ads",
+        href: "/india/hyderabad/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {
