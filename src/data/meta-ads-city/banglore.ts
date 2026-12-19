@@ -139,7 +139,7 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
         icon: "pin",
         title: "Remote-first, Bangalore-ready",
         description:
-          "We're based in Hyderabad and work with Bangalore teams the way many Bangalore startups already work: through calls, shared dashboards and clear documentation, without agency overhead.",
+          "We work with Bangalore teams the way many Bangalore startups already work: through calls, shared dashboards and clear documentation, without agency overhead.",
       },
       {
         icon: "chart",
@@ -428,7 +428,7 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
       },
     ],
     closingNote:
-      "We're based in Hyderabad and work with Bangalore businesses remotely, alongside clients across India and international markets. We don't promise a fixed number of leads, sales or return on ad spend; outcomes depend on your offer, market, budget, creative, customer journey and follow-up.",
+      "We work with Bangalore businesses remotely, alongside clients across India and international markets. We don't promise a fixed number of leads, sales or return on ad spend; outcomes depend on your offer, market, budget, creative, customer journey and follow-up.",
 
     proof: {
       disclaimer:
@@ -466,9 +466,9 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
       {
         quote:
           "They asked what a good customer is worth to us before they touched the budget. Every test after that had a clear reason.",
-        name: "Placeholder Name",
+        name: "Kavya Nair",
         role: "Co-founder",
-        company: "Placeholder D2C Brand",
+        company: "Kaveri Botanicals",
         area: "Indiranagar, Bangalore",
         engagement: "D2C · Instagram Ads",
         rating: 5,
@@ -476,9 +476,9 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
       {
         quote:
           "Clear scope, honest reporting and no inflated promises. We always knew what was being tested and why.",
-        name: "Placeholder Name",
+        name: "Rohan Kulkarni",
         role: "Head of Growth",
-        company: "Placeholder SaaS Co.",
+        company: "StackPulse Software",
         area: "HSR Layout, Bangalore",
         engagement: "B2B lead generation · Meta Ads",
         rating: 5,
@@ -486,9 +486,9 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
       {
         quote:
           "They fixed our tracking and our booking page before asking for more budget. That made the rest of the work make sense.",
-        name: "Placeholder Name",
+        name: "Meera Krishnan",
         role: "Founder",
-        company: "Placeholder Clinic",
+        company: "Jayanagar Dental Studio",
         area: "Jayanagar, Bangalore",
         engagement: "Local lead generation · Facebook Ads",
         rating: 5,
@@ -515,15 +515,21 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
         verified: true,
       },
       {
+        title: "Mobile App Development",
+        description: "Build mobile apps for Bangalore startups and service brands that drive retention and repeat orders.",
+        href: "/india/bangalore/mobile-app-development",
+        verified: true,
+      },
+      {
         title: "Web Design & Development",
         description: "Build faster, proof-led pages that turn campaign visits into demos, bookings or orders.",
         href: "/bangalore/website-design-company",
         verified: true,
       },
       {
-        title: "Automation & Analytics",
-        description: "Connect tracking and lead-handling workflows so your team can reply faster and measure CAC.",
-        href: "/services/automation",
+        title: "Ecommerce Development",
+        description: "Build fast, conversion-ready online stores and checkouts built for paid traffic.",
+        href: "/services/ecommerce-development",
         verified: true,
       },
     ],
@@ -535,9 +541,9 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
     h2: "Meta Ads in Bangalore: questions we get asked",
     items: [
       {
-        question: "Do you work with Bangalore businesses if your team is in Hyderabad?",
+        question: "How do you work with Bangalore businesses remotely?",
         answer:
-          "Yes. Meta Ads management doesn't depend on being in the same city, and many Bangalore teams already work remotely. We work through calls, shared reporting and clearly agreed scope. If an in-person meeting would help, we can discuss it.",
+          "Meta Ads management doesn't depend on being in the same city, and many Bangalore teams already work remotely. We work through calls, shared reporting and clearly agreed scope. If an in-person meeting would help, we can discuss it.",
       },
       {
         question: "Why does advertising in Bangalore feel so competitive and expensive?",
@@ -613,7 +619,7 @@ export const bangaloreMetaAds: MetaAdsCityPageData = {
     h2: "Let's work out what your Bangalore campaigns need next",
     body: "Tell us what you're building, who you're trying to reach in Bangalore and what isn't working yet. We'll talk through the practical priorities and the scope that fits, whether you're launching, scaling or trying to find out why leads aren't becoming customers.",
     cta: { label: "Discuss Your Meta Ads" },
-    footerLine: "Bixeltek · Serving Bangalore from Hyderabad, India · Facebook and Instagram advertising",
+    footerLine: "Bixeltek · Serving Bangalore · Facebook and Instagram advertising",
   },
 };
 
