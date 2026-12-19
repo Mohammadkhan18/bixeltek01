@@ -295,7 +295,7 @@ export const khobarCityData: CityPageData = {
         whatItShouldImprove:
           "Offer visibility among relevant audiences and completion of the defined booking or shopping action.",
         ctaLabel: "Explore Meta Ads Management",
-        href: "/services/meta-ads",
+        href: "/saudi-arabia/khobar/meta-ads",
       },
       {
         id: "ecommerce-development",
@@ -426,7 +426,7 @@ export const khobarCityData: CityPageData = {
           "Instagram and Facebook campaigns for hospitality, retail and clinics with creative testing and booking attribution.",
         image: metaAdsImg,
         imageAlt: "Meta Ads management for Al Khobar businesses",
-        href: "/services/meta-ads",
+        href: "/saudi-arabia/khobar/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {

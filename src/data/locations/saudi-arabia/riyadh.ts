@@ -263,8 +263,8 @@ export const riyadhCityData: CityPageData = {
         whatWeDo:
           "Lead-generation and ecommerce campaigns across Meta, Snapchat and TikTok tied to real enquiries and orders.",
         whatItShouldImprove: "Cost per qualified lead and ROAS",
-        ctaLabel: "Social media management",
-        href: "/saudi-arabia/riyadh/social-media-management",
+        ctaLabel: "Meta Ads management",
+        href: "/saudi-arabia/riyadh/meta-ads",
       },
       {
         id: "seo",
@@ -377,8 +377,8 @@ export const riyadhCityData: CityPageData = {
           "Lead-generation and ecommerce campaigns where Saudi audiences spend their time, tied to real enquiries and orders.",
         image: metaAdsImg,
         imageAlt: "Social ads Meta Snapchat TikTok in Riyadh",
-        href: "/saudi-arabia/riyadh/social-media-management",
-        ctaLabel: "Social media management",
+        href: "/saudi-arabia/riyadh/meta-ads",
+        ctaLabel: "Meta Ads management",
       },
       {
         id: "seo-services",

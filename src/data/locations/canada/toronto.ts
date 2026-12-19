@@ -264,7 +264,7 @@ export const torontoCityData: CityPageData = {
           "Lead-generation and sales campaigns on Facebook and Instagram, targeted by neighbourhood and by language across the GTA.",
         whatItShouldImprove: "Cost per qualified lead and ROAS",
         ctaLabel: "Meta Ads management",
-        href: "/services/meta-ads",
+        href: "/canada/toronto/meta-ads",
       },
       {
         id: "seo",
@@ -377,7 +377,7 @@ export const torontoCityData: CityPageData = {
           "Lead-generation and sales campaigns on Facebook and Instagram, targeted by neighbourhood and by language across the GTA.",
         image: metaAdsImg,
         imageAlt: "Meta Ads management in Toronto",
-        href: "/services/meta-ads",
+        href: "/canada/toronto/meta-ads",
         ctaLabel: "Meta Ads management",
       },
       {
