@@ -117,6 +117,25 @@ export interface CityWhyPoint {
   body: string;
 }
 
+export interface CityInsightItem {
+  title: string;
+  excerpt: string;
+  date: string;
+  readTime: string;
+  href: string;
+  image: StaticImageData | string;
+  imageAlt: string;
+}
+
+export interface CityInsightsData {
+  eyebrow?: string;
+  heading: string;
+  description: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+  items: CityInsightItem[];
+}
+
 export interface CityFaqItem {
   question: string;
   answer: string;
@@ -153,6 +172,11 @@ export interface CityPageData {
     h1: string;
     supportingStatement: string;
     body: string;
+    slides?: {
+      eyebrow: string;
+      h1: string;
+      body: string;
+    }[];
     primaryCta: CityCta;
     secondaryCta: CityCta;
     recognitionLines: string[];
@@ -244,6 +268,7 @@ export interface CityPageData {
     points: CityWhyPoint[];
     cta: CityCta;
   };
+  insights?: CityInsightsData;
   thinking: {
     eyebrow: string;
     heading: string;

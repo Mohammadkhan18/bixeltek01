@@ -16,6 +16,28 @@ import type { CountryPageData } from "../types";
 import guerrImg from "@/assets/guerr-case-study-1.jpeg";
 import omaImg from "@/assets/oma-casestudy.png";
 import cloudUpskillImg from "@/assets/cloudupskill-casestudy.png";
+import dentalImg from "@/assets/dental-clinic.jpg";
+import medicalImg from "@/assets/medical-clinics-overview.jpg";
+import physiotherapyImg from "@/assets/physiotherapy-overview.jpg";
+import pharmaImg from "@/assets/pharma-healthcare-overview.jpg";
+import hvacImg from "@/assets/hvac.jpg";
+import plumbingImg from "@/assets/plumbing-overview.jpg";
+import landscapingImg from "@/assets/landscaping-overview.jpg";
+import realEstateImg from "@/assets/real-estate-overview.jpg";
+import constructionImg from "@/assets/constructing-overview.jpg";
+import legalImg from "@/assets/legal-overview.jpg";
+import retailImg from "@/assets/retail-overview.jpg";
+import fashionImg from "@/assets/fashion-overview.jpg";
+import foodImg from "@/assets/food-beverage-overview.jpg";
+import techImg from "@/assets/technology-overview.jpg";
+import manufacturingImg from "@/assets/manufacturing-overview.jpg";
+import oilGasImg from "@/assets/oil-gas-overview.jpg";
+import automotiveImg from "@/assets/automative-overview.jpg";
+import telecomImg from "@/assets/web-and-mobile-overview.jpg";
+import hospitalityImg from "@/assets/hospitality-overview.jpg";
+import travelImg from "@/assets/travel-overview.jpg";
+import nonProfitImg from "@/assets/non-profit-overview.jpg";
+import governmentImg from "@/assets/consulting-overview.jpg";
 
 const SRC = {
   gastat2026: {
@@ -439,49 +461,136 @@ personas: {
 
   items: [
     {
-      icon: "store",
-      who: "Shops, showrooms and local businesses",
-      start: "Improve local visibility in Arabic and English, showcase products on WhatsApp and make it easier for customers to pay.",
-    },
-    {
-      icon: "shopping-bag",
-      who: "Online stores and direct-to-consumer brands",
-      start: "Build better online stores, simplify checkout and use WhatsApp to bring customers back.",
+      icon: "stethoscope",
+      who: "Dental Clinics",
+      image: dentalImg,
+      start: "Attract more cosmetic, implant, and general dentistry patients with bilingual pages and seamless appointment bookings.",
     },
     {
       icon: "stethoscope",
-      who: "Clinics, hospitals and diagnostics",
-      start: "Attract more patients, provide bilingual experiences and simplify appointment bookings.",
+      who: "Medical Clinics",
+      image: medicalImg,
+      start: "Turn local Arabic and English searches into booked patient consultations with clear specialist profiles and WhatsApp follow-up.",
     },
     {
-      icon: "graduation-cap",
-      who: "Training centres, schools and academies",
-      start: "Promote programmes, capture admission enquiries and simplify student registrations.",
+      icon: "stethoscope",
+      who: "Physiotherapy",
+      image: physiotherapyImg,
+      start: "Help patients find the right rehabilitation and therapy services nearby and book sessions without friction.",
     },
     {
-      icon: "building-2",
-      who: "Real estate and construction",
-      start: "Showcase properties and projects, qualify enquiries and organize viewings and site visits.",
+      icon: "shield",
+      who: "Pharma & Healthcare",
+      image: pharmaImg,
+      start: "Build clinical authority, meet regulatory expectations, and connect healthcare buyers and providers to your capabilities.",
     },
     {
-      icon: "factory",
-      who: "Suppliers, contractors and manufacturers",
-      start: "Present your products and services, reach business buyers and streamline quotation requests.",
+      icon: "hammer",
+      who: "HVAC",
+      image: hvacImg,
+      start: "Capture urgent cooling and maintenance requests with local search visibility and instant tap-to-call or WhatsApp dispatch.",
     },
     {
-      icon: "utensils",
-      who: "Restaurants, cafés and cloud kitchens",
-      start: "Enable direct ordering, simplify WhatsApp reorders and encourage repeat customers.",
+      icon: "hammer",
+      who: "Plumbing",
+      image: plumbingImg,
+      start: "Get your plumbing business found in local map packs and convert urgent mobile searches into booked service calls.",
     },
     {
       icon: "map-pin",
-      who: "Hotels, tour operators and event businesses",
-      start: "Reach more visitors, showcase experiences and simplify bookings with bilingual pages and WhatsApp updates.",
+      who: "Landscaping",
+      image: landscapingImg,
+      start: "Showcase residential and commercial landscaping projects and capture quote requests across Saudi neighborhoods.",
+    },
+    {
+      icon: "building-2",
+      who: "Real Estate",
+      image: realEstateImg,
+      start: "Showcase properties and developments in Arabic and English, qualify buyer enquiries, and schedule viewings faster.",
+    },
+    {
+      icon: "building",
+      who: "Construction",
+      image: constructionImg,
+      start: "Present contracting capabilities and completed projects to win more infrastructure and commercial tender enquiries.",
     },
     {
       icon: "scale",
-      who: "Accountants, lawyers and consultants",
-      start: "Showcase your expertise, build professional credibility and attract relevant clients.",
+      who: "Legal",
+      image: legalImg,
+      start: "Establish professional credibility, highlight practice areas clearly, and turn corporate and individual searches into consultations.",
+    },
+    {
+      icon: "store",
+      who: "Retail",
+      image: retailImg,
+      start: "Connect local showroom discovery with online shopping, mada and Apple Pay checkout, and WhatsApp customer support.",
+    },
+    {
+      icon: "shopping-bag",
+      who: "Fashion & Apparel",
+      image: fashionImg,
+      start: "Build fast mobile storefronts with Tabby and Tamara instalments, seasonal campaigns, and automated repeat-buyer flows.",
+    },
+    {
+      icon: "utensils",
+      who: "Food & Beverage",
+      image: foodImg,
+      start: "Drive direct online orders, simplify WhatsApp reorders, and turn first-time diners into loyal repeat customers.",
+    },
+    {
+      icon: "rocket",
+      who: "Technology & SaaS",
+      image: techImg,
+      start: "Clarify complex product value, capture qualified B2B demo requests, and automate lead nurturing into your CRM.",
+    },
+    {
+      icon: "factory",
+      who: "Manufacturing",
+      image: manufacturingImg,
+      start: "Structure searchable product catalogues and technical specifications so procurement buyers can request quotes faster.",
+    },
+    {
+      icon: "trending",
+      who: "Oil, Gas & Energy",
+      image: oilGasImg,
+      start: "Build high-trust bilingual B2B portals for energy suppliers and route RFQ enquiries straight to your sales team.",
+    },
+    {
+      icon: "truck",
+      who: "Automotive",
+      image: automotiveImg,
+      start: "Attract buyers searching for vehicles, parts, and service centres with localized campaigns and instant booking flows.",
+    },
+    {
+      icon: "smartphone",
+      who: "Telecom",
+      image: telecomImg,
+      start: "Simplify enterprise and consumer plan discovery, capture service enquiries, and automate customer onboarding.",
+    },
+    {
+      icon: "map-pin",
+      who: "Hospitality",
+      image: hospitalityImg,
+      start: "Showcase rooms, dining, and guest experiences in Arabic and English and increase direct bookings without middleman fees.",
+    },
+    {
+      icon: "plane",
+      who: "Travel & Tourism",
+      image: travelImg,
+      start: "Reach domestic and international visitors with curated itineraries, bilingual landing pages, and instant WhatsApp booking.",
+    },
+    {
+      icon: "users",
+      who: "Non-profit",
+      image: nonProfitImg,
+      start: "Communicate impact clearly, grow community engagement, and make donor and volunteer sign-ups effortless.",
+    },
+    {
+      icon: "briefcase-business",
+      who: "Government",
+      image: governmentImg,
+      start: "Deliver accessible, bilingual digital portals and public-service communications built for clarity, speed, and trust.",
     },
   ],
 

@@ -48,6 +48,28 @@ export const dammamCityData: CityPageData = {
     supportingStatement:
       "Help the buyer find the right part. Give your team the details to quote the work.",
     body: "If you’re looking for a digital marketing agency in Dammam, start with the last enquiry your sales team had to send back for more detail. We build product catalogues and service pages around what buyers need to check, reach them through search and advertising, and connect each request for quotation (RFQ) to the person who can price it.",
+    slides: [
+      {
+        eyebrow: "BIXELTEK | OIL & GAS · DAMMAM",
+        h1: "B2B Digital Marketing for Oil & Gas Suppliers in Dammam",
+        body: "Help procurement teams in Dammam find the right valves, fittings, and field services fast. We build Arabic and English technical catalogues, capture high-intent search demand, and route complete RFQs straight to your estimators.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · DAMMAM",
+        h1: "Turn Steel & Fabrication Enquiries in Dammam into Quotable Orders",
+        body: "Structure searchable steel grades, dimensions, and mill spec sheets for Eastern Province buyers. We pair B2B web architecture with Google Ads and CRM routing so your sales team quotes faster.",
+      },
+      {
+        eyebrow: "BIXELTEK | CONSTRUCTION · DAMMAM",
+        h1: "Win More Industrial & Contracting Projects Across Dammam",
+        body: "Showcase your EPC capabilities, safety standards, and completed Dammam site work in Arabic and English, attract project owners through search, and automate tender and site-visit follow-up.",
+      },
+      {
+        eyebrow: "BIXELTEK | LOGISTICS · DAMMAM",
+        h1: "Capture Port, Freight & Supply-Chain Demand in Dammam",
+        body: "Connect King Abdulaziz Port logistics and Eastern Province fleet services with buyers actively searching online, using clear service pages, targeted ads, and instant WhatsApp and CRM lead routing.",
+      },
+    ],
     primaryCta: {
       label: "Discuss Your Marketing Project",
       kind: "link",
@@ -654,6 +676,56 @@ export const dammamCityData: CityPageData = {
       kind: "link",
       href: "/case-studies",
     },
+  },
+  insights: {
+    eyebrow: "DAMMAM B2B INSIGHTS",
+    heading: "Latest Insights & Updates for Dammam",
+    description:
+      "Practical guides on industrial B2B catalogues, procurement SEO, Google Ads, and RFQ automation for Dammam suppliers and contractors.",
+    ctaLabel: "View All Articles",
+    ctaHref: "/blog",
+    items: [
+      {
+        title: "Structuring 2,000+ Industrial SKUs for Faster B2B Quotations in Dammam",
+        excerpt:
+          "How searchable part catalogues, clear spec sheets, and structured RFQ forms help Dammam suppliers turn technical searches into quotable enquiries.",
+        date: "Dec 12, 2026",
+        readTime: "6 min read",
+        href: "/saudi-arabia/eastern-province/web-design-services",
+        image: dammamCityImg,
+        imageAlt: "Dammam industrial B2B catalogue and web architecture",
+      },
+      {
+        title: "Capturing Procurement & Contractor Search Demand Across Dammam",
+        excerpt:
+          "Why bilingual Arabic-English product pages and manufacturer part-number SEO bring qualified industrial buyers straight to your sales team.",
+        date: "Dec 05, 2026",
+        readTime: "5 min read",
+        href: "/saudi-arabia/eastern-province/seo-services",
+        image: seoImg,
+        imageAlt: "Industrial SEO and search visibility in Dammam",
+      },
+      {
+        title: "Google Ads for Industrial Equipment & Supply Chains in Eastern Province",
+        excerpt:
+          "Separating spare-part buyers from turnkey project tenders so your ad budget funds high-margin B2B enquiries rather than dead-end clicks.",
+        date: "Nov 28, 2026",
+        readTime: "7 min read",
+        href: "/saudi-arabia/eastern-province/google-ads-management",
+        image: googleAdsImg,
+        imageAlt: "Google Ads campaign performance for industrial suppliers",
+      },
+      {
+        title: "Qualifying & Routing Technical RFQs via CRM and WhatsApp",
+        excerpt:
+          "Automating part-number capture, quantity checks, and instant routing to the right engineer or sales rep before buyers move to a competitor.",
+        date: "Nov 19, 2026",
+        readTime: "6 min read",
+        href: "/services/automation",
+        image: automationImg,
+        imageAlt: "Automated RFQ routing and CRM workflows in Dammam",
+      },
+    ],
   },
   thinking: {
     eyebrow: "COMPANY PHILOSOPHY",

@@ -11,6 +11,7 @@ import { Footer } from "@/sections/Footer";
 import type { CityPageData } from "@/types/cityPage";
 
 import CityHero from "./CityHero";
+import SaudiCityHero from "./SaudiCityHero";
 import CityTrustStrip from "./CityTrustStrip";
 import CityProblemSection from "./CityProblemSection";
 import CityApproachSection from "./CityApproachSection";
@@ -20,6 +21,7 @@ import CityIndustriesSection from "./CityIndustriesSection";
 import CityProcessSection from "./CityProcessSection";
 import CityProofSection from "./CityProofSection";
 import CityWhySection from "./CityWhySection";
+import CityInsightsSection from "./CityInsightsSection";
 import CityThinkingSection from "./CityThinkingSection";
 import CityLocalSection from "./CityLocalSection";
 import CityFaqSection from "./CityFaqSection";
@@ -89,12 +91,16 @@ function CityPageInner({
       <Header onTalkClick={openContactModal} />
 
       <main className="flex-1 w-full overflow-x-clip">
-        <CityHero
-          hero={data.hero}
-          diagnosticTitle={data.visualProfile?.heroDiagnosticTitle}
-          diagnosticSubtitle={data.visualProfile?.heroDiagnosticSubtitle}
-          accentTone={data.visualProfile?.accentTone}
-        />
+        {data.slug.country === "saudi-arabia" ? (
+          <SaudiCityHero hero={data.hero} />
+        ) : (
+          <CityHero
+            hero={data.hero}
+            diagnosticTitle={data.visualProfile?.heroDiagnosticTitle}
+            diagnosticSubtitle={data.visualProfile?.heroDiagnosticSubtitle}
+            accentTone={data.visualProfile?.accentTone}
+          />
+        )}
         <CityTrustStrip trustStrip={data.trustStrip} />
         <CityProblemSection
           problem={data.problem}
@@ -116,6 +122,7 @@ function CityPageInner({
           whyBixeltek={data.whyBixeltek}
           accentTone={data.visualProfile?.accentTone}
         />
+        {data.insights && <CityInsightsSection insights={data.insights} />}
         <CityThinkingSection thinking={data.thinking} />
         <CityLocalSection localRelevance={data.localRelevance} />
         <ClientPartners />

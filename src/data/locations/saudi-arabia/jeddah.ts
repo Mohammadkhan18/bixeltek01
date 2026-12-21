@@ -49,6 +49,28 @@ export const jeddahCityData: CityPageData = {
     supportingStatement:
       "We build the website, run the ads, and capture every enquiry.",
     body: "Bixeltek is a Google Partner team of web developers, app developers and ad specialists serving businesses in Jeddah. We build your site or app in Arabic and English, bring in qualified traffic through Google Ads, Snapchat, Meta Ads and SEO, then track and follow up every call, form and WhatsApp message. One team, one plan, no hand-offs between vendors.",
+    slides: [
+      {
+        eyebrow: "BIXELTEK | OIL & GAS · JEDDAH",
+        h1: "Bilingual Digital Systems for Energy & Industrial Firms in Jeddah",
+        body: "Build credibility with Jeddah procurement teams through fast Arabic-English websites, targeted Google Ads and SEO, and automated tracking across every call, form, and WhatsApp enquiry.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · JEDDAH",
+        h1: "Capture Steel, Manufacturing & Trade Enquiries in Jeddah",
+        body: "Organise your product lines and capabilities for Jeddah B2B buyers, attract high-intent search traffic, and route every quotation request into one tracked pipeline.",
+      },
+      {
+        eyebrow: "BIXELTEK | CONSTRUCTION · JEDDAH",
+        h1: "Attract High-Value Construction & Development Projects in Jeddah",
+        body: "Showcase your Jeddah contracting and architectural work in Arabic and English, capture active buyer demand across Google and social channels, and automate lead follow-up.",
+      },
+      {
+        eyebrow: "BIXELTEK | LOGISTICS · JEDDAH",
+        h1: "Scale Red Sea Freight, Warehousing & Fleet Leads in Jeddah",
+        body: "Connect Jeddah Islamic Port logistics and regional distribution services with buyers searching online—combining bilingual web design, paid ads, and instant WhatsApp routing.",
+      },
+    ],
     primaryCta: {
       label: "Book a growth audit",
       kind: "modal",
@@ -649,6 +671,56 @@ export const jeddahCityData: CityPageData = {
       label: "Book a growth audit",
       kind: "modal",
     },
+  },
+  insights: {
+    eyebrow: "JEDDAH DIGITAL INSIGHTS",
+    heading: "Latest Insights & Updates for Jeddah",
+    description:
+      "Practical insights on bilingual web design, paid acquisition, social campaigns, and automated enquiry handling for Jeddah businesses.",
+    ctaLabel: "View All Articles",
+    ctaHref: "/blog",
+    items: [
+      {
+        title: "Designing Bilingual Arabic-English Websites Built for Jeddah Mobile Shoppers",
+        excerpt:
+          "How fast RTL/LTR layouts, clear trust signals, and mada-ready checkout flows lift conversion rates across Jeddah's mobile-first audience.",
+        date: "Dec 13, 2026",
+        readTime: "6 min read",
+        href: "/services/web-design",
+        image: webDesignImg,
+        imageAlt: "Bilingual mobile-first web design in Jeddah",
+      },
+      {
+        title: "High-Intent Google Ads & Local Search Strategies for Jeddah Service Businesses",
+        excerpt:
+          "Capturing ready-to-buy searches for clinics, retail, and B2B services in Jeddah while filtering out low-intent traffic.",
+        date: "Dec 07, 2026",
+        readTime: "7 min read",
+        href: "/services/google-ads",
+        image: googleAdsImg,
+        imageAlt: "Google Ads performance for Jeddah businesses",
+      },
+      {
+        title: "Scaling Retail & Clinic Enquiries in Jeddah with Snapchat and Meta Campaigns",
+        excerpt:
+          "Pairing localized Arabic creative with direct-to-WhatsApp and landing-page funnels built for Jeddah's consumer market.",
+        date: "Nov 27, 2026",
+        readTime: "5 min read",
+        href: "/services/meta-ads",
+        image: metaAdsImg,
+        imageAlt: "Snapchat and Meta Ads campaigns in Jeddah",
+      },
+      {
+        title: "Sub-Minute WhatsApp & Call Tracking Workflows for Jeddah Sales Teams",
+        excerpt:
+          "Ensuring every inbound message and phone call is logged, attributed to its campaign, and followed up before buyers look elsewhere.",
+        date: "Nov 20, 2026",
+        readTime: "6 min read",
+        href: "/services/automation",
+        image: automationImg,
+        imageAlt: "WhatsApp and call tracking automation in Jeddah",
+      },
+    ],
   },
   thinking: {
     eyebrow: "HOW WE ENGAGE",
