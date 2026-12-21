@@ -284,7 +284,7 @@ export const delhiCityData: CityPageData = {
         whatItShouldImprove:
           "Relevant enquiries or purchases, judged by more than likes and reach.",
         ctaLabel: "Explore Meta Ads Management",
-        href: "/services/meta-ads",
+        href: "/india/delhi/meta-ads",
       },
       {
         id: "web-design",
@@ -374,7 +374,7 @@ export const delhiCityData: CityPageData = {
           "Facebook and Instagram campaigns built with audience filtering, creative testing and conversion tracking.",
         image: metaAdsImg,
         imageAlt: "Meta Ads campaign performance for Delhi NCR businesses",
-        href: "/services/meta-ads",
+        href: "/india/delhi/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {

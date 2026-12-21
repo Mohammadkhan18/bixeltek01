@@ -2,10 +2,18 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { CtaLink, Eyebrow, Reveal } from "@/country-page/sections/_shared";
 import type { CityServiceShowcase } from "@/types/cityPage";
+
+import webDesignImg from "@/assets/web-design-country-card.jpg";
+import ecomImg from "@/assets/ecom-country-card.jpg";
+import mobileAppImg from "@/assets/mobile-app-country-card.jpg";
+import seoImg from "@/assets/why-choose-bixeltek-for-seo.png";
+import googleAdsImg from "@/assets/google-ads-hero.png";
+import metaAdsImg from "@/assets/meta-ads-controlpanels.png";
+import automationImg from "@/assets/automation-hero.jpg";
 
 type ServiceKey =
   | "web-design"
@@ -28,6 +36,16 @@ const PILLAR_HREFS: Record<ServiceKey, string> = {
   automation: "/services/automation",
 };
 
+const COUNTRY_SERVICE_IMAGES: Partial<Record<ServiceKey, StaticImageData>> = {
+  "web-design": webDesignImg,
+  ecommerce: ecomImg,
+  "mobile-app": mobileAppImg,
+  seo: seoImg,
+  "google-ads": googleAdsImg,
+  "meta-ads": metaAdsImg,
+  automation: automationImg,
+};
+
 const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = {
   hyderabad: {
     "web-design": "/web-design-services-hyderabad",
@@ -48,40 +66,53 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
     "web-design": "/saudi-arabia/riyadh/web-design-services",
     "mobile-app": "/saudi-arabia/riyadh/mobile-app-development",
     "google-ads": "/saudi-arabia/riyadh/google-ads-management",
+    "meta-ads": "/saudi-arabia/riyadh/meta-ads",
     seo: "/saudi-arabia/riyadh/seo-services",
   },
   dammam: {
     "web-design": "/saudi-arabia/eastern-province/web-design-services",
     "mobile-app": "/saudi-arabia/dammam/mobile-app-development",
     "google-ads": "/saudi-arabia/eastern-province/google-ads-management",
+    "meta-ads": "/saudi-arabia/dammam/meta-ads",
     seo: "/saudi-arabia/eastern-province/seo-services",
   },
   "al-khobar": {
     "web-design": "/saudi-arabia/eastern-province/web-design-services",
     "mobile-app": "/saudi-arabia/khobar/mobile-app-development",
     "google-ads": "/saudi-arabia/eastern-province/google-ads-management",
+    "meta-ads": "/saudi-arabia/khobar/meta-ads",
     seo: "/saudi-arabia/eastern-province/seo-services",
   },
   jeddah: {
     "mobile-app": "/saudi-arabia/jeddah/mobile-app-development",
+    "meta-ads": "/saudi-arabia/jeddah/meta-ads",
   },
   toronto: {
     "web-design": "/toronto/web-design",
     "mobile-app": "/canada/toronto/mobile-app-development",
     "google-ads": "/toronto/google-ads-management",
+    "meta-ads": "/canada/toronto/meta-ads",
     seo: "/toronto/seo-services",
   },
   mississauga: {
     "web-design": "/mississauga/web-design",
     "mobile-app": "/canada/mississauga/mobile-app-development",
     "google-ads": "/mississauga/google-ads",
+    "meta-ads": "/canada/mississauga/meta-ads",
     seo: "/mississauga/seo-services",
   },
   vancouver: {
     "web-design": "/vancouver/web-design-services",
     "mobile-app": "/canada/vancouver/mobile-app-development",
     "google-ads": "/vancouver/google-ads",
+    "meta-ads": "/canada/vancouver/meta-ads",
     seo: "/vancouver/seo-services",
+  },
+  delhi: {
+    "meta-ads": "/india/delhi/meta-ads",
+  },
+  mumbai: {
+    "meta-ads": "/india/mumbai/meta-ads",
   },
 };
 
@@ -140,10 +171,14 @@ export default function CityServicesMarquee({ showcase, citySlug }: CityServices
     return () => cancelAnimationFrame(raf);
   }, [paused]);
 
-  const cards = showcase.cards.map((card) => ({
-    ...card,
-    resolvedHref: resolveCityServiceHref(citySlug, card.id, card.href),
-  }));
+  const cards = showcase.cards.map((card) => {
+    const key = normalizeServiceKey(card.id);
+    return {
+      ...card,
+      resolvedHref: resolveCityServiceHref(citySlug, card.id, card.href),
+      resolvedImage: (key && COUNTRY_SERVICE_IMAGES[key]) || card.image,
+    };
+  });
   const items = [...cards, ...cards];
 
   return (
@@ -190,7 +225,7 @@ export default function CityServicesMarquee({ showcase, citySlug }: CityServices
             className="group relative mr-2 block h-[480px] w-[86vw] shrink-0 overflow-hidden bg-[#080d14] text-white md:h-[520px] md:w-[calc(50vw-0.5rem)] lg:h-[clamp(480px,calc(100svh-14rem),640px)] lg:w-[calc(33.3333vw-0.5rem)]"
           >
             <Image
-              src={card.image}
+              src={card.resolvedImage}
               alt={card.imageAlt || card.title}
               fill
               quality={90}

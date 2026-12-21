@@ -562,6 +562,12 @@ export const torontoMetaAds: MetaAdsCityPageData = {
         href: "/services/ecommerce-development",
         verified: true,
       },
+      {
+        title: "Automation",
+        description: "Connect Meta leads to CRM routing and automated follow-up so enquiries never go cold.",
+        href: "/services/automation",
+        verified: true,
+      },
     ],
   },
 
