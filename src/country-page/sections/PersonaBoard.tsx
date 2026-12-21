@@ -95,12 +95,15 @@ export default function PersonaBoard({ data }: { data: PersonasData }) {
         className="cp-persona-marquee relative mt-14 w-full overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:overflow-x-hidden"
         dir="ltr"
       >
-        <div className="cp-persona-track gap-6 pr-6">
+        <div
+          className="cp-persona-track gap-6 pr-6"
+          style={{ animationDuration: `${Math.max(65, data.items.length * 6)}s` }}
+        >
           {items.map((p, idx) => {
             const origIndex = idx % data.items.length;
             const tone = TONES[origIndex % TONES.length];
             const t = TONE[tone];
-            const img = PERSONA_IMG[p.icon] ?? localBusinessImg;
+            const img = p.image ?? PERSONA_IMG[p.icon] ?? localBusinessImg;
             const isDup = idx >= data.items.length;
 
             return (
@@ -181,7 +184,7 @@ export default function PersonaBoard({ data }: { data: PersonasData }) {
         <Reveal>
           <div className="rounded-[28px] border border-white/15 bg-white/10 p-7 backdrop-blur-md md:p-9">
             <div className="grid gap-6 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
-              <p className="font-inter text-6xl font-extrabold tracking-[-0.04em] text-white md:text-7xl">
+              <p className="font-inter text-6xl font-extrabold tracking-[0.01em] text-white md:text-7xl">
                 {data.footnote.stat}
               </p>
               <div>

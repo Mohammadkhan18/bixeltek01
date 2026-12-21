@@ -49,6 +49,28 @@ export const khobarCityData: CityPageData = {
     supportingStatement:
       "Make the next step clear, from a first search to a booking or useful enquiry.",
     body: "If you’re looking for a digital marketing agency in Al Khobar, consider what a visitor needs before contacting you. A family planning a gathering asks about space and availability; a customer comparing a clinic asks about the service and how to book. We can build the pages, search campaigns and enquiry paths that answer those questions and help your team respond.",
+    slides: [
+      {
+        eyebrow: "BIXELTEK | OIL & GAS · AL KHOBAR",
+        h1: "B2B Websites & Lead Systems for Oil & Gas Firms in Al Khobar",
+        body: "Help energy-sector buyers and corporate partners in Al Khobar evaluate your capabilities quickly, request technical proposals in Arabic or English, and reach the right specialist without delay.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · AL KHOBAR",
+        h1: "Generate Qualified Steel & Industrial Enquiries in Al Khobar",
+        body: "Turn technical product searches into structured quotation requests with clear bilingual spec pages, targeted search campaigns, and automated enquiry routing for your Al Khobar team.",
+      },
+      {
+        eyebrow: "BIXELTEK | CONSTRUCTION · AL KHOBAR",
+        h1: "Win Commercial, Fit-Out & Construction Work Across Al Khobar",
+        body: "Make your next step clear for Al Khobar property owners and commercial developers—from Google search discovery and project portfolios to fast consultation booking.",
+      },
+      {
+        eyebrow: "BIXELTEK | LOGISTICS · AL KHOBAR",
+        h1: "Grow Cross-Border, Freight & Service Demand in Al Khobar",
+        body: "Connect Al Khobar logistics, retail, and commercial service buyers with mobile-first landing pages, local SEO, and automated WhatsApp follow-up so every enquiry gets a fast reply.",
+      },
+    ],
     primaryCta: {
       label: "Discuss Your Marketing Project",
       kind: "link",
@@ -662,6 +684,56 @@ export const khobarCityData: CityPageData = {
       kind: "link",
       href: "/case-studies",
     },
+  },
+  insights: {
+    eyebrow: "AL KHOBAR GROWTH INSIGHTS",
+    heading: "Latest Insights & Updates for Al Khobar",
+    description:
+      "Local marketing strategies for hospitality, retail, and service businesses across Al Khobar—from search discovery to confirmed bookings.",
+    ctaLabel: "View All Articles",
+    ctaHref: "/blog",
+    items: [
+      {
+        title: "Turning Local Searches into Table Bookings & Group Event Enquiries in Al Khobar",
+        excerpt:
+          "How restaurants, venues, and hospitality brands structure offers and landing pages to convert weekend diners and corporate planners.",
+        date: "Dec 11, 2026",
+        readTime: "5 min read",
+        href: "/saudi-arabia/eastern-province/social-media-management",
+        image: socialSaudiImg,
+        imageAlt: "Hospitality and social media marketing in Al Khobar",
+      },
+      {
+        title: "Mobile-First Landing Pages That Convert Al Khobar Clinic & Service Visitors",
+        excerpt:
+          "Answering pricing, location, and availability questions upfront in Arabic and English so local visitors book without hesitation.",
+        date: "Dec 03, 2026",
+        readTime: "6 min read",
+        href: "/saudi-arabia/eastern-province/web-design-services",
+        image: webDesignImg,
+        imageAlt: "Mobile-first service website design in Al Khobar",
+      },
+      {
+        title: "Local SEO & Google Maps Visibility Across Al Khobar Commercial Districts",
+        excerpt:
+          "Ranking for high-intent near-me searches across Corniche, Al Olaya, and Rakah with clean local signals and bilingual service pages.",
+        date: "Nov 25, 2026",
+        readTime: "5 min read",
+        href: "/saudi-arabia/eastern-province/seo-services",
+        image: seoImg,
+        imageAlt: "Local SEO and Google Maps visibility in Al Khobar",
+      },
+      {
+        title: "Separating Quick Bookings from Corporate Event Briefs with Smart Forms",
+        excerpt:
+          "Using automated routing and WhatsApp confirmations to keep routine reservations fast while capturing full details for large group enquiries.",
+        date: "Nov 17, 2026",
+        readTime: "6 min read",
+        href: "/services/automation",
+        image: automationImg,
+        imageAlt: "Smart booking and enquiry automation in Al Khobar",
+      },
+    ],
   },
   thinking: {
     eyebrow: "COMPANY PHILOSOPHY",

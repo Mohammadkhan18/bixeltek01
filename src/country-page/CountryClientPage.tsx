@@ -9,6 +9,8 @@ import "@/mobile-app-development/theme.css"; // shared bx-* brand tokens
 import type { CountryPageData } from "./types";
 import CountryStyles from "./sections/CountryStyles";
 import CountryHero from "./sections/CountryHero";
+import SaudiHero from "./sections/SaudiHero";
+import SaudiCertification from "./sections/SaudiCertification";
 import NowStats from "./sections/NowStats";
 import LeakFinder from "./sections/LeakFinder";
 import StagePipeline from "./sections/StagePipeline";
@@ -20,6 +22,7 @@ import BuiltForCountry from "./sections/BuiltForCountry";
 import PersonaBoard from "./sections/PersonaBoard";
 import ProcessTrack from "./sections/ProcessTrack";
 import ServicesMarquee from "./sections/ServicesMarquee";
+import SaudiInsights from "./sections/SaudiInsights";
 import ClientPartners from "./sections/ClientPartners";
 import RealProjects from "./sections/RealProjects";
 import WhyChooseUs from "./sections/WhyChooseUs";
@@ -29,7 +32,7 @@ import { ServiceFAQ } from "@/components/services/common";
 import GrowthAuditModal from "@/components/Home2/GrowthAuditModal";
 
 export type CountrySectionKey =
-  | "hero" | "clients" | "now" | "problems" | "pillars" | "services" | "projects" | "local" | "personas"
+  | "hero" | "certification" | "clients" | "now" | "problems" | "pillars" | "services" | "insights" | "projects" | "local" | "personas"
   | "aiSearch" | "why" | "process" | "cities" | "calendar" | "faq" | "finalCta";
 
 /** Ordered customer journey: Hero -> Stats -> Problems -> Why -> Solutions -> Services -> Projects -> Market fit -> Personas -> AI -> Process -> Clients -> Cities -> Seasonal -> FAQ -> Final CTA. */
@@ -38,13 +41,20 @@ export const COUNTRY_TEMPLATE: CountrySectionKey[] = [
   "aiSearch", "process", "clients", "cities", "calendar", "faq", "finalCta",
 ];
 
+/** Saudi Arabia customer journey: Hero -> Certification -> Services -> Clients -> Cities -> Insights -> Industries We Serve -> remaining sections. */
+export const SAUDI_TEMPLATE: CountrySectionKey[] = [
+  "hero", "certification", "services", "clients", "cities", "insights", "personas",
+  "now", "problems", "why", "pillars", "projects", "local", "aiSearch", "process", "calendar", "faq", "finalCta",
+];
+
 export default function CountryClientPage({
   data,
-  order = COUNTRY_TEMPLATE,
+  order,
 }: {
   data: CountryPageData;
   order?: CountrySectionKey[];
 }) {
+  const activeOrder = order ?? (data.slug === "saudi-arabia" ? SAUDI_TEMPLATE : COUNTRY_TEMPLATE);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   useEffect(() => {
@@ -83,12 +93,20 @@ export default function CountryClientPage({
 
   const render = (key: CountrySectionKey): React.ReactNode => {
     switch (key) {
-      case "hero": return <CountryHero data={data.hero} breadcrumb={data.seo.breadcrumb} accent={accent} />;
+      case "hero":
+        return data.slug === "saudi-arabia" ? (
+          <SaudiHero data={data.hero} />
+        ) : (
+          <CountryHero data={data.hero} breadcrumb={data.seo.breadcrumb} accent={accent} />
+        );
+      case "certification":
+        return data.slug === "saudi-arabia" ? <SaudiCertification /> : null;
       case "clients": return <ClientPartners />;
       case "now": return <NowStats data={data.now} showBadges={data.slug === "india"} />;
       case "problems": return <LeakFinder data={data.problems} />;
       case "pillars": return <StagePipeline data={data.pillars} />;
       case "services": return <ServicesMarquee />;
+      case "insights": return data.slug === "saudi-arabia" ? <SaudiInsights /> : null;
       case "projects": return <RealProjects data={data.projects} />;
       case "personas": return <PersonaBoard data={data.personas} />;
       case "aiSearch": return <AiAnswerTest data={data.aiSearch} />;
@@ -108,7 +126,7 @@ export default function CountryClientPage({
     <>
       <main onClick={handleCtaClick} className="bx-city-page overflow-x-clip bg-white font-poppins antialiased">
         <CountryStyles />
-        {order.map((key) => (
+        {activeOrder.map((key) => (
           <React.Fragment key={key}>{render(key)}</React.Fragment>
         ))}
       </main>

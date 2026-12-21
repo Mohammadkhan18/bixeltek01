@@ -171,7 +171,7 @@ export interface MetrosData {
 export interface LocalRow { icon: IconName; inCountry: string; soWe: string }
 export interface LocalData { eyebrow: string; h2: string; intro: string; leftLabel: string; rightLabel: string; rows: LocalRow[] }
 
-export interface PersonaItem { icon: IconName; who: string; thinking?: string; start: string }
+export interface PersonaItem { icon: IconName; who: string; thinking?: string; start: string; image?: StaticImageData }
 export interface PersonasData {
   eyebrow: string; h2: string; intro: string; items: PersonaItem[];
   footnote: { stat: string; text: string; source: SourceRef; close: string };

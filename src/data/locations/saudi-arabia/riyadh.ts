@@ -49,6 +49,28 @@ export const riyadhCityData: CityPageData = {
     supportingStatement:
       "We build the website, run the ads, and capture every enquiry.",
     body: "Bixeltek is a Google Partner team of web developers, app developers and ad specialists serving businesses in Riyadh. We build your site or app in Arabic and English, bring in qualified traffic through Google Ads, Meta Ads, Snapchat and SEO, then track and follow up every call, form and WhatsApp message. One team, one plan, no hand-offs between vendors.",
+    slides: [
+      {
+        eyebrow: "BIXELTEK | OIL & GAS · RIYADH",
+        h1: "Digital Growth & B2B Portals for Oil & Gas Companies in Riyadh",
+        body: "From Riyadh headquarters to field operations, we build bilingual Arabic-English websites and procurement portals, capture enterprise search demand, and automate every call, form, and RFQ.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · RIYADH",
+        h1: "Scale Steel & Industrial B2B Enquiries Across Riyadh",
+        body: "Present structural steel, fabrication, and industrial supply catalogues clearly in Arabic and English, run high-intent Google Ads, and connect every quote request to your Riyadh sales desk.",
+      },
+      {
+        eyebrow: "BIXELTEK | CONSTRUCTION · RIYADH",
+        h1: "Position Your Construction & Engineering Brand for Riyadh Projects",
+        body: "Build high-trust bilingual websites that highlight your Riyadh track record, capture corporate and infrastructure searches, and route tender enquiries with zero vendor handoff gaps.",
+      },
+      {
+        eyebrow: "BIXELTEK | LOGISTICS · RIYADH",
+        h1: "Capture Warehousing, Fleet & Distribution Demand in Riyadh",
+        body: "Reach supply-chain decision-makers in Riyadh through Google Ads, SEO, and social campaigns—backed by fast landing pages and automated WhatsApp and CRM follow-up.",
+      },
+    ],
     primaryCta: {
       label: "Book a growth audit",
       kind: "modal",
@@ -649,6 +671,56 @@ export const riyadhCityData: CityPageData = {
       label: "Book a growth audit",
       kind: "modal",
     },
+  },
+  insights: {
+    eyebrow: "RIYADH DIGITAL INSIGHTS",
+    heading: "Latest Insights & Updates for Riyadh",
+    description:
+      "Actionable playbooks on bilingual web builds, high-CPC ad efficiency, SEO authority, and WhatsApp lead capture for Riyadh businesses.",
+    ctaLabel: "View All Articles",
+    ctaHref: "/blog",
+    items: [
+      {
+        title: "Eliminating the Handoff Gap Between Web Developers and Ad Agencies in Riyadh",
+        excerpt:
+          "Why pairing conversion-focused bilingual landing pages with ad campaign structure stops paid traffic from leaking out of your funnel.",
+        date: "Dec 14, 2026",
+        readTime: "6 min read",
+        href: "/saudi-arabia/riyadh/web-design-services",
+        image: webDesignImg,
+        imageAlt: "Bilingual web design and conversion architecture in Riyadh",
+      },
+      {
+        title: "Winning High-CPC Search Auctions for Riyadh Clinics, B2B & Retail",
+        excerpt:
+          "How tight keyword segmentation, Arabic-English ad copy, and real call-tracking turn expensive Riyadh clicks into measurable pipeline.",
+        date: "Dec 06, 2026",
+        readTime: "7 min read",
+        href: "/saudi-arabia/riyadh/google-ads-management",
+        image: googleAdsImg,
+        imageAlt: "Google Ads management for Riyadh businesses",
+      },
+      {
+        title: "Arabic & English SEO Authority for Competitive Riyadh Markets",
+        excerpt:
+          "Building durable organic rankings across Google and AI search answers for high-intent commercial queries in the Saudi capital.",
+        date: "Nov 29, 2026",
+        readTime: "5 min read",
+        href: "/saudi-arabia/riyadh/seo-services",
+        image: seoImg,
+        imageAlt: "SEO growth strategy for Riyadh companies",
+      },
+      {
+        title: "Connecting Snapchat, Meta & Google Ads Leads to Instant WhatsApp Follow-Up",
+        excerpt:
+          "Capturing every form, call, and WhatsApp message inside one CRM pipeline so Riyadh sales teams reply in minutes instead of hours.",
+        date: "Nov 21, 2026",
+        readTime: "6 min read",
+        href: "/saudi-arabia/riyadh/social-media-management",
+        image: metaAdsImg,
+        imageAlt: "Social media ads and WhatsApp lead capture in Riyadh",
+      },
+    ],
   },
   thinking: {
     eyebrow: "HOW WE ENGAGE",

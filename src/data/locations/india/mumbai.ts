@@ -279,7 +279,7 @@ export const mumbaiCityData: CityPageData = {
         whatItShouldImprove:
           "Brand discovery, retargeting efficiency and enquiries or orders from social campaigns.",
         ctaLabel: "Explore Meta Ads Management",
-        href: "/services/meta-ads",
+        href: "/india/mumbai/meta-ads",
       },
       {
         id: "web-design",
@@ -366,7 +366,7 @@ export const mumbaiCityData: CityPageData = {
           "Facebook and Instagram campaigns structured around creative testing, audience intent and measurable ROAS or lead quality.",
         image: metaAdsImg,
         imageAlt: "Meta Ads campaign performance for Mumbai brands",
-        href: "/services/meta-ads",
+        href: "/india/mumbai/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {

@@ -22,8 +22,6 @@ export const industriesColumns: NavColumn[] = [
     title: "Home & Local Services",
     icon: <HiOutlineHome size={20} />,
     items: [
-      { name: "Roofing", link: "/industries/roofing" },
-      { name: "Cleaning", link: "/industries/cleaning-services" },
       { name: "HVAC", link: "/industries/hvac" },
       { name: "Plumbing", link: "/industries/plumbing" },
       { name: "Landscaping", link: "/industries/landscaping" },
@@ -36,8 +34,6 @@ export const industriesColumns: NavColumn[] = [
     items: [
       { name: "Real Estate", link: "/industries/real-estate" },
       { name: "Construction", link: "/industries/construction" },
-      { name: "Consulting", link: "/industries/consulting" },
-      { name: "Accounting", link: "/industries/accounting" },
       { name: "Legal", link: "/industries/legal" },
     ],
   },
@@ -47,7 +43,6 @@ export const industriesColumns: NavColumn[] = [
     icon: <AiOutlineShoppingCart size={20} />,
     items: [
       { name: "Retail", link: "/industries/retail" },
-      { name: "Education", link: "/industries/education" },
       { name: "Fashion & Apparel", link: "/industries/fashion-apparel" },
       { name: "Food & Beverage", link: "/industries/food-beverage" },
     ],
@@ -72,7 +67,6 @@ export const industriesColumns: NavColumn[] = [
     items: [
       { name: "Hospitality", link: "/industries/hospitality" },
       { name: "Travel & Tourism", link: "/industries/travel-tourism" },
-      { name: "Entertainment", link: "/industries/entertainment" },
       { name: "Non-profit", link: "/industries/non-profit" },
       { name: "Government", link: "/industries/government" },
     ],

@@ -546,6 +546,12 @@ export const dammamMetaAds: MetaAdsCityPageData = {
         href: "/services/ecommerce-development",
         verified: true,
       },
+      {
+        title: "Automation",
+        description: "Connect Meta leads to WhatsApp, CRM routing and automated follow-up so enquiries never go cold.",
+        href: "/services/automation",
+        verified: true,
+      },
     ],
   },
 
