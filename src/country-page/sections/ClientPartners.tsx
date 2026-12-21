@@ -21,7 +21,7 @@ import listiyo from "@/assets/ListiyoFamilyDental_Primary_Mark.webp";
 import rooted from "@/assets/Rooted_Logo_new-4-wbg.png";
 import oma from "@/assets/OMA-Computer-System-Trading-2-2048x426.webp";
 import cloud from "@/assets/logo-2.png";
-import binhindi from "@/assets/Bin-Hindi-Logo_Dark.png";
+import binhindi from "@/assets/binhindi.png";
 import innovwayz from "@/assets/innovwayz.avif";
 import promenade from "@/assets/PDlogo_red3.webp";
 import cellfashion from "@/assets/cell-fashion-us.webp";
@@ -53,7 +53,7 @@ const CLIENT_LOGOS: ClientLogo[] = [
   { id: "c8", name: "Promenade Dentistry", src: promenade, scale: 1, href: "https://www.promenadedds.com/" },
   { id: "c9", name: "White Star", src: whitestar, scale: 1, href: "https://www.whitestardumpsters.com/" },
   { id: "c10", name: "Hasini Estate", src: hasiniestate, scale: 1.2, href: "https://www.hasiniestates.in/" },
-  { id: "c11", name: "Enaara School", src: enaara, text: "Enaara High School", scale: 1.2, href: "https://www.enaraahighschool.com/" },
+  { id: "c11", name: "Enaara High School", src: enaara, text: "Enaara High School", scale: 1.2, href: "https://www.enaraahighschool.com/" },
   { id: "c12", name: "Markham Dentistry", src: markham, scale: 1, href: "https://markhamgatewaydentistry.ca/" },
   { id: "c13", name: "Tumble Wash", src: tumble, scale: 1, href: "/case-studies/Tumblewash-Casestudy" },
   { id: "c14", name: "Revita Dentistry", src: revita, scale: 1.3, href: "https://revitadentistry.ca/" },

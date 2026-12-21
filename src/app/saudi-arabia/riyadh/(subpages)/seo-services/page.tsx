@@ -200,7 +200,7 @@ export default function page() {
                     variant: 'secondary',
                     action: {
                     type: 'link',
-                    href: 'mailto:zee@bixeltek.com',
+                    href: 'mailto:hello@bixeltek.com',
                     },
                 }}
             />
@@ -233,7 +233,7 @@ export default function page() {
     footerText="Our framework ensures long-term, measurable SEO growth — no guesswork, no black box, just compounding results that drive authority and traffic."
     cta={{
       text:'Book a Free SEO Strategy Call',
-      href:'mailto:zee@bixeltek.com',
+      href:'mailto:hello@bixeltek.com',
       bg:'bg-gradient-to-tr from-green-500 via-green-700 to-green-950 hover:bg-gradient-to-tr hover:from-green-950 hover:via-green-700 hover:to-green-500 text-white'
     }}
     />

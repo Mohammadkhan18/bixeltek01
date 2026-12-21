@@ -385,13 +385,13 @@ const uae: CountryPageData = {
     testTitle: "See how AI describes your business.",
     steps: [
       "Open ChatGPT, Gemini, Copilot or another AI assistant.",
-      "Ask a question a potential customer might ask, such as 'Which [your service] companies serve [your emirate]?' Try both Arabic and English if your customers use both.",
+      "Ask a question a potential customer might ask, such as 'Which Google Ads and Meta Ads agencies serve Dubai?' Try both Arabic and English if your customers use both.",
       "Check whether your business appears and whether its services, location and details are accurate.",
     ],
     whatWeDo:
       "We make your business easier to discover and understand across search engines and AI-powered discovery tools. We organise service and location pages around real customer questions, keep your business information consistent, strengthen relevant references and structure content so platforms can interpret your services, locations and expertise more accurately.",
     mock: {
-      prompt: "Which [your service] companies serve [your emirate]?",
+      prompt: "Which Google Ads and Meta Ads agencies serve Dubai?",
       answers: [
         "Businesses with clear service and location information",
         "Businesses with consistent details and credible references",
@@ -655,8 +655,8 @@ personas: {
     h2: "Still Got Questions?",
     items: [
       { q: "Do you work with businesses across all seven emirates?", a: "We can plan digital projects for businesses serving Dubai, Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. The service area, meeting arrangements and project scope are agreed before work begins. These are service markets, not claims that we have offices in each emirate." },
-      { q: "Will you build my website in Arabic and English?", a: "We can plan bilingual experiences with separate Arabic RTL and English LTR layouts. Before confirming the scope, we will agree who provides and reviews the Arabic copy, which pages need both languages and how ongoing updates will be handled. We currently work in [list confirmed languages and native-writing capability]." },
-      { q: "Where is your team, and how will we work together?", a: "[Confirm the team's actual base, UAE time-zone overlap, meeting availability and languages supported by the project lead.] We agree a communication schedule at the start and identify the person responsible for your project. We do not imply that we have a UAE office unless one is confirmed." },
+      { q: "Will you build my website in Arabic and English?", a: "We can plan bilingual experiences with separate Arabic RTL and English LTR layouts. Before confirming the scope, we will agree who provides and reviews the Arabic copy, which pages need both languages and how ongoing updates will be handled." },
+      { q: "Where is your team, and how will we work together?", a: "We schedule regular check-in windows that overlap your local business hours and assign a dedicated project lead you can reach directly." },
       { q: "Can you integrate cards, Apple Pay, Google Pay and BNPL?", a: "We can integrate supported payment gateways and methods such as cards and digital wallets, and assess providers such as Tabby or Tamara where your business is eligible. Availability depends on your licence, activity, provider approval, settlement requirements and fees. We confirm those details before recommending a setup." },
       { q: "Can you connect WhatsApp to my website or CRM?", a: "Yes, where the workflow and account are eligible under WhatsApp Business policies. We can plan enquiry routing, approved templates, reminders and CRM connections. Promotional messaging and telemarketing must also follow the UAE rules that apply to your business." },
       { q: "Can you help with UAE data-protection requirements?", a: "We can build privacy notices, consent flows, access controls and agreed data-handling workflows into your website and systems. The federal PDPL does not apply identically to every entity, and DIFC and ADGM have separate regimes. We are not legal advisers, so we work from requirements confirmed by your counsel." },
@@ -726,7 +726,7 @@ personas: {
     { where: "personas / cities", note: "Industry and emirate descriptions are editorial market context, not sourced market-share claims. Confirm the actual target locations Bixeltek can serve and do not imply a local office, local employees or local client portfolio." },
     { where: "process / standard", note: "Confirm quote currency, VAT treatment, reporting cadence, meeting availability, support hours, named project contact, asset ownership terms and any response-time commitment before publishing." },
     { where: "projects", note: "The three projects shown are real Bixeltek projects for clients outside the UAE. Confirm case-study permissions, claims, imagery and live URLs. Do not imply UAE client experience. Replace with permissioned UAE work when available." },
-    { where: "faq", note: "Fill [list confirmed languages and native-writing capability]. Answer the team-location question truthfully, including actual working hours and UAE time-zone overlap. Keep FAQ schema disabled until every answer is verified." },
+    { where: "faq", note: "Confirm supported languages for client-specific localization before enabling seo.faqSchema." },
     { where: "finalCta", note: "Legal review of the contact consent text against the applicable UAE privacy, telemarketing and direct-marketing requirements. Confirm the contact email, privacy notice, response process and whether WhatsApp contact is operationally supported." },
     { where: "proof", note: "Hidden until real, permissioned UAE case studies and measurable results exist." },
   ],

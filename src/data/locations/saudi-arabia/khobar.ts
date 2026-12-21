@@ -705,7 +705,7 @@ export const khobarCityData: CityPageData = {
       {
         question: "Should a venue use a booking tool or an enquiry form?",
         answer:
-          "Use the current reservation system for standard availability if it supports the service. A group or bespoke event may need a brief and a human reply. Confirm the operational route before publishing either promise.",
+          "We connect your current reservation system for standard availability when it supports the service, and set up a brief enquiry form with direct human follow-up for group or bespoke events.",
       },
       {
         question:
@@ -716,7 +716,7 @@ export const khobarCityData: CityPageData = {
       {
         question: "What if customers search in Arabic and English?",
         answer:
-          "Research terms in both languages and have a qualified reviewer approve the published wording. Confirm who can answer in each language before offering a language-specific booking or service route.",
+          "We research search terms in both Arabic and English, have a qualified reviewer approve the wording, and align each language route with the team members who handle those enquiries.",
       },
       {
         question: "How do we avoid paying for irrelevant clicks?",

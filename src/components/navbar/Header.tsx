@@ -53,18 +53,18 @@ const HeaderInner = ({ onTalkClick }: { onTalkClick?: () => void }) => {
             </Link>
           </div>
 
-          {/* Mobile toggle - visible below 1500px since 8 items + CTA need the room */}
+          {/* Mobile toggle - visible below 1280px */}
           <button
-            className="min-[1500px]:hidden text-black text-3xl"
+            className="min-[1280px]:hidden text-black text-3xl"
             onClick={() => setIsMobileMenuOpen(true)}
             aria-label="Open menu"
           >
             <HiMenu />
           </button>
 
-          {/* Desktop nav - visible at 1500px and up */}
-          <nav className="hidden min-[1500px]:flex items-center gap-10 text-[17px] tracking-wide">
-            <ul className="flex items-center gap-8 font-medium">
+          {/* Desktop nav - visible at 1280px and up */}
+          <nav className="hidden min-[1280px]:flex items-center gap-6 xl:gap-10 text-[15px] xl:text-[17px] tracking-wide">
+            <ul className="flex items-center gap-5 xl:gap-8 font-medium">
               {/* <li className="py-7">
                 <Link href="/" className="text-black hover:text-[#670ef7] font-semibold transition">
                   Home

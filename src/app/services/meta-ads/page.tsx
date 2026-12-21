@@ -444,7 +444,7 @@ export default function MetaAdsPage() {
           src: instaPhoneImg.src,
           alt: "Bixeltek Meta Facebook and Instagram Ads mobile feed mockup",
         }}
-        phoneUser={{ name: "Wade Warren" }}
+        phoneUser={{ name: "Campaign Lead" }}
         phoneBadge="Sponsored"
         cards={metaHeroCards}
         logos={metaHeroLogos}

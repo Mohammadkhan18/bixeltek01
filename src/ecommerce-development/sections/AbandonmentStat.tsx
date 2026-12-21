@@ -89,7 +89,7 @@ export default function AbandonmentStat({ data, onBook }: { data: UnderperformDa
         <div>
           <Reveal>
             <Eyebrow>{data.eyebrow}</Eyebrow>
-            <h2 className="mt-5 font-inter text-3xl font-bold leading-[1.15] tracking-tight text-bx-ink md:text-4xl lg:text-5xl">{data.h1}</h2>
+            <h2 className="mt-5 font-inter text-3xl font-bold leading-[1.15] tracking-tight text-bx-ink md:text-4xl lg:text-5xl">{data.h2}</h2>
             <p className="mt-5 text-base leading-relaxed text-bx-muted md:text-lg">{data.body[0]}</p>
           </Reveal>
 
@@ -137,7 +137,9 @@ export default function AbandonmentStat({ data, onBook }: { data: UnderperformDa
           </Reveal>
 
           <Reveal delay={0.2}>
-            <p className="mt-10 border-l-2 border-bx-primary pl-4 text-base leading-relaxed text-bx-ink/80">{data.body[1]}</p>
+            {data.body[1] && (
+              <p className="mt-10 border-l-2 border-bx-primary pl-4 text-base leading-relaxed text-bx-ink/80">{data.body[1]}</p>
+            )}
             <div className="mt-7"><BookButton label={data.cta.label} source={data.cta.source} onBook={onBook} variant="ink" /></div>
           </Reveal>
         </div>
