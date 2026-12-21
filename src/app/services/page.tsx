@@ -15,19 +15,27 @@ import ServiceFinalCTA, { TechStackItem } from '@/components/services/common/Ser
 import { Target, Code2, ShoppingBag, LineChart } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Digital Marketing, Web & App Development Services | Bixeltek',
+  title: 'Web, App, ERP Integrations & Growth Services | Bixeltek',
   description:
-    'Explore Bixeltek’s full-stack digital growth services—Google Ads, SEO, Meta Ads, custom web development, Shopify & WooCommerce, mobile apps, and CRM automation.',
+    'Full-stack digital transformation services: custom web and app development, SAP/NetSuite/ERPNext integrations, security, Google Ads, and SEO.',
   alternates: {
     canonical: 'https://bixeltek.com/services',
   },
   openGraph: {
-    title: 'Digital Marketing, Web & App Development Services | Bixeltek',
+    title: 'Web, App, ERP Integrations & Growth Services | Bixeltek',
     description:
-      'One team for web development, ecommerce, mobile apps, Google Ads, Meta Ads, SEO, and CRM automation.',
+      'One team for web development, ecommerce, mobile apps, ERP/CRM integrations, security, Google Ads, Meta Ads, and SEO.',
     url: 'https://bixeltek.com/services',
     siteName: 'Bixeltek',
     type: 'website',
+    images: [
+      {
+        url: 'https://bixeltek.com/BIXELTEKLOGO.png',
+        width: 1200,
+        height: 630,
+        alt: 'Bixeltek Services',
+      },
+    ],
   },
 };
 

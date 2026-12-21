@@ -14,19 +14,27 @@ import ServiceFinalCTA, { TechStackItem } from '@/components/services/common/Ser
 import { Target, ShieldCheck, PhoneCall, LineChart } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Industries We Serve | 28+ Specialized Digital Growth Solutions | Bixeltek',
+  title: 'Industries We Serve | Digital Transformation | Bixeltek',
   description:
-    'Explore Bixeltek’s bespoke digital marketing, local SEO, and conversion infrastructure engineered across 28+ specialized industries—from healthcare and home services to B2B, technology, and retail.',
+    'Industry-focused web development, ERP/CRM integrations, SEO, and Google Ads for pharma, healthcare, oil & gas, manufacturing, and B2B.',
   alternates: {
     canonical: 'https://bixeltek.com/industries',
   },
   openGraph: {
-    title: 'Industries We Serve | 28+ Specialized Digital Growth Solutions | Bixeltek',
+    title: 'Industries We Serve | Digital Transformation | Bixeltek',
     description:
-      'Bespoke SEO, Google Ads, high-converting websites, and revenue attribution engineered for 28+ specialized verticals.',
+      'Industry-focused web development, ERP/CRM integrations, SEO, and Google Ads for pharma, healthcare, oil & gas, manufacturing, and B2B.',
     url: 'https://bixeltek.com/industries',
     siteName: 'Bixeltek',
     type: 'website',
+    images: [
+      {
+        url: 'https://bixeltek.com/BIXELTEKLOGO.png',
+        width: 1200,
+        height: 630,
+        alt: 'Bixeltek Industries',
+      },
+    ],
   },
 };
 

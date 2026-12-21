@@ -95,7 +95,7 @@ export default function page() {
        steps={steps} 
        cta={{
         text:'Book a Free Strategy Call',
-        href:'mailto:zee@bixeltek.com',
+        href:'mailto:hello@bixeltek.com',
         bg:'bg-gradient-to-tr from-blue-600 via-blue-700 to-blue-950 hover:from-blue-950 hover:via-blue-700 hover:to-blue-600 text-white'
        }}
       footerText='Each step compounds your visibility — not vanity metrics. 

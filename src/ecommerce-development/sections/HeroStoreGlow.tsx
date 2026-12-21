@@ -93,12 +93,12 @@ function OrderTile({ f }: { f: F }) {
   );
 }
 
-function StatTile({ f }: { f: F }) {
+function StatTile({ stat }: { stat: NonNullable<F["stat"]> }) {
   return (
     <div className={cx(TILE, "bg-white p-4 text-bx-ink")}>
-      <p className="font-poppins text-[11px] font-medium text-bx-muted">{f.stat.label}</p>
+      <p className="font-poppins text-[11px] font-medium text-bx-muted">{stat.label}</p>
       <p className="mt-1 flex items-center gap-1.5 font-inter text-3xl font-extrabold tracking-tight text-emerald-600">
-        <TrendingUp className="h-5 w-5" />{f.stat.value}
+        <TrendingUp className="h-5 w-5" />{stat.value}
       </p>
       <div className="mt-3 flex h-10 items-end gap-1">
         {[30, 42, 38, 55, 50, 72, 100].map((h, i) => (
@@ -213,7 +213,7 @@ export default function HeroStoreGlow({
               </Col>
               <Col offset={40} dur={8}>
                 <ProductTile f={f} />
-                <StatTile f={f} />
+                {f.stat && <StatTile stat={f.stat} />}
               </Col>
               <Col offset={0} dur={10}>
                 <OrderTile f={f} />
@@ -229,7 +229,7 @@ export default function HeroStoreGlow({
           <PlaceholderTag show={f.placeholder} className="absolute -top-5 left-0" />
           <div className="col-span-2 mx-auto w-[78%] -rotate-2"><ProductTile f={f} /></div>
           <CheckoutTile f={f} />
-          <div className="flex flex-col gap-3"><OrderTile f={f} /><StatTile f={f} /></div>
+          <div className="flex flex-col gap-3"><OrderTile f={f} />{f.stat && <StatTile stat={f.stat} />}</div>
         </div>
       </div>
 

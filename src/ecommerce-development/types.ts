@@ -26,12 +26,12 @@ export interface HeroData {
     product: { name: string; price: string; tag: string };
     checkout: { title: string; methods: string[]; total: string };
     order: { label: string; status: string };
-    stat: { value: string; label: string };
+    stat?: { value: string; label: string };
   } & Flagged;
 }
 
 export interface UnderperformData {
-  eyebrow: string; h1: string; body: string[]; cta: Cta;
+  eyebrow: string; h2: string; body: string[]; cta: Cta;
   stat: { value: number; suffix: string; label: string; source: string; sourceNote: string };
   globalReasons: string[]; indiaFrictions: { title: string; text: string }[];
 }
@@ -105,15 +105,15 @@ export interface EcommerceCityPage {
   seo: SeoMeta;
   hero: HeroData;
   underperform: UnderperformData;
-  signals: SignalsData;
+  signals?: SignalsData;
   platform: PlatformData;
   scope: ScopeData;
   india: IndiaData;
   local: LocalData;
   process: ProcessData;
-  measure: MeasureData;
+  measure?: MeasureData;
   cost: CostData;
-  why: WhyData;
+  why?: WhyData;
   proof: ProofData;
   faq: FaqData;
   finalCta: FinalCtaData;

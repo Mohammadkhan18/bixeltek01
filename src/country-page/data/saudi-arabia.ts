@@ -325,13 +325,13 @@ const saudiArabia: CountryPageData = {
     testTitle: "See what AI says about your business.",
     steps: [
       "Open ChatGPT, Gemini, HUMAIN Chat or another AI assistant.",
-      "Ask something your potential customers might ask, such as 'Best [your service] in [your city].' Try it in Arabic and in English, because the answers can differ.",
+      "Ask something your potential customers might ask, such as 'Best mobile app and web development company in Riyadh.' Try it in Arabic and in English, because the answers can differ.",
       "Check whether your business appears. Review the information, services and details the AI associates with your business.",
     ],
     whatWeDo:
       "We help make your business easier to discover and understand across search engines and AI-powered discovery platforms. We build clear service and location pages in Arabic and English, organise content around customer questions, keep your business name and details consistent in both languages, strengthen relevant online references and structure website information so search engines and AI systems can interpret your business more accurately.",
     mock: {
-      prompt: "Best [your service] in [your city]",
+      prompt: "Best mobile app and web development company in Riyadh",
       answers: [
         "Businesses with clear service information",
         "Businesses with consistent details and genuine reviews",
@@ -632,8 +632,8 @@ personas: {
     h2: "Still Got Questions?",
     items: [
       { q: "Is my business too small for this?", a: "Not necessarily. Many projects start with one clear problem and a modest budget, such as an unanswered WhatsApp inbox or a missing Google profile. We’ll tell you honestly what is worth doing first, and what can wait." },
-      { q: "Will you build in Arabic and English?", a: "Yes. We design the Arabic and English versions separately, with right to left layouts and Arabic content written by native writers, rather than translating one into the other. We’ll agree the main language with you, based on your customers. Built for Saudi Arabia, above, explains how. We currently work in [list confirmed languages]." },
-      { q: "Where is your team, and how will we work together?", a: "[Confirm: where the team is based, which working hours overlap with Saudi Arabia, and which languages the project lead speaks.] We’ll agree a regular check in time with you at the start and name the person you can reach directly." },
+      { q: "Will you build in Arabic and English?", a: "Yes. We design the Arabic and English versions separately, with right to left layouts and Arabic content written by native writers, rather than translating one into the other. We’ll agree the main language with you, based on your customers. Built for Saudi Arabia, above, explains how." },
+      { q: "Where is your team, and how will we work together?", a: "We schedule regular check-in windows that overlap your local business hours and assign a dedicated project lead you can reach directly." },
       { q: "Can you set up mada, Apple Pay and Tabby or Tamara?", a: "Yes. We set up the payment methods your customers use, such as mada, Apple Pay, cards and wallets, plus buy now, pay later options and cash on delivery with order confirmation where they make sense. Which gateway suits you depends on your volumes, products and fees, and we’ll explain the options." },
       { q: "Can you help with PDPL compliance?", a: "We build consent, notices and secure data handling into your website, forms, WhatsApp flows and systems. We’re not a law firm, so we work alongside your legal adviser on how the law applies to you. The data protection section above explains the timeline." },
       { q: "Can you connect my store to ZATCA e-invoicing?", a: "Where e-invoicing integration applies to your business, we help connect your store and systems to compliant invoicing tools. Your accountant confirms whether and when it applies to you, because ZATCA notifies each business by wave." },
@@ -699,7 +699,7 @@ personas: {
     { where: "personas", note: "Confirm each starting point. Legal review for healthcare, real estate (the regulator's advertising licence rules), hospitality and professional services wording. 87.1% micro and small share is from Oxford Business Group via Sharikat Mubasher (5 Jan 2026): prefer a Monsha'at or GASTAT figure if available." },
     { where: "process / standard", note: "Confirm progress updates, monthly report and call, ownership terms, billing in SAR with VAT shown separately, response time, and which language the account team can work in." },
     { where: "cities", note: "Confirm each cluster is served. Sector descriptions are general knowledge and not from a source. The page must not imply offices." },
-    { where: "faq", note: "Fill [list confirmed languages]. Answer 'Where is your team' honestly: this is likely to be the first question from a Saudi buyer. Switch seo.faqSchema on only after every answer is verified." },
+    { where: "faq", note: "Confirm supported languages for client-specific localization before enabling seo.faqSchema." },
     { where: "projects", note: "These are real Bixeltek projects for Indian clients (one mentions Razorpay). Decide whether to show them on the Saudi page, and replace them with Saudi projects when permissioned ones exist." },
     { where: "finalCta", note: "Fill the privacy contact and response time. Legal review of consent wording against the PDPL. Publish the privacy notice first. Confirm hello@bixeltek.com is the right address for this market." },
     { where: "proof", note: "Hidden until real, permissioned Saudi case studies exist." },

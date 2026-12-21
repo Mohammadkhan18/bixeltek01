@@ -53,15 +53,15 @@ export default function EcommerceCityClientPage({ data }: EcommerceCityClientPag
         <HeroStoreGlow data={data.hero} breadcrumb={data.seo.breadcrumb} onBook={handleBook} />
         <ClientTrustMarquee />
         <AbandonmentStat data={data.underperform} onBook={handleBook} />
-        <RebuildSignalsBento data={data.signals} onBook={handleBook} />
+        {data.signals && <RebuildSignalsBento data={data.signals} onBook={handleBook} />}
         <PlatformSwitcher data={data.platform} />
         <ScopeBlueprint data={data.scope} onBook={handleBook} />
         <IndiaCheckoutSim data={data.india} />
         <LocalCollections data={data.local} />
         <ProcessPath data={data.process} onBook={handleBook} />
-        <MeasureDashboard data={data.measure} />
+        {data.measure && <MeasureDashboard data={data.measure} />}
         <CostReceipt data={data.cost} onBook={handleBook} />
-        <WhyRoof data={data.why} />
+        {data.why && <WhyRoof data={data.why} />}
         <ProofCaseStudy data={data.proof} />
         <ServiceFAQ
           id="faqs"

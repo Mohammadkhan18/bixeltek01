@@ -53,6 +53,7 @@ export const locationRegions: LocationRegion[] = [
       { name: "United States", link: "/usa" },
       { name: "United Kingdom", link: "/uk" },
       { name: "Ireland", link: "/ireland" },
+      { name: "Germany", link: "/germany" },
     ],
   },
 ];

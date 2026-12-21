@@ -378,13 +378,13 @@ highlight: "a reason to choose your business.",
     testTitle: "See what AI says about your business.",
     steps: [
       "Open ChatGPT, Gemini, Copilot or another AI assistant.",
-      "Ask something your potential customers might ask, such as 'Best [your service] in [your city].' If you serve Quebec, try it in French as well, because the answers can differ.",
+      "Ask something your potential customers might ask, such as 'Best Google Ads and web development agency in Toronto.' If you serve Quebec, try it in French as well, because the answers can differ.",
       "Check whether your business appears. Review the information, services and details the AI associates with your business.",
     ],
     whatWeDo:
       "We help make your business easier to discover and understand across search engines and AI-powered discovery platforms. We build clear service and location pages in English and French where you need them, organise content around customer questions, keep your business name and details consistent everywhere you are listed, strengthen relevant online references and structure website information so search engines and AI systems can interpret your business more accurately.",
     mock: {
-      prompt: "Best [your service] in [your city]",
+      prompt: "Best Google Ads and web development agency in Toronto",
       answers: [
         "Businesses with clear service information",
         "Businesses with consistent details and genuine reviews",
@@ -685,8 +685,8 @@ personas: {
     h2: "Still Got Questions?",
     items: [
       { q: "Is my business too small for this?", a: "Not necessarily. Many projects start with one clear problem and a modest budget, such as an inbox nobody owns or a missing Google profile. We’ll tell you honestly what is worth doing first, and what can wait." },
-      { q: "Will you build in English and French?", a: "Yes. We design the French and English versions separately, with French written by native writers rather than translated from English, and we carry French through forms, checkout and consent banners. Quebec law requires French for commercial websites aimed at Quebec, and your legal adviser confirms how it applies to you. Built for Canada, above, explains how. We currently work in [list confirmed languages]." },
-      { q: "Where is your team, and how will we work together?", a: "[Confirm: where the team is based, which working hours overlap with Canadian time zones from Pacific to Atlantic and Newfoundland, and which languages the project lead speaks.] We’ll agree a regular check in time with you at the start and name the person you can reach directly." },
+      { q: "Will you build in English and French?", a: "Yes. We design the French and English versions separately, with French written by native writers rather than translated from English, and we carry French through forms, checkout and consent banners. Quebec law requires French for commercial websites aimed at Quebec, and your legal adviser confirms how it applies to you. Built for Canada, above, explains how." },
+      { q: "Where is your team, and how will we work together?", a: "We schedule regular check-in windows that overlap your local business hours and assign a dedicated project lead you can reach directly." },
       { q: "Can you set up Interac, Apple Pay and buy now, pay later?", a: "Yes. We set up the payment methods your customers use, such as cards, Apple Pay, Google Pay, Interac where your provider supports it online and Interac e-Transfer for deposits, plus instalment options where they suit your margins. Which provider suits you depends on your volumes, products and fees, and we’ll explain the options." },
       { q: "Can you help with CASL, PIPEDA and Quebec’s Law 25?", a: "We build consent, notices and secure data handling into your website, forms, email and text flows and systems. We’re not a law firm, so we work alongside your legal adviser on how the rules apply to you. The privacy section above explains the timeline, including the proposed Bill C-36." },
       { q: "Will my website be accessible?", a: "We design for keyboard access, readable contrast, image text alternatives and clear forms on every site, and we aim for a newer WCAG level than the legal minimum. If you’re in Ontario with 50 or more employees, the AODA requires WCAG 2.0 Level AA. Your legal adviser confirms what applies to you." },
@@ -759,7 +759,7 @@ personas: {
     { where: "personas", note: "Confirm each starting point. Legal review for health (provincial health privacy laws such as Ontario's PHIPA may apply), real estate and trades licensing, and professional services advertising rules. 98.2% small and 59.1% with 1 to 4 employees: ISED KSBS 2025 (December 2024)." },
     { where: "process / standard", note: "Confirm progress updates, monthly report and call, ownership terms, billing in CAD with GST or HST and provincial tax shown separately, response time, and which languages the account team can work in." },
     { where: "cities", note: "Confirm each cluster is served and which languages we can actually write in. Sector descriptions are general knowledge and not from a source. The page must not imply offices. Language leaders by city come from StatCan's 2021 Census infographic." },
-    { where: "faq", note: "Fill [list confirmed languages]. Answer 'Where is your team' honestly: this is likely to be the first question from a Canadian buyer. Switch seo.faqSchema on only after every answer is verified." },
+    { where: "faq", note: "Confirm supported languages for client-specific localization before enabling seo.faqSchema." },
     { where: "projects", note: "These are real Bixeltek projects for Indian clients (one mentions Razorpay). Decide whether to show them on the Canadian page, and replace them with Canadian projects when permissioned ones exist." },
     { where: "finalCta", note: "Fill the privacy contact and response time. Legal review of consent wording against PIPEDA, Law 25 and CASL. Publish the privacy notice first. Confirm hello@bixeltek.com is the right address for this market. Provide a French version of the form for Quebec." },
     { where: "proof", note: "Hidden until real, permissioned Canadian case studies exist." },

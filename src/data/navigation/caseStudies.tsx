@@ -18,8 +18,8 @@ export const caseStudiesByService: (NavLink & { icon: ReactNode })[] = [
   { name: "SEO", link: "/case-studies?service=seo", icon: <TbDeviceImacSearch size={16} /> },
   { name: "Web Development", link: "/case-studies?service=web-development", icon: <IoLogoReact size={16} /> },
   { name: "Ecommerce", link: "/case-studies?service=ecommerce", icon: <AiOutlineShoppingCart size={16} /> },
-  { name: "Mobile Apps", link: "/case-studies?service=mobile-apps", icon: <AiOutlineTool size={16} /> },
-  { name: "Automation", link: "/case-studies?service=automation", icon: <SiInstagram size={16} /> },
+  { name: "Mobile Apps", link: "/case-studies", icon: <AiOutlineTool size={16} /> },
+  { name: "Automation", link: "/case-studies", icon: <SiInstagram size={16} /> },
 ];
 
 export const caseStudiesExploreMore = {

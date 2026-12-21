@@ -326,13 +326,13 @@ const india: CountryPageData = {
     testTitle: "See what AI says about your business.",
     steps: [
       "Open ChatGPT, Gemini or another AI assistant.",
-      "Search for something your potential customers might ask, such as 'Best [your service] in [your city].'",
+      "Search for something your potential customers might ask, such as 'Best web development, Google Ads and Meta Ads agency in Hyderabad.'",
       "Check whether your business appears. Review the information, services and details the AI associates with your business.",
     ],
     whatWeDo:
       "We help make your business easier to discover and understand across search engines and AI-powered discovery platforms. We build clear service and location pages, organise content around customer questions, keep important business information consistent, strengthen relevant online references and structure website information so search engines and AI systems can interpret your business more accurately.",
     mock: {
-      prompt: "Best [your service] in [your city]",
+      prompt: "Best web development, Google Ads and Meta Ads agency in Hyderabad",
       answers: [
         "Businesses with clear service information",
         "Businesses with consistent details and genuine reviews",
@@ -693,8 +693,8 @@ personas: {
     { where: "personas", note: "Confirm each starting point; legal review of healthcare, real estate (RERA) and professional services wording." },
     { where: "process / standard", note: "Confirm progress updates, monthly report + call, ownership terms, billing practice, response time [X working days]." },
     { where: "cities", note: "Confirm each cluster is served. Page must not imply offices." },
-    { where: "faq", note: "Fill [list confirmed languages]. Switch seo.faqSchema on only after every answer is verified." },
-    { where: "finalCta", note: "Fill [X working days] and [privacy contact email]. Legal review of consent wording. Publish the privacy notice first." },
+    { where: "faq", note: "Confirm supported languages for client-specific localization before enabling seo.faqSchema." },
+    { where: "finalCta", note: "Fill [X working days] and hello@bixeltek.com. Legal review of consent wording. Publish the privacy notice first." },
     { where: "proof", note: "Hidden until real, permissioned case studies exist." },
   ],
 };
