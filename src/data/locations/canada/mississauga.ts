@@ -264,7 +264,7 @@ export const mississaugaCityData: CityPageData = {
           "We test your offers and visuals on Facebook and Instagram.",
         whatItShouldImprove: "Local reach and lead volume",
         ctaLabel: "Reach people nearby",
-        href: "/services/meta-ads",
+        href: "/canada/mississauga/meta-ads",
       },
       {
         id: "local-seo",
@@ -377,7 +377,7 @@ export const mississaugaCityData: CityPageData = {
           "We test your offers and visuals on Facebook and Instagram.",
         image: metaAdsImg,
         imageAlt: "Social ads in Mississauga",
-        href: "/services/meta-ads",
+        href: "/canada/mississauga/meta-ads",
         ctaLabel: "Reach people nearby",
       },
       {

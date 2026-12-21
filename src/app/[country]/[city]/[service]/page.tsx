@@ -132,7 +132,7 @@ export default function DynamicCityServicePage({
     return (
       <>
         <Header />
-        <MetaAdsCityClientPage data={metaAdsEntry.data} />
+        <MetaAdsCityClientPage data={metaAdsEntry.data} country={metaAdsEntry.country} />
         <Footer />
       </>
     );

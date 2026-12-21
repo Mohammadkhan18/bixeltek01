@@ -287,7 +287,7 @@ export const bangaloreCityData: CityPageData = {
         whatItShouldImprove:
           "A more deliberate path from discovery to enquiry or purchase, measured against the action that matters.",
         ctaLabel: "Explore Meta Ads Management",
-        href: "/services/meta-ads",
+        href: "/india/bangalore/meta-ads",
       },
       {
         id: "seo-services",
@@ -413,7 +413,7 @@ export const bangaloreCityData: CityPageData = {
           "Targeted Facebook and Instagram campaigns with creative iteration, retargeting and pixel/CAPI attribution.",
         image: metaAdsImg,
         imageAlt: "Meta Ads campaign strategy for Bangalore businesses",
-        href: "/services/meta-ads",
+        href: "/india/bangalore/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {

@@ -62,14 +62,17 @@ const hyderabadFinalCtaTools: TechStackItem[] = [
 
 export interface MetaAdsCityClientPageProps {
   data: MetaAdsCityPageData;
+  country?: string;
 }
 
 export default function MetaAdsCityClientPage({
   data,
+  country,
 }: MetaAdsCityClientPageProps) {
   return (
     <MetaAdsCityTemplate
       data={data}
+      country={country}
       external={{
         logoStrip: <ClientPartners />,
         related: (
@@ -83,7 +86,7 @@ export default function MetaAdsCityClientPage({
               linkText: `Explore ${item.title}`,
               destination: item.href,
             }))}
-            gridCols={4}
+            gridCols={3}
           />
         ),
         faq: (

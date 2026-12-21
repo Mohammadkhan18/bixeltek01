@@ -62,6 +62,7 @@ export const industriesColumns: NavColumn[] = [
       { name: "Oil, Gas & Energy", link: "/industries/oil-gas-energy" },
       { name: "Automotive", link: "/industries/automotive" },
       { name: "Telecom", link: "/industries" },
+
     ],
   },
   {

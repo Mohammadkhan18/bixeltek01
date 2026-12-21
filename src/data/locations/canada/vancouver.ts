@@ -264,7 +264,7 @@ export const vancouverCityData: CityPageData = {
           "Facebook and Instagram campaigns for lifestyle, outdoor and local brands, aimed by neighbourhood and by language across Metro Vancouver.",
         whatItShouldImprove: "Cost per qualified lead and ROAS",
         ctaLabel: "Meta Ads management",
-        href: "/services/meta-ads",
+        href: "/canada/vancouver/meta-ads",
       },
       {
         id: "seo",
@@ -377,7 +377,7 @@ export const vancouverCityData: CityPageData = {
           "Facebook and Instagram campaigns for lifestyle, outdoor and local brands, aimed by neighbourhood and by language across Metro Vancouver.",
         image: metaAdsImg,
         imageAlt: "Meta Ads management in Vancouver",
-        href: "/services/meta-ads",
+        href: "/canada/vancouver/meta-ads",
         ctaLabel: "Meta Ads management",
       },
       {
