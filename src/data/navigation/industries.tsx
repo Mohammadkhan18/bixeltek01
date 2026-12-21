@@ -13,7 +13,6 @@ export const industriesColumns: NavColumn[] = [
     items: [
       { name: "Dental Clinics", link: "/industries/dental-marketing-agency", badge: "Popular" },
       { name: "Medical Clinics", link: "/industries/medical-clinics" },
-      { name: "Aesthetic Clinics", link: "/industries/aesthetic-clinics" },
       { name: "Physiotherapy", link: "/industries/physiotherapy-clinics" },
       { name: "Pharma & Healthcare", link: "/industries/pharma-healthcare" },
     ],
@@ -62,7 +61,8 @@ export const industriesColumns: NavColumn[] = [
       { name: "Manufacturing", link: "/industries/manufacturing" },
       { name: "Oil, Gas & Energy", link: "/industries/oil-gas-energy" },
       { name: "Automotive", link: "/industries/automotive" },
-      { name: "Telecom", link: "#" },
+      { name: "Telecom", link: "/industries" },
+
     ],
   },
   {
