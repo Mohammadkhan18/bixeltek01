@@ -72,6 +72,30 @@ const AREAS_ACCENT: Record<
   },
 };
 
+const CITY_PAGE_HREFS: Record<string, string> = {
+  // India
+  hyderabad: "/india/hyderabad",
+  bangalore: "/india/bangalore",
+  bengaluru: "/india/bangalore",
+  chennai: "/india/chennai",
+  delhi: "/india/delhi",
+  "new delhi": "/india/delhi",
+  "delhi ncr": "/india/delhi",
+  mumbai: "/india/mumbai",
+  pune: "/india/pune",
+  // Saudi Arabia
+  riyadh: "/saudi-arabia/riyadh",
+  jeddah: "/saudi-arabia/jeddah",
+  dammam: "/saudi-arabia/dammam",
+  khobar: "/saudi-arabia/al-khobar",
+  "al khobar": "/saudi-arabia/al-khobar",
+  "al-khobar": "/saudi-arabia/al-khobar",
+  // Canada
+  toronto: "/canada/toronto",
+  vancouver: "/canada/vancouver",
+  mississauga: "/canada/mississauga",
+};
+
 export default function AreasWeServe({
   data,
   accent = "purple",
@@ -83,13 +107,19 @@ export default function AreasWeServe({
 }) {
   const theme = AREAS_ACCENT[accent];
   // Round-robin across regional clusters up to maxCities pills so every region is represented.
+  // Only link cities that have a dedicated city page.
   const cities: { name: string; href?: string }[] = [];
   const maxLen = Math.max(0, ...data.clusters.map((c) => c.cities.length));
   for (let i = 0; i < maxLen && cities.length < maxCities; i++) {
     for (const cluster of data.clusters) {
       if (cities.length >= maxCities) break;
       const city = cluster.cities[i];
-      if (city) cities.push({ name: city, href: cluster.href });
+      if (city) {
+        cities.push({
+          name: city,
+          href: CITY_PAGE_HREFS[city.trim().toLowerCase()],
+        });
+      }
     }
   }
   const hasAnyLinkedCity = cities.some((c) => Boolean(c.href));

@@ -50,7 +50,7 @@ export const servicesColumns: NavColumn[] = [
       { name: "Mobile App Development", link: "/services/custom-app-development/mobile-app-development" },
       { name: "Flutter", link: "/services/custom-app-development/mobile-app-development/flutter" },
       { name: "React Native", link: "/services/custom-app-development/mobile-app-development/react-native" },
-      { name: "Automation & CRM", link: "/services/automation" },
+      { name: "Automation", link: "/services/automation" },
       { name: "ERP & CRM Integrations", link: "/services/erp-crm-integrations" },
       { name: "Security & Infrastructure", link: "/services/security-infrastructure" },
       { name: "WhatsApp Automation", link: "/services/automation/whatsapp-marketing" },
