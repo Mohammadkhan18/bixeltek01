@@ -330,7 +330,7 @@ export const dammamCityData: CityPageData = {
         whatItShouldImprove:
           "Field data completeness, asset reference accuracy and job-planning readiness.",
         ctaLabel: "Explore Mobile App Development",
-        href: "/services/custom-app-development/mobile-app-development",
+        href: "/saudi-arabia/dammam/mobile-app-development",
       },
       {
         id: "business-automation",
@@ -408,7 +408,7 @@ export const dammamCityData: CityPageData = {
           "Custom mobile apps for field service teams, equipment tracking, dealer ordering and customer portals.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Dammam businesses",
-        href: "/saudi-arabia/mobile-app-development",
+        href: "/saudi-arabia/dammam/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {

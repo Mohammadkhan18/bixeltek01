@@ -240,7 +240,7 @@ export const vancouverCityData: CityPageData = {
           "iOS, Android and cross-platform apps for tourism, health and service businesses, built to BC privacy rules.",
         whatItShouldImprove: "Customer retention and operational speed",
         ctaLabel: "Mobile app development",
-        href: "/services/mobile-app-development",
+        href: "/canada/vancouver/mobile-app-development",
       },
       {
         id: "google-ads",
@@ -353,7 +353,7 @@ export const vancouverCityData: CityPageData = {
           "iOS, Android and cross-platform apps for tourism, health and service businesses, built to BC privacy rules.",
         image: mobileAppImg,
         imageAlt: "Mobile app development in Vancouver",
-        href: "/services/mobile-app-development",
+        href: "/canada/vancouver/mobile-app-development",
         ctaLabel: "Mobile app development",
       },
       {

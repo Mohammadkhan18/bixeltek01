@@ -288,7 +288,7 @@ export const chennaiCityData: CityPageData = {
         whatItShouldImprove:
           "Brand discovery, return visits and social-driven enquiries.",
         ctaLabel: "Explore Meta Ads",
-        href: "/services/meta-ads",
+        href: "/india/chennai/meta-ads",
       },
       {
         id: "mobile-app-development",
@@ -303,7 +303,7 @@ export const chennaiCityData: CityPageData = {
         whatItShouldImprove:
           "Task completion, customer retention and field team efficiency.",
         ctaLabel: "Explore Mobile App Development",
-        href: "/services/custom-app-development/mobile-app-development",
+        href: "/india/chennai/mobile-app-development",
       },
       {
         id: "business-automation",
@@ -375,7 +375,7 @@ export const chennaiCityData: CityPageData = {
           "Custom iOS, Android and cross-platform mobile apps for customer ordering, dealer portals and field teams.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Chennai businesses",
-        href: "/services/mobile-app-development",
+        href: "/india/chennai/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {
@@ -411,7 +411,7 @@ export const chennaiCityData: CityPageData = {
           "Targeted Facebook and Instagram campaigns with creative testing and lead or purchase conversion tracking.",
         image: metaAdsImg,
         imageAlt: "Meta Ads management for Chennai businesses",
-        href: "/services/meta-ads",
+        href: "/india/chennai/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {

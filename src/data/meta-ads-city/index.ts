@@ -10,6 +10,8 @@ import { vancouverMetaAds } from "./vancouver";
 import { mississaugaMetaAds } from "./mississauga";
 import { delhiMetaAds } from "./delhi";
 import { mumbaiMetaAds } from "./mumbai";
+import { chennaiMetaAds } from "./chennai";
+import { puneMetaAds } from "./pune";
 
 export * from "./types";
 
@@ -26,6 +28,8 @@ export const metaAdsCities: Record<string, MetaAdsCityPageData> = {
   vancouver: vancouverMetaAds,
   delhi: delhiMetaAds,
   mumbai: mumbaiMetaAds,
+  chennai: chennaiMetaAds,
+  pune: puneMetaAds,
 };
 
 export {
@@ -40,4 +44,6 @@ export {
   vancouverMetaAds,
   delhiMetaAds,
   mumbaiMetaAds,
+  chennaiMetaAds,
+  puneMetaAds,
 };

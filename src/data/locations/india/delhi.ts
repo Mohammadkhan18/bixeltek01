@@ -314,7 +314,7 @@ export const delhiCityData: CityPageData = {
         whatItShouldImprove:
           "How reliably customers or staff complete repeat tasks.",
         ctaLabel: "Explore Mobile App Development",
-        href: "/services/custom-app-development/mobile-app-development",
+        href: "/india/delhi/mobile-app-development",
       },
       {
         id: "business-automation",
@@ -422,7 +422,7 @@ export const delhiCityData: CityPageData = {
           "Custom mobile applications for iOS and Android built to streamline customer ordering, bookings and service delivery.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Delhi NCR businesses",
-        href: "/services/mobile-app-development",
+        href: "/india/delhi/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {

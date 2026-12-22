@@ -410,7 +410,7 @@ export const khobarCityData: CityPageData = {
           "Custom iOS and Android apps for loyalty, table or clinic bookings, delivery and customer engagement.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Al Khobar businesses",
-        href: "/saudi-arabia/mobile-app-development",
+        href: "/saudi-arabia/khobar/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {

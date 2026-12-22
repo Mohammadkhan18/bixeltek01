@@ -109,10 +109,20 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
     seo: "/vancouver/seo-services",
   },
   delhi: {
+    "mobile-app": "/india/delhi/mobile-app-development",
     "meta-ads": "/india/delhi/meta-ads",
   },
   mumbai: {
+    "mobile-app": "/india/mumbai/mobile-app-development",
     "meta-ads": "/india/mumbai/meta-ads",
+  },
+  chennai: {
+    "mobile-app": "/india/chennai/mobile-app-development",
+    "meta-ads": "/india/chennai/meta-ads",
+  },
+  pune: {
+    "mobile-app": "/india/pune/mobile-app-development",
+    "meta-ads": "/india/pune/meta-ads",
   },
 };
 
