@@ -307,7 +307,7 @@ export const mumbaiCityData: CityPageData = {
         whatItShouldImprove:
           "Repeat usage, customer retention and smoother service workflows.",
         ctaLabel: "Explore Mobile App Development",
-        href: "/services/custom-app-development/mobile-app-development",
+        href: "/india/mumbai/mobile-app-development",
       },
       {
         id: "business-automation",
@@ -414,7 +414,7 @@ export const mumbaiCityData: CityPageData = {
           "Custom iOS, Android and React Native / Flutter mobile apps built for seamless user experience and retention.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Mumbai businesses",
-        href: "/services/mobile-app-development",
+        href: "/india/mumbai/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {

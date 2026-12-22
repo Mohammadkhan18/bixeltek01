@@ -10,6 +10,8 @@ import { vancouverMetaAds } from "./vancouver";
 import { mississaugaMetaAds } from "./mississauga";
 import { delhiMetaAds } from "./delhi";
 import { mumbaiMetaAds } from "./mumbai";
+import { chennaiMetaAds } from "./chennai";
+import { puneMetaAds } from "./pune";
 
 export interface MetaAdsCityRouteEntry {
   country: string;
@@ -90,6 +92,18 @@ export const META_ADS_CITY_ROUTES: MetaAdsCityRouteEntry[] = [
     city: "mumbai",
     service: "meta-ads",
     data: mumbaiMetaAds,
+  },
+  {
+    country: "india",
+    city: "chennai",
+    service: "meta-ads",
+    data: chennaiMetaAds,
+  },
+  {
+    country: "india",
+    city: "pune",
+    service: "meta-ads",
+    data: puneMetaAds,
   },
 ];
 

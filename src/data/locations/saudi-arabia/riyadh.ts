@@ -262,7 +262,7 @@ export const riyadhCityData: CityPageData = {
           "iOS, Android and React Native / Flutter apps with right-to-left Arabic interfaces.",
         whatItShouldImprove: "Customer retention and operational speed",
         ctaLabel: "Mobile app development",
-        href: "/saudi-arabia/mobile-app-development",
+        href: "/saudi-arabia/riyadh/mobile-app-development",
       },
       {
         id: "google-ads",
@@ -375,7 +375,7 @@ export const riyadhCityData: CityPageData = {
           "iOS, Android and React Native / Flutter apps with right-to-left Arabic interfaces for customer retention and operations.",
         image: mobileAppImg,
         imageAlt: "Mobile app development in Riyadh",
-        href: "/saudi-arabia/mobile-app-development",
+        href: "/saudi-arabia/riyadh/mobile-app-development",
         ctaLabel: "Mobile app development",
       },
       {

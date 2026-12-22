@@ -333,7 +333,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Customer retention, field operations and workflows connected to your core systems.",
         ctaLabel: "Explore Mobile App Development",
-        href: "/services/custom-app-development/mobile-app-development",
+        href: "/india/hyderabad/mobile-app-development",
       },
       {
         id: "business-automation",
@@ -456,7 +456,7 @@ export const hyderabadCityData: CityPageData = {
           "Custom iOS, Android and React Native / Flutter mobile applications built for customer retention and operational speed.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for iOS and Android in Hyderabad",
-        href: "/services/mobile-app-development",
+        href: "/india/hyderabad/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {

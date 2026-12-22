@@ -317,7 +317,7 @@ export const bangaloreCityData: CityPageData = {
         whatItShouldImprove:
           "An application that helps users complete the tasks it was designed to support and fits the wider product or business system.",
         ctaLabel: "Explore Mobile App Development",
-        href: "/services/custom-app-development/mobile-app-development",
+        href: "/india/bangalore/mobile-app-development",
       },
       {
         id: "business-automation",
@@ -389,7 +389,7 @@ export const bangaloreCityData: CityPageData = {
           "Custom iOS, Android and React Native / Flutter apps built for product teams, consumer brands and operations.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Bangalore startups and enterprises",
-        href: "/services/mobile-app-development",
+        href: "/india/bangalore/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {

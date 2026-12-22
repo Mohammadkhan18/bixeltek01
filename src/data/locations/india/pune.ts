@@ -282,7 +282,7 @@ export const puneCityData: CityPageData = {
         whatItShouldImprove:
           "Brochure requests, course registrations and demo bookings from social campaigns.",
         ctaLabel: "Explore Meta Ads",
-        href: "/services/meta-ads",
+        href: "/india/pune/meta-ads",
       },
       {
         id: "web-design",
@@ -312,7 +312,7 @@ export const puneCityData: CityPageData = {
         whatItShouldImprove:
           "Consistent field reporting and cleaner data handoff to internal systems.",
         ctaLabel: "Explore mobile app development",
-        href: "/services/custom-app-development/mobile-app-development",
+        href: "/india/pune/mobile-app-development",
       },
       {
         id: "business-automation",
@@ -377,7 +377,7 @@ export const puneCityData: CityPageData = {
           "Reach decision-makers and retarget high-intent visitors across Facebook and Instagram with tracked lead flows.",
         image: metaAdsImg,
         imageAlt: "Meta Ads campaign strategy for Pune B2B and IT firms",
-        href: "/services/meta-ads",
+        href: "/india/pune/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {
@@ -425,7 +425,7 @@ export const puneCityData: CityPageData = {
           "Custom iOS, Android and cross-platform apps built for product teams, field engineers and customer portals.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Pune IT and engineering firms",
-        href: "/services/mobile-app-development",
+        href: "/india/pune/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {

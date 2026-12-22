@@ -240,7 +240,7 @@ export const torontoCityData: CityPageData = {
           "iOS, Android and cross-platform apps for fintech, health and service businesses, with privacy handled to Canadian rules.",
         whatItShouldImprove: "Customer retention and operational speed",
         ctaLabel: "Mobile app development",
-        href: "/services/mobile-app-development",
+        href: "/canada/toronto/mobile-app-development",
       },
       {
         id: "google-ads",
@@ -353,7 +353,7 @@ export const torontoCityData: CityPageData = {
           "iOS, Android and cross-platform apps for fintech, health and service businesses, with privacy handled to Canadian rules.",
         image: mobileAppImg,
         imageAlt: "Mobile app development in Toronto",
-        href: "/services/mobile-app-development",
+        href: "/canada/toronto/mobile-app-development",
         ctaLabel: "Mobile app development",
       },
       {

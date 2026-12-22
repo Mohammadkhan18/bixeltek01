@@ -240,7 +240,7 @@ export const mississaugaCityData: CityPageData = {
           "We build your iOS, Android or cross-platform app around one clear task.",
         whatItShouldImprove: "Customer retention and team speed",
         ctaLabel: "Build your app",
-        href: "/services/mobile-app-development",
+        href: "/canada/mississauga/mobile-app-development",
       },
       {
         id: "google-ads",
@@ -353,7 +353,7 @@ export const mississaugaCityData: CityPageData = {
           "We build your iOS, Android or cross-platform app around one clear task.",
         image: mobileAppImg,
         imageAlt: "App development in Mississauga",
-        href: "/services/mobile-app-development",
+        href: "/canada/mississauga/mobile-app-development",
         ctaLabel: "Build your app",
       },
       {
