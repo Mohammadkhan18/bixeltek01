@@ -40,6 +40,7 @@ import sacImg from '@/assets/sac-casestudy.png';
 import laungry from '@/assets/Denver-Commercial-Laundry-with-Free-Delivery-97beb6c9.jpeg';
 import heroimgdm from '@/assets/atikah-akhtar-XJptUS8nbhs-unsplash.jpg';
 import heroimgbike from '@/assets/angry-_-kat-4ORysIjH-mY-unsplash.jpg';
+import enterpriseWorkforceImg from '@/assets/web-and-mobile-overview.jpg';
 
 const casestudies: CaseStudyItem[] = [
   {
@@ -167,6 +168,15 @@ const casestudies: CaseStudyItem[] = [
     image: heroimgbike,
     link: "/case-studies/google-ads-case-study-bike-repair-hyderabad",
     services: ["google-ads"],
+  },
+  {
+    id: 15,
+    title: "Engineering an Enterprise Workforce Platform for Seamless Employee Management",
+    description:
+      "How Bixeltek engineered an integrated enterprise workforce platform featuring bilingual Flutter mobile applications, a React HR admin portal, and secure Node.js backend APIs.",
+    image: enterpriseWorkforceImg,
+    link: "/case-studies/enterprise-workforce-management-platform-app",
+    services: ["mobile-apps", "web-development"],
   },
 ];
 

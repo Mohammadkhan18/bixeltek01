@@ -7,11 +7,11 @@ export const insightsColumns: NavColumn[] = [
     title: "Marketing",
     icon: <HiOutlineSpeakerphone size={20} />,
     items: [
-      { name: "Google Ads", link: "#" },
-      { name: "SEO", link: "#" },
-      { name: "Social Media", link: "#" },
-      { name: "Analytics", link: "#" },
-      { name: "Branding", link: "#" },
+      { name: "Google Ads", link: "/blog?category=google-ads-ppc" },
+      { name: "SEO", link: "/blog?category=seo-blogs-bixeltek" },
+      { name: "Social Media", link: "/blog?category=meta-ads" },
+      { name: "Analytics", link: "/blog?category=analytics" },
+      { name: "Branding", link: "/blog?category=branding" },
     ],
   },
   {
@@ -19,10 +19,10 @@ export const insightsColumns: NavColumn[] = [
     title: "Technology",
     icon: <HiOutlineCode size={20} />,
     items: [
-      { name: "Web Development", link: "#" },
-      { name: "Ecommerce", link: "#" },
-      { name: "Mobile Apps", link: "#" },
-      { name: "Automation & AI", link: "#" },
+      { name: "Web Development", link: "/blog?category=web-dev-bixeltek" },
+      { name: "Ecommerce", link: "/blog?category=ecom-dev" },
+      { name: "Mobile Apps", link: "/blog?category=mobile-apps" },
+      { name: "Automation & AI", link: "/blog?category=crm-workflow-automation" },
     ],
   },
   {
@@ -30,10 +30,10 @@ export const insightsColumns: NavColumn[] = [
     title: "Resources",
     icon: <HiOutlineBookOpen size={20} />,
     items: [
-      { name: "Guides & Resources", link: "#" },
-      { name: "Checklists", link: "#" },
-      { name: "Research & Benchmarks", link: "#" },
-      { name: "Tools & Templates", link: "#" },
+      { name: "Guides & Resources", link: "/blog?category=guides-resources" },
+      { name: "Checklists", link: "/blog?category=checklists" },
+      { name: "Research & Benchmarks", link: "/blog?category=research-benchmarks" },
+      { name: "Tools & Templates", link: "/blog?category=tools-templates" },
     ],
   },
 ];

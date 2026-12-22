@@ -9,7 +9,8 @@ export type ServiceSlug =
   | "google-ads"
   | "seo"
   | "web-development"
-  | "ecommerce";
+  | "ecommerce"
+  | "mobile-apps";
 
 export interface CaseStudyItem {
   id: number;
@@ -20,12 +21,21 @@ export interface CaseStudyItem {
   services: ServiceSlug[];
 }
 
+const SERVICE_LABELS: Record<ServiceSlug, string> = {
+  "google-ads": "Google Ads",
+  seo: "SEO",
+  "web-development": "Web Development",
+  ecommerce: "Ecommerce",
+  "mobile-apps": "Mobile Apps",
+};
+
 const SERVICE_FILTERS: { label: string; value: ServiceSlug | "all" }[] = [
   { label: "All Case Studies", value: "all" },
   { label: "Google Ads", value: "google-ads" },
   { label: "SEO", value: "seo" },
   { label: "Web Development", value: "web-development" },
   { label: "Ecommerce", value: "ecommerce" },
+  { label: "Mobile Apps", value: "mobile-apps" },
 ];
 
 export default function CaseStudiesGrid({
@@ -34,13 +44,20 @@ export default function CaseStudiesGrid({
   casestudies: CaseStudyItem[];
 }) {
   const searchParams = useSearchParams();
-  const activeService = searchParams.get("service");
+  const rawService = searchParams.get("service");
+  const activeService =
+    rawService && rawService in SERVICE_LABELS
+      ? (rawService as ServiceSlug)
+      : null;
 
   const filteredStudies = activeService
-    ? casestudies.filter((study) =>
-        study.services.includes(activeService as ServiceSlug)
-      )
+    ? casestudies.filter((study) => study.services.includes(activeService))
     : casestudies;
+
+  const countForFilter = (value: ServiceSlug | "all") =>
+    value === "all"
+      ? casestudies.length
+      : casestudies.filter((study) => study.services.includes(value)).length;
 
   return (
     <>
@@ -72,7 +89,14 @@ export default function CaseStudiesGrid({
                   : "border border-purple-300 bg-white text-gray-700 hover:border-[#670ef7] hover:text-[#670ef7]"
               }`}
             >
-              {filter.label}
+              {filter.label}{" "}
+              <span
+                className={`ml-1 text-xs ${
+                  isActive ? "text-purple-100" : "text-gray-400"
+                }`}
+              >
+                ({countForFilter(filter.value)})
+              </span>
             </Link>
           );
         })}
@@ -98,6 +122,16 @@ export default function CaseStudiesGrid({
 
               {/* Content */}
               <div className="flex flex-1 flex-col p-6">
+                <div className="mb-3 flex flex-wrap gap-1.5">
+                  {study.services.map((service) => (
+                    <span
+                      key={service}
+                      className="rounded-full bg-[#f5f0ff] px-2.5 py-0.5 text-[11px] font-medium text-[#670ef7] font-poppins"
+                    >
+                      {SERVICE_LABELS[service]}
+                    </span>
+                  ))}
+                </div>
                 <h3 className="text-xl font-semibold text-gray-900 transition-colors group-hover:text-[#670ef7] font-sofiasanscondensed md:text-2xl">
                   {study.title}
                 </h3>
