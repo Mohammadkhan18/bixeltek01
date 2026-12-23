@@ -363,7 +363,7 @@ export const chennaiCityData: CityPageData = {
           "Build structured product catalogues, B2B/D2C storefronts and reliable payment and checkout workflows.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Chennai businesses",
-        href: "/services/ecommerce-development",
+        href: "/india/chennai/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {

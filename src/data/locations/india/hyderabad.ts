@@ -318,7 +318,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Storefront usability, checkout completion and order-to-fulfilment reliability.",
         ctaLabel: "Explore Ecommerce Development",
-        href: "/services/ecommerce-development",
+        href: "/india/hyderabad/ecommerce-development",
       },
       {
         id: "mobile-app-development",
@@ -444,7 +444,7 @@ export const hyderabadCityData: CityPageData = {
           "High-converting online stores with optimised product pages, checkout flows, payment gateways and inventory sync.",
         image: ecomImg,
         imageAlt: "Ecommerce store design and development for Hyderabad brands",
-        href: "/services/ecommerce-development",
+        href: "/india/hyderabad/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {

@@ -410,7 +410,7 @@ export const delhiCityData: CityPageData = {
           "Conversion-ready online stores with clean category navigation, fast checkouts and payment gateway integrations.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Delhi NCR brands",
-        href: "/services/ecommerce-development",
+        href: "/india/delhi/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {

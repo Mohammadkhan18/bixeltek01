@@ -402,7 +402,7 @@ export const mumbaiCityData: CityPageData = {
           "High-converting D2C and B2B online stores with fast product discovery, checkout optimisation and payment integration.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Mumbai brands",
-        href: "/services/ecommerce-development",
+        href: "/india/mumbai/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {
