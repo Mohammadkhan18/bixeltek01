@@ -413,7 +413,7 @@ export const puneCityData: CityPageData = {
           "Dedicated online storefronts and B2B ordering portals with clean catalogues, pricing tiers and checkout flows.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Pune businesses",
-        href: "/services/ecommerce-development",
+        href: "/india/pune/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {

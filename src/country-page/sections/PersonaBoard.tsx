@@ -37,9 +37,28 @@ const PERSONA_IMG: Partial<Record<IconName, StaticImageData>> = {
   rocket: techImg,
   scale: accountingImg,
   "briefcase-business": consultingImg,
+  car: manufacturingImg,
+  cpu: techImg,
+  activity: clinicImg,
+  gem: ecomImg,
+  shirt: ecomImg,
+  ship: travelImg,
+  monitor: techImg,
+  package: ecomImg,
+  boxes: manufacturingImg,
+  home: realEstateImg,
+  settings: manufacturingImg,
+  globe: techImg,
+  laptop: techImg,
 };
 
-export default function PersonaBoard({ data }: { data: PersonasData }) {
+export default function PersonaBoard({
+  data,
+  ctaHref = "#start",
+}: {
+  data: PersonasData;
+  ctaHref?: string;
+}) {
   const items = [...data.items, ...data.items];
 
   return (
@@ -164,7 +183,7 @@ export default function PersonaBoard({ data }: { data: PersonasData }) {
 
                   <div className="mt-5 border-t border-dashed border-bx-line pt-4">
                     <a
-                      href="#start"
+                      href={ctaHref}
                       tabIndex={isDup ? -1 : undefined}
                       className="inline-flex items-center gap-2 text-sm font-semibold text-bx-deep transition-colors hover:text-bx-primary"
                     >
@@ -180,24 +199,26 @@ export default function PersonaBoard({ data }: { data: PersonasData }) {
       </div>
 
       {/* Footnote */}
-      <div className="relative mx-auto mt-12 w-full px-4 md:px-6 lg:max-w-[90%] lg:px-8">
-        <Reveal>
-          <div className="rounded-[28px] border border-white/15 bg-white/10 p-7 backdrop-blur-md md:p-9">
-            <div className="grid gap-6 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
-              <p className="font-inter text-6xl font-extrabold tracking-[0.01em] text-white md:text-7xl">
-                {data.footnote.stat}
-              </p>
-              <div>
-                <p className="text-[15px] leading-relaxed text-white/85">{data.footnote.text}</p>
-                <SourceLink source={data.footnote.source} className="mt-2 text-white/75 hover:text-white" />
-                <p className="mt-4 font-inter text-lg font-semibold leading-relaxed text-white md:text-xl">
-                  {data.footnote.close}
+      {data.footnote && (
+        <div className="relative mx-auto mt-12 w-full px-4 md:px-6 lg:max-w-[90%] lg:px-8">
+          <Reveal>
+            <div className="rounded-[28px] border border-white/15 bg-white/10 p-7 backdrop-blur-md md:p-9">
+              <div className="grid gap-6 md:grid-cols-[auto_1fr] md:items-center md:gap-10">
+                <p className="font-inter text-6xl font-extrabold tracking-[0.01em] text-white md:text-7xl">
+                  {data.footnote.stat}
                 </p>
+                <div>
+                  <p className="text-[15px] leading-relaxed text-white/85">{data.footnote.text}</p>
+                  <SourceLink source={data.footnote.source} className="mt-2 text-white/75 hover:text-white" />
+                  <p className="mt-4 font-inter text-lg font-semibold leading-relaxed text-white md:text-xl">
+                    {data.footnote.close}
+                  </p>
+                </div>
               </div>
             </div>
-          </div>
-        </Reveal>
-      </div>
+          </Reveal>
+        </div>
+      )}
     </section>
   );
 }

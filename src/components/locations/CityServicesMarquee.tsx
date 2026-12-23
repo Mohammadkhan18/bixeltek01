@@ -57,6 +57,7 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
   },
   bangalore: {
     "web-design": "/bangalore/website-design-company",
+    ecommerce: "/india/bangalore/ecommerce-development",
     "mobile-app": "/india/bangalore/mobile-app-development",
     "google-ads": "/bangalore/google-ads-management",
     "meta-ads": "/india/bangalore/meta-ads",
@@ -109,18 +110,22 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
     seo: "/vancouver/seo-services",
   },
   delhi: {
+    ecommerce: "/india/delhi/ecommerce-development",
     "mobile-app": "/india/delhi/mobile-app-development",
     "meta-ads": "/india/delhi/meta-ads",
   },
   mumbai: {
+    ecommerce: "/india/mumbai/ecommerce-development",
     "mobile-app": "/india/mumbai/mobile-app-development",
     "meta-ads": "/india/mumbai/meta-ads",
   },
   chennai: {
+    ecommerce: "/india/chennai/ecommerce-development",
     "mobile-app": "/india/chennai/mobile-app-development",
     "meta-ads": "/india/chennai/meta-ads",
   },
   pune: {
+    ecommerce: "/india/pune/ecommerce-development",
     "mobile-app": "/india/pune/mobile-app-development",
     "meta-ads": "/india/pune/meta-ads",
   },

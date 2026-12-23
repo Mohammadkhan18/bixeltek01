@@ -377,7 +377,7 @@ export const bangaloreCityData: CityPageData = {
           "Scalable online stores with conversion-focused product pages, seamless checkouts and payment integrations.",
         image: ecomImg,
         imageAlt: "Ecommerce store design and development for Bangalore brands",
-        href: "/services/ecommerce-development",
+        href: "/india/bangalore/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {

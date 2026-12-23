@@ -13,7 +13,9 @@ export type IconName =
   | "utensils" | "rocket" | "scale" | "hammer" | "trending" | "workflow"
   | "search" | "sparkles" | "users" | "lock" | "file" | "bell"
   | "credit-card" | "plane" | "briefcase-business"
-  | "shopping-bag" | "graduation-cap" | "building-2";
+  | "shopping-bag" | "graduation-cap" | "building-2"
+  | "car" | "cpu" | "activity" | "gem" | "shirt" | "ship" | "monitor" | "package" | "boxes" | "home"
+  | "settings" | "globe" | "laptop";
 
 /** Analytics tag passed to the booking modal / form. */
 export interface Cta { label: string; source: string; href?: string }
@@ -174,7 +176,7 @@ export interface LocalData { eyebrow: string; h2: string; intro: string; leftLab
 export interface PersonaItem { icon: IconName; who: string; thinking?: string; start: string; image?: StaticImageData }
 export interface PersonasData {
   eyebrow: string; h2: string; intro: string; items: PersonaItem[];
-  footnote: { stat: string; text: string; source: SourceRef; close: string };
+  footnote?: { stat: string; text: string; source: SourceRef; close: string };
 }
 
 export interface ProcessData { eyebrow: string; h2: string; steps: { title: string; text: string; get: string }[] }
