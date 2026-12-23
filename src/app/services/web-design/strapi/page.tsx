@@ -16,6 +16,7 @@ import {
   strapiTechnologies,
   strapiProcess,
   strapiWhyChoose,
+  strapiSelectedWork,
   strapiInvestmentFactors,
   strapiRelatedServices,
   strapiFaqs,
@@ -26,6 +27,7 @@ import {
 import {
   ServiceHero,
   ServicePageNav,
+  ServiceSelectedWork,
   ServiceProblemSection,
   ServiceOverviewSection,
   ServiceSuitabilitySection,
@@ -187,7 +189,7 @@ const strapiCtaTools: TechStackItem[] = [
 
 export default function StrapiDevelopmentPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       <ServiceHero
         eyebrow={strapiHero.eyebrow}
         h1={strapiHero.h1}
@@ -197,9 +199,7 @@ export default function StrapiDevelopmentPage() {
         primaryButtonHref="#contact-us"
         microcopy={strapiHero.microcopy}
         visualImage={strapiHeroImg}
-        visualTagSubtitle="Headless Content Architecture"
-        visualTagTitle="Structured Models · Custom APIs · Next.js"
-        visualBadgeText="API-First System"
+        visualTagTitle="Content Models · APIs · Next.js"
       />
 
       <ClientTrustMarquee />
@@ -216,36 +216,33 @@ export default function StrapiDevelopmentPage() {
         direction="left"
       />
 
-      
-         <ServiceProblemSection
+      {/* 05b Strapi Projects We've Built */}
+      <ServiceSelectedWork
+        id="strapi-work"
+        eyebrow="OUR WORK"
+        h2="Strapi and Headless CMS Projects We've Built"
+        intro="Headless CMS builds, multilingual Arabic/English platforms and multi-channel content hubs."
+        cards={strapiSelectedWork}
+        emptyStateCtaText="See All Case Studies"
+        emptyStateCtaHref="/case-studies"
+      />
+
+      <ServiceProblemSection
         id="strapi-challenges"
-        eyebrow="COMMON HEADLESS CMS CHALLENGES"
-        h2="Why Strapi Projects Need Thoughtful Engineering"
-        intro="Without clear content modelling, deliberate API query design, and preview integrations, headless architectures can create editorial friction and maintenance debt."
+        eyebrow="PROBLEMS WE FIX"
+        h2="Content Management Problems a Headless CMS Fixes"
+        intro="Without a clear content model, sensible API queries and previews, a headless setup can make editing harder instead of easier. These are the problems we fix."
         cards={strapiProblems}
         gridCols={3}
       />
 
-      {/* 14 Related Services */}
-      <ServiceRelatedServices
-        id="related-services"
-        eyebrow="RELATED SERVICES"
-        h2="Connected Digital Services That Complement Your Strapi Platform"
-        intro="Explore related services across web design, WordPress development, custom-coded web applications, ecommerce, and SEO."
-        cards={strapiRelatedServices}
-        gridCols={3}
-      />
-
-      {/* 06 Common Challenges */}
-   
       {/* 08 Capabilities / Scope of Work */}
       <ServiceScopeSection
         id="strapi-capabilities"
         eyebrow="STRAPI DEVELOPMENT SCOPE"
-        h2="Technical Scope Across Content Modelling, APIs & Frontends"
-        intro="We engineer clean Strapi content schemas, tailored API endpoints, frontend integrations, and reliable publishing workflows."
+        h2="Strapi Development Services We Offer"
+        intro="Setup, content modelling, Next.js or React frontends, APIs, previews, permissions, integrations, migrations and hosting."
         cards={strapiScope}
-        scopeNote="Every project is planned around your publishing workflows, multi-channel consumers, and operational needs—delivering headless flexibility without unnecessary architectural complexity."
       />
 
       {/* 09 Practical Strapi Use Cases */}
@@ -253,18 +250,30 @@ export default function StrapiDevelopmentPage() {
         <ServiceUseCaseSection
           id="strapi-use-cases"
           eyebrow="STRAPI USE CASES"
-          h2="Practical Scenarios Where Strapi Headless Architecture Excels"
-          intro="From multi-channel publishing to multilingual Arabic-English platforms and enterprise portals, Strapi provides deep flexibility for structured content."
+          h2="When Strapi Is the Right CMS"
+          intro="From publishing to several channels to Arabic and English platforms and business portals, these are the projects where Strapi works best."
           cards={strapiUseCases}
         />
       )}
 
+      {/* 09b How Much Does Strapi Development Cost? */}
+      <ServiceInvestment
+        id="investment"
+        eyebrow="PRICING"
+        h2="How Much Does Strapi Development Cost?"
+        intro="A Strapi CMS with a Next.js website vs adding Strapi to an existing front end is scoped around your content model, languages, custom APIs and hosting. Strapi Cloud or server hosting is paid separately."
+        cards={strapiInvestmentFactors}
+        closingCopy="We confirm a fixed quote and timeline after reviewing your content model and front-end scope."
+        buttonText="Get a Fixed Quote"
+        buttonHref="#contact-us"
+      />
+
       {/* 10 Implementation Decisions & Trade-Offs (Editorial Split) */}
       <ServiceContentPanels
         id="strapi-decisions"
-        eyebrow="ARCHITECTURAL TRADE-OFFS"
-        h2="Key Implementation Decisions Behind a Reliable Strapi Platform"
-        intro="We evaluate content structure, API query paradigms, custom plugin needs, and deployment models before committing to code."
+        eyebrow="BEFORE WE BUILD"
+        h2="Four Decisions to Make Before a Strapi Project"
+        intro="We look at your content structure, how pages will request data, whether you need custom plugins and where Strapi will be hosted before writing code."
         panels={strapiImplementationDecisions.map((d) => ({
           title: d.title,
           description: `${d.context} ${d.consideration}`,
@@ -276,17 +285,34 @@ export default function StrapiDevelopmentPage() {
           text: "Explore Web Design & Development",
           destination: "/services/web-design",
         }}
-        supportingNote="We choose practical, maintainable solutions that keep your content platform scalable, secure, and straightforward for editors to use."
+        supportingNote="We choose practical solutions that keep your content platform secure, easy to grow and simple for editors to use."
       />
 
-              <ServiceWhyChooseUs
+      {/* 11 Structured Delivery Process */}
+      <ServiceProcess
+        id="strapi-process"
+        eyebrow="OUR DELIVERY PROCESS"
+        h2="How We Build Your Strapi CMS"
+        intro="From understanding your content to modelling, building, testing and handover, each step keeps the project on track."
+        stages={strapiProcess.map((p) => ({
+          stageNumber: p.number,
+          title: p.title,
+          description: p.description,
+        }))}
+        supportingParagraph="What We Test Before Launch: We test content relationships, permission rules, draft previews, mobile layouts and webhook triggers before going live."
+      />
+
+      <ServiceWhyChooseUs
         id="why-bixeltek"
         data={{
           eyebrow: strapiWhyChoose.eyebrow,
           h2: strapiWhyChoose.h2,
           intro: strapiWhyChoose.intro,
           image: whyChooseAppImg,
-          points: strapiWhyChoose.points.map((pt) => ({ title: pt.title })),
+          points: strapiWhyChoose.points.map((pt) => ({
+            title: pt.title,
+            description: pt.description,
+          })),
           closingCopy: strapiWhyChoose.closingCopy,
           ctaText: strapiWhyChoose.ctaText,
           ctaHref: "#contact-us",
@@ -294,25 +320,21 @@ export default function StrapiDevelopmentPage() {
         defaultImage={whyChooseAppImg}
       />
 
-      {/* 11 Structured Delivery Process */}
-      <ServiceProcess
-        id="strapi-process"
-        eyebrow="OUR DELIVERY PROCESS"
-        h2="A Methodical, Step-by-Step Strapi Implementation Workflow"
-        intro="From content discovery through schema modelling, API development, validation, and deployment handover, our process ensures dependable delivery."
-        stages={strapiProcess.map((p) => ({
-          stageNumber: p.number,
-          title: p.title,
-          description: p.description,
-        }))}
-        supportingParagraph="We validate content relations, permission rules, draft preview states, responsive rendering, and webhook triggers before launching into production."
+      {/* 14 Related Services (Moved below Why Bixeltek) */}
+      <ServiceRelatedServices
+        id="related-services"
+        eyebrow="RELATED SERVICES"
+        h2="Services Related to Strapi Development"
+        intro="Explore related services across web design, WordPress, custom-coded websites, mobile apps, ecommerce and SEO."
+        cards={strapiRelatedServices}
+        gridCols={3}
       />
 
       {/* 15 FAQs */}
       <ServiceFAQ
         id="faqs"
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Everything You Need to Know About Strapi Development With Bixeltek"
+        h2="Strapi Development FAQs"
         faqs={strapiFaqs}
       />
 
@@ -322,7 +344,7 @@ export default function StrapiDevelopmentPage() {
         eyebrow={strapiFinalCta.eyebrow}
         h2={strapiFinalCta.h2}
         intro={strapiFinalCta.description}
-        sectionSubtitle="Strapi Engineering & Quality Architecture"
+        sectionSubtitle="What Every Strapi Build Includes"
         tools={strapiCtaTools}
       />
 

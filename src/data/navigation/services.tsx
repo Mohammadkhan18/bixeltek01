@@ -24,8 +24,9 @@ export const servicesColumns: NavColumn[] = [
     icon: <TbDeviceImacSearch size={20} />,
     items: [
       { name: "Web Design & Development", link: "/services/web-design" },
-      { name: "Custom Coded Websites", link: "/custom-coded-websites" },
+      { name: "Custom Coded Websites", link: "/services/web-design/custom-coded-websites" },
       { name: "WordPress Development", link: "/services/web-design/wordpress" },
+      { name: "Strapi CMS Development", link: "/services/web-design/strapi" },
       { name: "Web Applications", link: "/services/custom-app-development/web-applications" },
     ],
   },
@@ -37,8 +38,7 @@ export const servicesColumns: NavColumn[] = [
       { name: "Ecommerce Development", link: "/services/ecommerce-development" },
       { name: "Shopify Development", link: "/services/ecommerce-development/shopify" },
       { name: "WooCommerce Development", link: "/services/ecommerce-development/woocommerce" },
-      { name: "Payment Gateway Integration", link: "/payment-gateway-integrations" },
-      { name: "Strapi CMS Development", link: "/services/web-design/strapi" },
+      { name: "Payment Gateway Integration", link: "/services/ecommerce-development/payment-gateway-integration" },
     ],
   },
   {

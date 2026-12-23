@@ -8,6 +8,8 @@ import realEstateImg from "@/assets/real-estate.jpg";
 import carImg from "@/assets/digital marketing for car detailers.jpg";
 import cleaningImg from "@/assets/digital marketing servies for cleaning companies.jpg";
 import schoolImg from "@/assets/school.jpg";
+import petGroomingCaseStudyImg from "@/assets/pet-grooming-case-study.jpg";
+import rootedTreeCaseStudyImg from "@/assets/rooted-tree-casestudy.png";
 ﻿
 import type {
   BreadcrumbItem,
@@ -77,9 +79,9 @@ export interface SEOFinalCtaData {
 // ============================================================
 
 export const seoServicesMetadata: SEOServicesMetadata = {
-  title: "SEO Services | Technical, Local & Organic SEO | Bixeltek",
+  title: "SEO Services: Technical, Local & Ecommerce SEO | Bixeltek",
   description:
-    "Improve organic search visibility with SEO services covering technical SEO, keyword research, content strategy, on-page optimization, local SEO and search performance measurement.",
+    "SEO services that get your pages found by people searching for what you sell. Audits, technical fixes, content and local SEO for businesses in India, Canada, the US and Saudi Arabia.",
   keywords: [
     "SEO services",
     "SEO agency",
@@ -127,18 +129,18 @@ export const seoServicesJumpLinks: JumpLinkItem[] = [
 // ============================================================
 
 export const seoServicesHero = {
-  eyebrow: "SEO STRATEGY & SEARCH VISIBILITY",
-  h1: "SEO That Connects Search Demand With Business Growth",
+  eyebrow: "SEO SERVICES",
+  h1: "SEO Services That Turn Searches Into Enquiries and Sales",
   p1:
-    "Being visible in search matters when the right people are actively looking for your services, products or expertise. But visibility alone is not the goal. At BIXELTEK we help business get found online acquire higher visiblity and increase sales, leads and enquries",
+    "When people search for what you sell, your pages should be the ones they find. Bixeltek's SEO team fixes what stops your site from ranking, writes the pages your customers are searching for, and tracks which searches turn into enquiries and sales.",
   p2:
-    "Bixeltek brings technical SEO, search-intent research, content improvements, local visibility and conversion considerations together to help businesses build a more useful organic search presence.",
-  primaryButtonText: "Talk to our Seo Experts",
+    "Bixeltek brings technical SEO, topical mapping, search-intent research, on-page optimization, local visibility and conversion architecture together to build a durable organic search presence.",
+  primaryButtonText: "Get a Free SEO Audit",
   primaryButtonHref: "#final-cta",
   secondaryLinkText: "Explore Our Growth Services",
   secondaryLinkHref: "/services/grow",
   microcopy:
-    "For businesses improving an existing website, expanding into new markets or building organic search visibility around a clearer growth strategy.",
+    "Google Partner since 2023 · Active since 2021 · Clients in India, Canada, the US and Saudi Arabia",
 };
 
 // ============================================================
@@ -147,34 +149,39 @@ export const seoServicesHero = {
 
 export const seoServicesProblems: ProblemCard[] = [
   {
-    title: "Your Website Is Not Reaching the Right Searches",
+    title: "Your Website Isn't Ranking for the Services You Sell",
     description:
-      "A website can have useful services and strong expertise but still miss relevant searches when its pages do not align with the language, intent and questions potential customers use. Keyword research needs to inform page structure and content decisions, not just metadata.",
+      "A site can describe good services and still miss the searches customers type, because its pages don't use their words or answer their questions. We use keyword research to shape page structure and content, not just meta tags.",
   },
   {
-    title: "Visitors Arrive but Do Not Become Enquiries",
+    title: "You Get Traffic but No Leads",
     description:
-      "Organic traffic has limited commercial value when visitors land on pages that do not answer their questions, establish trust or explain what to do next. SEO should consider the journey from search result to landing page and enquiry, not traffic volume in isolation.",
+      "Organic traffic is worth little if visitors land on pages that don't answer their questions, build trust or show what to do next. We plan the whole path from search result to landing page to enquiry.",
   },
   {
-    title: "Technical Problems Make Important Pages Hard to Find",
+    title: "Your Pages Aren't Showing Up on Google",
     description:
-      "Indexation issues, confusing URL structures, duplicate pages, weak internal linking or rendering problems can interfere with search engines discovering and understanding important content. Technical work should identify which issues matter and prioritize them by impact.",
+      "Indexing problems, messy URLs, duplicate pages, weak internal links or pages Google can't render all stop your important content from being found. We find which issues actually matter and fix them in order of impact.",
   },
   {
     title: "Your Content Does Not Reflect Search Intent",
     description:
-      "Pages written around broad keywords can miss the actual decision a searcher is trying to make. Service pages, comparison content, educational resources and local landing pages serve different needs and should not all follow the same content formula.",
+      "Pages written around broad keywords often miss what the searcher is trying to decide. Service pages, comparison guides, how-to articles and local pages answer different needs and shouldn't all follow the same formula.",
   },
   {
-    title: "Local Competitors Appear More Often",
+    title: "Competitors Show Up in the Map Pack and You Don't",
     description:
-      "Businesses serving a defined area may struggle to appear for relevant local searches when their location signals, business information, service pages and reputation are not adequately developed. Local SEO needs to reflect genuine service coverage rather than create near-identical pages for every location.",
+      "Local businesses lose nearby searches when their Google Business Profile, business details, service pages and reviews aren't strong enough. We build local signals that reflect the areas you really serve, not near-identical pages for every town.",
   },
   {
-    title: "You Cannot Tell Which SEO Work Is Helping",
+    title: "You Can't Tell Which SEO Work Is Helping",
     description:
-      "Ranking changes and traffic reports do not automatically explain whether SEO is contributing to qualified leads or sales. Measurement needs to connect search performance with useful landing-page behaviour and the conversion actions that can actually be tracked.",
+      "Ranking reports alone don't show whether SEO brings leads or sales. We connect search performance to landing-page behaviour and the calls, forms and purchases you can track.",
+  },
+  {
+    title: "Your Traffic Dropped After a Redesign or Google Update",
+    description:
+      "We compare old and new URLs, redirects and page content, check what changed in rankings and when, and fix what caused the loss first.",
   },
 ];
 
@@ -183,8 +190,8 @@ export const seoServicesProblems: ProblemCard[] = [
 // ============================================================
 
 export const seoServicesOverview = {
-  eyebrow: "WHAT SEO ACTUALLY DOES",
-  h2: "Make Your Business Easier to Discover, Understand and Choose",
+  eyebrow: "WHAT ARE SEO SERVICES?",
+  h2: "What Are SEO Services and What Do They Include?",
   intro:
     "Search engine optimization improves the way search engines discover, interpret and present relevant pages, while helping people find information that matches what they need. It combines technical foundations, useful content, site structure and ongoing analysis.",
   body:
@@ -247,64 +254,42 @@ export const seoServicesFit = {
 
 export const seoServicesScope: ScopeCard[] = [
   {
-    title: "SEO Audits & Prioritization",
-    description:
-      "Review the website's technical health, page targeting, content quality, internal links and search performance. Separate consequential problems from low-priority observations and turn the findings into an actionable roadmap.",
-  },
-  {
-    title: "Keyword & Search-Intent Research",
-    description:
-      "Identify relevant search themes, customer questions, commercial terms and competing pages. Map opportunities to the right existing or new pages instead of targeting every keyword with a separate landing page.",
-  },
-  {
     title: "Technical SEO",
     description:
-      "Investigate crawling, indexation, canonicalization, redirects, XML sitemaps, structured data, rendering and site architecture. Recommendations depend on the website's actual platform, templates and technical constraints.",
+      "Resolve crawling, indexation, canonicalization, site speed, Core Web Vitals and structured data issues so search engines can reliably access and interpret your priority pages.",
+    href: "/technical-seo",
+    linkText: "Explore Technical SEO",
   },
   {
-    title: "On-Page SEO",
+    title: "On-Page SEO and Content",
     description:
-      "Improve page titles, headings, metadata, content organization, contextual internal links and relevant structured information so important pages communicate their purpose clearly to users and search engines.",
-  },
-  {
-    title: "SEO Content Strategy",
-    description:
-      "Plan service pages, supporting resources and topic coverage around customer needs and business priorities. Content recommendations should add useful information and expertise rather than create pages solely to target keyword variations.",
+      "Align page titles, headings, entity-rich copy, internal links and topical content briefs with real search intent so every key page earns qualified clicks and enquiries.",
+    href: "/on-page-seo",
+    linkText: "Explore On-Page SEO",
   },
   {
     title: "Local SEO",
     description:
-      "Improve relevant local search signals through accurate business information, location and service content, review processes and Google Business Profile considerations where applicable to the business.",
+      "Strengthen Google Business Profile signals, local citations, review velocity and authentic service-area pages to capture high-intent nearby searches.",
+    href: "/local-seo",
+    linkText: "Explore Local SEO",
   },
   {
     title: "Ecommerce SEO",
     description:
-      "Review category and product discoverability, internal linking, indexable page selection, faceted navigation, product information and catalogue-related technical issues based on the store's platform and structure.",
+      "Improve category and product discoverability, faceted navigation controls, internal linking and product schema tailored to your store's catalogue and platform.",
+    href: "/services/ecommerce-development",
+    linkText: "Explore Ecommerce Development",
   },
   {
-    title: "Internal Linking & Site Architecture",
+    title: "Authority and Link Earning",
     description:
-      "Help visitors and crawlers navigate between related pages using a clearer hierarchy and contextual links. Prioritize important pages and reduce situations where useful content is isolated or difficult to discover.",
+      "Strengthen domain authority through useful linkable assets, digital PR, industry partnerships and brand mentions—never manipulative link schemes.",
   },
   {
-    title: "Performance & Page Experience",
+    title: "SEO for AI Search",
     description:
-      "Investigate Core Web Vitals and other usability or loading issues where they affect the experience. Improvements depend on the actual bottlenecks, including frontend code, hosting, images, scripts and third-party tools.",
-  },
-  {
-    title: "Authority & Link Earning",
-    description:
-      "Assess the website's competitive position and identify relevant opportunities to earn genuine mentions and links through useful resources, partnerships, digital PR or other legitimate activities. Avoid purchasing or creating manipulative links as a shortcut.",
-  },
-  {
-    title: "SEO for AI-Assisted Search",
-    description:
-      "Strengthen the foundations that help systems understand a business and its content: clear answers, well-structured pages, consistent factual information and useful evidence. Visibility in AI-generated answers varies by platform and cannot be guaranteed.",
-  },
-  {
-    title: "Reporting & Ongoing Improvement",
-    description:
-      "Monitor relevant search queries, landing pages, indexing, organic traffic and tracked conversions. Use the findings to adjust priorities, validate changes and identify new opportunities without treating any single metric as the whole business outcome.",
+      "Structure clear answers, verified entity facts, schema markup and demonstrable expertise so search engines and AI-assisted discovery systems accurately understand and surface your business.",
   },
 ];
 
@@ -406,7 +391,7 @@ export const seoServicesProcess: SEOProcessStage[] = [
 
 export const seoServicesWhyChoose: SEOWhyChooseData = {
   eyebrow: "WHY BIXELTEK",
-  h2: "SEO Connected to Your Website, Marketing and Business Goals",
+  h2: "Why Choose Bixeltek as Your SEO Agency",
   intro:
     "Search performance is influenced by more than a keyword list. Technical implementation, content quality, user experience, competition and the way your business converts demand all affect the value SEO can contribute.",
   points: [
@@ -542,6 +527,20 @@ export const seoServicesRelatedServices: RelatedServiceCard[] = [
     linkText: "Explore CRO Services",
     destination: "/services/conversion-rate-optimization",
   },
+  {
+    title: "Analytics & Conversion Tracking",
+    description:
+      "Set up GA4, Google Tag Manager and call tracking so organic traffic is tied directly to calls, forms and revenue.",
+    linkText: "Explore Analytics & Tracking",
+    destination: "/services/analytics-tracking",
+  },
+  {
+    title: "Digital Marketing Services",
+    description:
+      "See how SEO, Google Ads, Meta Ads and CRO work together in one connected customer acquisition plan.",
+    linkText: "Explore Digital Marketing Services",
+    destination: "/services/grow",
+  },
 ];
 
 // ============================================================
@@ -624,6 +623,11 @@ export const seoServicesFaqs: FAQItem[] = [
     answer:
       "A one-time audit can help identify priorities, but implementation and follow-up are often needed to address issues and evaluate the effects. Ongoing work is more relevant when competition, content, products, website structure or business goals continue to change.",
   },
+  {
+    question: "Why is my website not showing up on Google?",
+    answer:
+      "The usual reasons are pages that aren't indexed, a new domain with no links yet, pages that don't match what people search for, or a technical block such as noindex or robots rules. A free audit shows which one applies.",
+  },
 ];
 
 // ============================================================
@@ -675,34 +679,145 @@ export const conversionJourneyPreviewData = {
 
 export const startingSituationsPreviewData = {
   eyebrow: "START FROM WHERE YOU ARE",
-  h2: "Building Organic Visibility or Improving What Already Exists?",
+  h2: "SEO for a New Website or an Existing One",
   cards: [
     {
-      title: "Launch An SEO Ready Website",
+      title: "Launch an SEO-Ready Website",
       description:
-        "Build a search-ready foundation before organic growth becomes harder to manage. We assess site architecture, search intent, URL structure, indexation, internal linking and measurement requirements to establish a practical SEO roadmap for launch and beyond.",
+        "A new domain starts with no historical crawl trust or authority. Early technical foundations, topical maps, indexation and entity-based service pages typically begin showing measurable impressions in months 2–3, with commercial traction compounding over 4–6+ months.",
     },
     {
       title: "Existing Website Stuck or Losing Traffic?",
       description:
-        "Find out what may be limiting organic performance before investing in more content or links. We investigate crawl and indexation issues, declining pages, keyword cannibalization, content gaps, migration changes and landing-page relevance to prioritize improvements based on evidence.",
+        "Established sites with existing authority often see earlier movement—sometimes within 30–90 days—by resolving crawl/indexation blocks, eliminating keyword cannibalization, strengthening internal links and aligning underperforming pages with search intent.",
     },
   ],
-  buttonText: "Talk to an Expert",
-  buttonHref: "#seo-review",
+  buttonText: "Plan My Website SEO",
+  buttonHref: "#final-cta",
 };
 
 
-export const businessMarketsPreviewData = {
-  eyebrow: "SEO BUILT AROUND YOUR BUSINESS MODEL",
-  h2: "Different Businesses Need Different Search Strategies",
+export const seoPlanningData = {
+  eyebrow: "HOW WE PLAN SEO",
+  h2: "How We Plan SEO: Topical Maps and Search Intent",
   intro:
-    "The right SEO approach depends on how customers discover, evaluate and choose a business. We adapt keyword research, site structure, content priorities and conversion paths to your business model, target market and the intent behind each search.",
+    "Most agencies start with a disconnected list of keywords. We plan organic growth around structured topical maps, semantic content networks and entity-based briefs so search engines see clear authority across your entire domain.",
+  panels: [
+    {
+      title: "Topical Maps & Semantic Content Networks",
+      description:
+        "Before writing or editing a single page, we map the full universe of topics, subtopics and customer questions in your niche. Every service page, supporting guide and location page has a defined role inside a connected semantic network—preventing keyword cannibalization and building deep topical authority.",
+    },
+    {
+      title: "Search Intent Per Page",
+      description:
+        "We assign one primary search intent to every URL—commercial, transactional, local or informational—so visitors land on pages built for the exact decision they are making, rather than forcing one generic template to rank for every query.",
+    },
+    {
+      title: "Entity-Based Briefs & Internal Link Plans",
+      description:
+        "Each new or refreshed page is guided by an entity-based content brief specifying required concepts, heading hierarchy, schema relationships and exact contextual internal links—passing authority from supporting resources straight to revenue-generating service and category pages.",
+    },
+  ],
+  supportingLink: {
+    text: "Plan Your Topical Map With Us",
+    destination: "#final-cta",
+  },
+};
+
+export const seoMonthlyDeliverablesData = {
+  eyebrow: "MONTHLY DELIVERABLES",
+  h2: "What You Get Each Month",
+  intro:
+    "Every monthly retainer is structured around transparent, measurable execution—combining technical upkeep, entity-based content production, internal linking and conversion-focused reporting.",
+  cards: [
+    {
+      title: "Technical Monitoring & Crawl Fixes",
+      description:
+        "Ongoing Search Console diagnostics, indexation checks, Core Web Vitals monitoring, redirect hygiene and structured data updates as your site evolves.",
+    },
+    {
+      title: "Entity-Based Content & On-Page Updates",
+      description:
+        "Monthly entity-based content briefs, new service or supporting topical pages, and systematic optimization of existing commercial pages.",
+    },
+    {
+      title: "Internal Linking & Authority Earning",
+      description:
+        "Deliberate internal link placement across topic clusters alongside legitimate digital PR, local citations and brand-mention outreach.",
+    },
+    {
+      title: "Monthly Performance & Conversion Reporting",
+      description:
+        "Clear reporting tying query visibility, landing-page engagement and tracked calls, forms or purchases to the exact work shipped that month.",
+    },
+  ],
+  supportingNote:
+    "No vanity-metric PDFs—every monthly review covers what was shipped, what moved in search and what is prioritized next.",
+};
+
+export const seoResultsData = {
+  eyebrow: "PROVEN CLIENT OUTCOMES",
+  h2: "SEO Results From Client Work",
+  intro:
+    "Real organic growth comes from pairing technical foundations with search-intent architecture and conversion-focused landing pages. Explore how our SEO work supports measurable business outcomes.",
+  cards: [
+    {
+      title: "US Pet Grooming Business — Local SEO, CRO & Nuxt Migration",
+      periodLabel: "Local SEO & Conversion Growth",
+      metricHighlight: "Local SEO + CRO",
+      description:
+        "Resolved foundational SEO bottlenecks, built city- and state-specific landing pages, simplified the enquiry journey and executed a Nuxt 2 to Nuxt 4 migration to protect and scale organic leads.",
+      linkText: "Read Pet Grooming Case Study",
+      destination: "/case-studies/pet-grooming-website-usa-case-study",
+      image: petGroomingCaseStudyImg,
+    },
+    {
+      title: "Rooted Tree Services — Service-Area SEO & Lead Generation",
+      periodLabel: "Local Search Visibility",
+      metricHighlight: "Service-Area SEO",
+      description:
+        "Structured service-area pages and local search signals so high-intent homeowners searching for tree care services find and contact the business directly.",
+      linkText: "Read Tree Services Case Study",
+      destination: "/case-studies/rooted-tree-services-case-study",
+      image: rootedTreeCaseStudyImg,
+    },
+    {
+      title: "Dental Clinics — Multi-Market SEO & Patient Acquisition",
+      periodLabel: "Healthcare SEO",
+      metricHighlight: "Treatment Visibility",
+      description:
+        "Built treatment-specific organic visibility, local Map Pack signals and patient-ready landing pages to drive consistent consultation bookings.",
+      linkText: "Read Dental SEO Case Study",
+      destination: "/case-studies/digital-marketing-for-dentists-case-study",
+      image: dentalImg,
+    },
+  ],
+  supportingNote:
+    "Want to see how a similar roadmap applies to your market? Request an audit below and we will walk through relevant benchmarks.",
+};
+
+export const seoPricingData = {
+  eyebrow: "SEO PRICING & SCOPE",
+  h2: "SEO Pricing",
+  intro:
+    "SEO pricing is scoped around your website's size, technical condition, market competition and target geography—whether you are competing locally in Hyderabad, scaling across Canada or the US, or expanding into Saudi Arabia and the UAE.",
+  closingCopy:
+    "We do not sell fixed one-size-fits-all packages. After reviewing your site and market, we define a clear monthly scope or project roadmap with transparent deliverables.",
+  buttonText: "Request a Custom SEO Quote",
+  buttonHref: "#final-cta",
+};
+
+export const businessMarketsPreviewData = {
+  eyebrow: "BY INDUSTRY",
+  h2: "SEO for Your Industry",
+  intro:
+    "The right SEO approach depends on how customers discover, evaluate and choose a business. We adapt topical maps, site structure, content priorities and conversion paths to your industry and target market.",
   cards: [
     {
       title: "Dental & Healthcare Practices",
       description:
-        "Build visibility around relevant treatments, practitioner expertise and location-based searches. We consider local search presence, service-page relevance, useful patient information and trust signals that help prospective patients evaluate their options.",
+        "Build visibility around relevant treatments, practitioner expertise and location-based searches. We align local search presence, treatment pages and trust signals to turn patient searches into booked consultations.",
       visitorQuestion: "Can prospective patients easily find and trust our clinic for their treatments?",
       focus: [
         "Treatment pages & localized service schema",
@@ -711,28 +826,28 @@ export const businessMarketsPreviewData = {
       ],
       image: dentalImg,
       imageAlt: "Healthcare and dental practice search optimization",
-      link: "#final-cta",
+      link: "/industries/dental-marketing-agency",
       linkText: "Dental SEO Services →",
     },
     {
-      title: "Roofing & Home Contractors",
+      title: "Plumbing, HVAC and Home Services",
       description:
-        "Dominate high-ticket replacement, inspection, and emergency storm repair searches in your service territories through localized landing page hierarchies and verified local authority signals.",
-      visitorQuestion: "How do we rank #1 for high-ticket roofing and contractor queries across our service area?",
+        "Rank for high-ticket replacement, inspection, and emergency repair searches in your service territories through localized landing page hierarchies and verified local authority signals.",
+      visitorQuestion: "How do we rank for high-ticket plumbing and HVAC queries across our service area?",
       focus: [
         "Service-area architecture & location pages",
-        "Emergency repair & storm damage search capture",
+        "Emergency repair & service search capture",
         "Google Map Pack & local review generation",
       ],
       image: roofingImg,
-      imageAlt: "Roofing contractor and home service search engine optimization",
-      link: "#final-cta",
-      linkText: "Roofing SEO Strategy →",
+      imageAlt: "Plumbing and HVAC home service search engine optimization",
+      link: "/industries/plumbing",
+      linkText: "Home Services SEO →",
     },
     {
       title: "Local & Multi-Location Services",
       description:
-        "Help customers find the right service in the areas you serve. We focus on local search visibility, Google Business Profile relevance, location-page quality and consistent business information without relying on thin or duplicated location pages.",
+        "Help customers find the right service in the areas you serve. We focus on local search visibility, Google Business Profile relevance and location-page quality without thin or duplicated pages.",
       visitorQuestion: "How do we rank across multiple service territories without duplicate pages?",
       focus: [
         "Territory-tier landing page hierarchy",
@@ -741,7 +856,7 @@ export const businessMarketsPreviewData = {
       ],
       image: cleaningImg,
       imageAlt: "Local and multi-location business SEO strategy",
-      link: "#final-cta",
+      link: "/local-seo",
       linkText: "Local Services SEO →",
     },
     {
@@ -756,13 +871,13 @@ export const businessMarketsPreviewData = {
       ],
       image: realEstateImg,
       imageAlt: "Real estate property search engine optimization",
-      link: "#final-cta",
+      link: "/industries/real-estate",
       linkText: "Real Estate SEO →",
     },
     {
       title: "Ecommerce & Product Catalogues",
       description:
-        "Make products and categories easier for search engines and shoppers to discover. We assess category architecture, product-page content, internal linking, indexation controls, faceted navigation and relevant structured data across the catalogue.",
+        "Make products and categories easier for search engines and shoppers to discover. We assess category architecture, product-page content, internal linking, indexation controls, faceted navigation and structured data.",
       visitorQuestion: "How do we get our collections and high-margin products discovered organically?",
       focus: [
         "Category architecture & internal linking",
@@ -771,13 +886,13 @@ export const businessMarketsPreviewData = {
       ],
       image: ecommerceImg,
       imageAlt: "Ecommerce catalogue architecture and search visibility",
-      link: "#final-cta",
-      linkText: "Ecommerce SEO Solutions →",
+      link: "/industries/retail",
+      linkText: "Retail & Ecommerce SEO →",
     },
     {
       title: "B2B & Corporate Services",
       description:
-        "Reach buyers researching complex services, technical solutions and potential suppliers. We align content with informational and commercial search intent, strengthen relevant service pages and support evaluation through useful expertise, case studies and clear enquiry paths.",
+        "Reach buyers researching complex services, technical solutions and potential suppliers. We align topical maps with commercial search intent, capability pages and clear enquiry paths.",
       visitorQuestion: "How do we attract enterprise buyers researching complex technical solutions?",
       focus: [
         "Search-intent mapping across buyer journeys",
@@ -786,7 +901,7 @@ export const businessMarketsPreviewData = {
       ],
       image: corporateLegalImg,
       imageAlt: "B2B enterprise search intent and thought leadership",
-      link: "#final-cta",
+      link: "/industries/legal",
       linkText: "Corporate & Legal SEO →",
     },
     {
@@ -801,13 +916,13 @@ export const businessMarketsPreviewData = {
       ],
       image: b2bImg,
       imageAlt: "Technology SaaS product search optimization",
-      link: "#final-cta",
+      link: "/industries/technology-saas",
       linkText: "SaaS SEO Growth →",
     },
     {
       title: "Automotive & Dealerships",
       description:
-        "Target high-intent vehicle service searches, maintenance bookings, and dealership showroom traffic with localized Map Pack dominance and structured vehicle inventory data.",
+        "Target high-intent vehicle service searches, maintenance bookings, and dealership showroom traffic with localized Map Pack visibility and structured inventory data.",
       visitorQuestion: "How do we capture local car repair and maintenance searches in our immediate radius?",
       focus: [
         "Local Map Pack & service bay ranking",
@@ -816,31 +931,20 @@ export const businessMarketsPreviewData = {
       ],
       image: carImg,
       imageAlt: "Automotive repair and dealership SEO",
-      link: "#final-cta",
+      link: "/industries/automotive",
       linkText: "Automotive SEO →",
-    },
-    {
-      title: "Education & Academies",
-      description:
-        "Attract prospective students and parents during critical enrollment windows by optimizing program curriculum pages, accreditation authority signals, and campus search visibility.",
-      visitorQuestion: "How do we increase prospectus downloads and student enrollments every semester?",
-      focus: [
-        "Program & degree pathway architecture",
-        "Seasonal admission cycle search strategy",
-        "Institutional authority & schema markup",
-      ],
-      image: schoolImg,
-      imageAlt: "Education and university program search optimization",
-      link: "#final-cta",
-      linkText: "Education SEO →",
     },
   ],
   regionalIntro:
-    "We support businesses targeting local, national and international markets, adapting SEO priorities to geographic demand, language, competition and the way customers search in each market.",
+    "SEO in India, Canada, the US and Saudi Arabia: We support businesses across local, national and international markets—including Arabic and bilingual multi-market SEO for Saudi Arabia and UAE clients—adapting topical maps, hreflang/localization, competition benchmarks and conversion paths to each region.",
   regionalLinks: [
-    { label: "Hyderabad", destination: "/seo-agency-hyderabad" },
-    { label: "Toronto", destination: "/toronto/seo-services" },
-    { label: "Mississauga", destination: "/mississauga/seo-services" },
-    { label: "Vancouver", destination: "/vancouver/seo-services" },
+    { label: "Hyderabad (India)", destination: "/seo-agency-hyderabad" },
+    { label: "Bangalore (India)", destination: "/bangalore/seo-services" },
+    { label: "Toronto (Canada)", destination: "/toronto/seo-services" },
+    { label: "Mississauga (Canada)", destination: "/mississauga/seo-services" },
+    { label: "Vancouver (Canada)", destination: "/vancouver/seo-services" },
+    { label: "Riyadh (Saudi Arabia)", destination: "/saudi-arabia/riyadh/seo-services" },
+    { label: "Eastern Province (KSA)", destination: "/saudi-arabia/eastern-province/seo-services" },
+    { label: "United Kingdom", destination: "/uk/seo-services" },
   ],
 };

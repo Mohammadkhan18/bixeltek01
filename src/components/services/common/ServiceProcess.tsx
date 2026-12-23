@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import { motion } from "framer-motion";
@@ -11,6 +11,7 @@ import {
   ShieldCheck,
   Rocket,
   ChevronRight,
+  ChevronLeft,
   type LucideIcon,
 } from "lucide-react";
 
@@ -99,8 +100,36 @@ export default function ServiceProcess({
             {stages.map((stage, idx) => {
               const Icon = stage.icon ?? DEFAULT_ICONS[idx % DEFAULT_ICONS.length];
               const isLast = idx === total - 1;
-              const hasRightConnector = idx % 3 < 2 && idx < total - 1;
+              const row = Math.floor(idx / 3);
+              const isReversedRow = row % 2 === 1;
+              const posInRow = idx % 3;
+              // Visual column (1-indexed) on lg screens: 1,2,3 on even rows; 3,2,1 on odd rows
+              const lgCol = isReversedRow ? 3 - posInRow : posInRow + 1;
+              const lgRow = row + 1;
+
+              const hasNextInRow = posInRow < 2 && idx < total - 1;
+              const hasRightConnector = !isReversedRow && hasNextInRow;
+              const hasLeftConnector = isReversedRow && hasNextInRow;
+              // Turn down from end of row (posInRow === 2) to next row
+              const hasDownTurnRight = !isReversedRow && posInRow === 2 && idx < total - 1;
+              const hasDownTurnLeft = isReversedRow && posInRow === 2 && idx < total - 1;
+
               const stepNumber = String(idx + 1).padStart(2, "0");
+
+              const lgPlacementClass =
+                lgCol === 1
+                  ? "lg:col-start-1"
+                  : lgCol === 2
+                  ? "lg:col-start-2"
+                  : "lg:col-start-3";
+              const lgRowClass =
+                lgRow === 1
+                  ? "lg:row-start-1"
+                  : lgRow === 2
+                  ? "lg:row-start-2"
+                  : lgRow === 3
+                  ? "lg:row-start-3"
+                  : "";
 
               return (
                 <motion.div
@@ -108,10 +137,10 @@ export default function ServiceProcess({
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
-                  transition={{ duration: 0.45, delay: (idx % 3) * 0.1 }}
-                  className="group relative flex lg:flex-col items-start lg:items-center gap-5 lg:gap-0"
+                  transition={{ duration: 0.45, delay: posInRow * 0.1 }}
+                  className={`group relative flex lg:flex-col items-start lg:items-center gap-4 sm:gap-5 lg:gap-0 ${lgPlacementClass} ${lgRowClass}`}
                 >
-                  {/* Desktop horizontal connector to next step in the same row */}
+                  {/* Desktop horizontal connector -> right (even rows: 01->02->03) */}
                   {hasRightConnector && (
                     <div
                       className="hidden lg:flex items-center justify-center absolute pointer-events-none"
@@ -130,10 +159,57 @@ export default function ServiceProcess({
                     </div>
                   )}
 
+                  {/* Desktop horizontal connector -> left (odd rows: 04->05->06) */}
+                  {hasLeftConnector && (
+                    <div
+                      className="hidden lg:flex items-center justify-center absolute pointer-events-none"
+                      style={{
+                        top: HALF_NODE,
+                        right: "50%",
+                        width: "calc(100% + 2rem)",
+                        transform: "translateY(-50%)",
+                      }}
+                      aria-hidden
+                    >
+                      <div className="w-full h-0.5 bg-gradient-to-l from-blue-300 to-indigo-300 rounded-full" />
+                      <span className="absolute left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-white border border-indigo-200 text-indigo-500 flex items-center justify-center shadow-sm">
+                        <ChevronLeft className="w-3.5 h-3.5" />
+                      </span>
+                    </div>
+                  )}
+
+                  {/* Desktop U-turn curve on the right (03 -> 04) */}
+                  {hasDownTurnRight && (
+                    <div
+                      className="hidden lg:block absolute pointer-events-none border-t-2 border-r-2 border-b-2 border-indigo-300 rounded-r-3xl"
+                      style={{
+                        top: HALF_NODE,
+                        left: "50%",
+                        width: "calc(50% + 2.5rem)",
+                        height: "calc(100% + 3.5rem)",
+                      }}
+                      aria-hidden
+                    />
+                  )}
+
+                  {/* Desktop U-turn curve on the left (if >6 steps) */}
+                  {hasDownTurnLeft && (
+                    <div
+                      className="hidden lg:block absolute pointer-events-none border-t-2 border-l-2 border-b-2 border-indigo-300 rounded-l-3xl"
+                      style={{
+                        top: HALF_NODE,
+                        right: "50%",
+                        width: "calc(50% + 2.5rem)",
+                        height: "calc(100% + 3.5rem)",
+                      }}
+                      aria-hidden
+                    />
+                  )}
+
                   <Node Icon={Icon} number={stepNumber} />
 
                   <div
-                    className={`flex-1 lg:mt-5 w-full rounded-2xl border p-5 lg:text-center transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-blue-500/10 group-hover:border-blue-300 ${
+                    className={`flex-1 min-w-0 lg:mt-5 w-full rounded-2xl border p-4 sm:p-5 lg:text-center transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-blue-500/10 group-hover:border-blue-300 ${
                       isLast
                         ? "bg-gradient-to-b from-blue-50 to-white border-blue-200"
                         : "bg-gradient-to-b from-gray-50 to-white border-gray-200"

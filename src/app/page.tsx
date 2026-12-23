@@ -172,19 +172,19 @@ import { Metadata } from "next";
 import { Home2View } from "@/components/Home2/Home2View";
 
 export const metadata: Metadata = {
-  title: "Digital Transformation & Growth Company | Bixeltek",
+  title: "Web Development, Apps & Digital Marketing Company | Bixeltek",
 
   description:
-    "Digital transformation and growth company since 2021. Web and mobile apps, ERP/CRM integrations, security, Google Ads, and SEO across 5+ countries.",
+    "Bixeltek builds websites, online stores and apps, connects your business systems, and runs the Google Ads, SEO and Meta Ads that bring in customers.",
 
   alternates: {
     canonical: "https://bixeltek.com/",
   },
 
   openGraph: {
-    title: "Digital Transformation & Growth Company | Bixeltek",
+    title: "Web Development, Apps & Digital Marketing Company | Bixeltek",
     description:
-      "Digital transformation and growth company since 2021. Web and mobile apps, ERP/CRM integrations, security, Google Ads, and SEO across 5+ countries.",
+      "Bixeltek builds websites, online stores and apps, connects your business systems, and runs the Google Ads, SEO and Meta Ads that bring in customers.",
     siteName: "Bixeltek",
     type: "website",
     url: "https://bixeltek.com/",
@@ -193,16 +193,16 @@ export const metadata: Metadata = {
         url: "https://bixeltek.com/BIXELTEKLOGO.png",
         width: 1200,
         height: 630,
-        alt: "Bixeltek - Digital Transformation & Growth Company",
+        alt: "Bixeltek - Web Development, Apps & Digital Marketing Company",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Digital Transformation & Growth Company | Bixeltek",
+    title: "Web Development, Apps & Digital Marketing Company | Bixeltek",
     description:
-      "Digital transformation and growth company since 2021. Web and mobile apps, ERP/CRM integrations, security, Google Ads, and SEO across 5+ countries.",
+      "Bixeltek builds websites, online stores and apps, connects your business systems, and runs the Google Ads, SEO and Meta Ads that bring in customers.",
     images: ["https://bixeltek.com/BIXELTEKLOGO.png"],
   },
 };

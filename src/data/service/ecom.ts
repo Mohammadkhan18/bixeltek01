@@ -72,6 +72,8 @@ export interface ProblemCard {
 export interface ScopeCard {
   title: string;
   description: string;
+  href?: string;
+  linkText?: string;
 }
 
 export interface PlatformOptionCard {
@@ -133,15 +135,15 @@ export interface PostLaunchGrowthItem {
 // 1. Metadata
 // -----------------------------------------------------------------------------
 export const ecommercePreviewMetadata: EcommerceMetadata = {
-  title: "Ecommerce Website Development Services | Bixeltek",
+  title: "Ecommerce Website Development Services: Shopify, WooCommerce & Custom | Bixeltek",
   description:
-    "Build an ecommerce store around your products, customers and business operations. Bixeltek develops Shopify, WooCommerce and custom ecommerce solutions designed to support sales and growth.",
+    "Ecommerce website development on Shopify, WooCommerce or custom builds, with payments, inventory and ERP connected. For brands in India, Saudi Arabia, the UAE, the US and Canada.",
   url: "https://bixeltek.com/services/ecommerce-development",
   canonical: "https://bixeltek.com/services/ecommerce-development",
   openGraph: {
-    title: "Ecommerce Development Built Around Your Business",
+    title: "Ecommerce Website Development Services: Shopify, WooCommerce & Custom | Bixeltek",
     description:
-      "Build an ecommerce store around your products, customers and business operations. Bixeltek develops Shopify, WooCommerce and custom ecommerce solutions designed to support sales and growth.",
+      "Ecommerce website development on Shopify, WooCommerce or custom builds, with payments, inventory and ERP connected. For brands in India, Saudi Arabia, the UAE, the US and Canada.",
   },
 };
 
@@ -174,15 +176,15 @@ export const ecommercePageNavigationData = {
 // -----------------------------------------------------------------------------
 export const ecommerceHeroPreviewData = {
   eyebrow: "ECOMMERCE DEVELOPMENT · SHOPIFY · WOOCOMMERCE · CUSTOM",
-  h1: "Build an Ecommerce System That Works From Product to Purchase",
-  p1: "Your online store needs to do more than display products. It needs to help customers find what they want, understand their options and complete their purchase - while giving your team a manageable way to run the business.",
-  p2: "We design and develop ecommerce websites around your catalogue, business model, operational needs and plans for growth, using Shopify, WooCommerce or custom development where appropriate.",
-  primaryButtonText: "Talk to an Ecommerce Expert",
+  h1: "Ecommerce Website Development That Works From Product to Purchase",
+  p1: "Your online store needs to do more than display products. It needs to help shoppers find what they want, pay with trusted local gateways and complete checkout fast—while giving your team clean control over orders, inventory and shipping.",
+  p2: "We design and build ecommerce websites on Shopify, WooCommerce, BigCommerce and headless stacks (Medusa, Next.js)—including Arabic and right-to-left (RTL) storefronts for Saudi Arabia and UAE, with standard stores launching in 45 days.",
+  primaryButtonText: "Plan My Store",
   primaryButtonHref: "#plan-project",
-  secondaryLinkText: "Explore Our Work",
+  secondaryLinkText: "Explore Store Results",
   secondaryLinkHref: "#selected-work",
   microcopy:
-    "Launching your first store, replacing an outdated one or moving beyond your current platform? Start with the requirements, not a predetermined solution.",
+    "45-day launch timelines · Up to 50 products & payment gateway setup included · Serving India, Canada, the US, Saudi Arabia & UAE.",
   image: ecomHeroImg,
 };
 
@@ -190,65 +192,70 @@ export const ecommerceHeroPreviewData = {
 // 4. Selected Work
 // -----------------------------------------------------------------------------
 export const ecommerceSelectedWorkPreviewData = {
-  eyebrow: "SELECTED WORK",
-  h2: "Ecommerce Projects Start With Different Business Needs",
+  eyebrow: "RESULTS FROM STORES WE BUILT AND GREW",
+  h2: "Results From Stores We Built and Grew",
   intro:
-    "The right solution depends on what the business is trying to achieve. Explore how digital experiences can support different products, customer journeys and operational requirements.",
+    "Every store is built around real catalogue structure, local payment preferences and conversion-focused checkout flows. Explore how our ecommerce builds perform in production.",
   cards: [
     {
-      title: "Guerr Clothing",
+      title: "Guerr Clothing — Custom Medusa Headless Store",
       description:
-        "A fully custom Medusa headless ecommerce platform engineered for an apparel brand - featuring OTP-secured checkout, Razorpay payments, automated abandoned cart recovery, Shiprocket fulfillment, and an integrated influencer program.",
+        "A custom Medusa & Next.js headless ecommerce platform built for an Indian D2C apparel brand—featuring OTP-secured checkout, Razorpay payments, automated abandoned cart recovery, Shiprocket fulfillment and an integrated influencer program.",
       linkText: "Explore the Guerr Case Study",
       destination: "/case-studies/guerr-clothing-case-study",
     },
     {
-      title: "TumbleWash",
+      title: "TumbleWash — Ecommerce & Local Service Booking",
       description:
-        "An ecommerce and local-service experience designed around a customer journey that moves from discovering the service to understanding the offer and taking action. The project brought the website experience and acquisition requirements closer together.",
+        "An ecommerce and local-service ordering experience designed to move visitors smoothly from service discovery to online booking and payment.",
       linkText: "Explore the TumbleWash Case Study",
       destination: "/case-studies/Tumblewash-Casestudy",
     },
     {
-      title: "Business & DTC Commerce Experiences",
+      title: "OMA Computers — Multi-Category Electronics Store",
       description:
-        "For growing brands and direct-to-consumer businesses, the challenge is building an online store that combines clear product presentation, seamless checkout, and integrated operational systems to scale smoothly.",
-      linkText: "Explore Our Case Studies",
-      destination: "/case-studies",
+        "High-SKU electronics storefront built for fast category filtering, clear product specifications and streamlined checkout.",
+      linkText: "Explore OMA Computers Case Study",
+      destination: "/case-studies/oma-computers-ecommerce-website-case-study",
     },
   ] as CaseStudyCard[],
   supportingNote:
-    "Case studies display real project requirements, implemented platform solutions and verified commercial outcomes.",
+    "Case studies show real store architectures, local payment integrations and verified commercial outcomes.",
 };
 
 // -----------------------------------------------------------------------------
 // 5. Common Challenges
 // -----------------------------------------------------------------------------
 export const ecommerceProblemPreviewData = {
-  eyebrow: "WHERE STORES GET STUCK",
-  h2: "What Is Holding Your Ecommerce Business Back?",
+  eyebrow: "ECOMMERCE PROBLEMS WE FIX",
+  h2: "Ecommerce Problems We Fix",
   intro:
-    "The next step is not always a new website. It is identifying the problem that is making the current store harder to grow or operate.",
+    "The next step isn't always a new website. It's finding the problem that makes your current store harder to grow or run, and fixing that first.",
   cards: [
     {
-      title: "Customers Visit but Do Not Purchase",
+      title: "Your Store Gets Visitors but Few Sales",
       description:
-        "When product information, pricing, delivery details or trust signals leave questions unanswered, visitors have less reason to complete their order. The buying journey needs to address those questions at the right time.",
+        "When product details, prices, delivery information or reviews leave questions unanswered, shoppers leave without buying. We make sure the store answers those questions at the moment shoppers need them.",
     },
     {
       title: "Managing the Store Takes Too Much Work",
       description:
-        "Manual product updates, disconnected inventory and repetitive order processes can turn everyday store management into an operational burden. The right structure and integrations can reduce unnecessary work.",
+        "Updating products by hand, stock that doesn't sync and repetitive order tasks turn daily store management into a burden. The right setup and integrations remove most of that work.",
     },
     {
-      title: "The Current Platform Is Becoming a Limitation",
+      title: "You've Outgrown Shopify, WooCommerce or Your Current Platform",
       description:
-        "A store may outgrow its existing setup as the catalogue, integrations or business requirements become more complex. The important decision is whether the current platform can be extended or whether a different approach is justified.",
+        "Stores outgrow their setup as the catalogue, integrations or business rules get more complex. We work out whether your current platform can be extended or whether moving to another one is worth it.",
     },
     {
       title: "A Redesign Is Needed, but the Scope Is Unclear",
       description:
-        "Not every problem requires a complete rebuild. Understanding what is working, what is underperforming and what needs to change helps prevent unnecessary development and migration costs.",
+        "Not every problem needs a full rebuild. We find what's working, what isn't and what needs to change, so you don't pay for development or a migration you don't need.",
+    },
+    {
+      title: "Customers Drop Off at Checkout",
+      description:
+        "Unclear delivery costs, too many steps or missing local payment options (UPI, mada, Tabby, Tamara, Apple Pay) stop orders at the last step. We find where people leave and fix that step first.",
     },
   ] as ProblemCard[],
 };
@@ -258,39 +265,39 @@ export const ecommerceProblemPreviewData = {
 // -----------------------------------------------------------------------------
 export const ecommerceScopePreviewData = {
   eyebrow: "OUR ECOMMERCE DEVELOPMENT SERVICES",
-  h2: "From Product Catalogue to Completed Order",
+  h2: "What Our Ecommerce Development Covers",
   intro:
-    "We bring the key parts of an ecommerce project together so the storefront, technology and business operations work as one system.",
+    "We bring storefront UX, multi-market payment gateways, Arabic/RTL localization and backend operations together into one dependable ecommerce system.",
   cards: [
     {
-      title: "Ecommerce Strategy & Structure",
+      title: "Ecommerce Strategy & Catalogue Architecture",
       description:
-        "Define the catalogue structure, page types, customer journeys, platform requirements and project scope before development begins.",
+        "Define category taxonomy, product variants, filtering, search intent and platform scope before development begins.",
     },
     {
-      title: "UX/UI Design",
+      title: "UX/UI & Arabic RTL Storefronts",
       description:
-        "Design product listings, product detail pages, navigation and purchase flows around the needs of your customers and the character of your brand.",
+        "Design high-converting product pages, cart drawers and checkout flows—including full Arabic and right-to-left (RTL) storefronts for Saudi Arabia and UAE.",
     },
     {
-      title: "Store Development",
+      title: "Storefront & Checkout Development",
       description:
-        "Build the storefront, catalogue, cart, checkout and supporting functionality using the platform and architecture suited to the project.",
+        "Build responsive stores on Shopify, WooCommerce, BigCommerce or headless Medusa/Next.js with up to 50 initial products configured and QA-tested.",
     },
     {
-      title: "Payments & Integrations",
+      title: "Regional Payment Gateways",
       description:
-        "Connect relevant payment providers and business systems, such as inventory, shipping, CRM, analytics or ERP tools, according to the requirements.",
+        "Configure market-ready checkout gateways: Razorpay, PayU and Cashfree in India; Mada, Tabby and Tamara in Saudi Arabia; Stripe in the US and Canada.",
     },
     {
-      title: "Migration & Launch",
+      title: "Platform Migration & Launch",
       description:
-        "Plan the transition from an existing store where needed, including products, content, URLs and other relevant data. Test important journeys and integrations before launch.",
+        "Move products, customer data, order history and URL redirects safely from legacy platforms with zero-downtime launch checks.",
     },
     {
-      title: "Technical SEO & Analytics",
+      title: "Technical SEO & Conversion Tracking",
       description:
-        "Establish the technical foundations for product and category discovery, alongside measurement for important customer actions and completed purchases.",
+        "Set up clean category URLs, product schema, GA4 ecommerce events and Google Merchant Center readiness from day one.",
     },
   ] as ScopeCard[],
 };
@@ -303,39 +310,49 @@ export const ecommerceScopePreviewData = {
 
 export const ecommercePlatformsPreviewData = {
   eyebrow: "FIND THE RIGHT FOUNDATION",
-  h2: "Which Ecommerce Platform Fits Your Business?",
+  h2: "Ecommerce Platforms We Build On",
   intro:
-    "The best platform is the one that fits your requirements without adding unnecessary complexity. We evaluate the way you sell, the functionality you need and how you expect the business to develop.",
+    "We compare platforms around your catalogue size, checkout workflows and internal team—building on Shopify, WooCommerce, BigCommerce, and Headless Commerce (Medusa, Next.js).",
   cards: [
     {
       title: "Shopify",
       description:
-        "A managed ecommerce platform suited to businesses that want established store functionality, an extensive app ecosystem and a practical way to manage products, orders and day-to-day store operations.",
+        "A managed ecommerce platform ideal for D2C brands and retail stores that want reliable hosting, fast checkout, an extensive app ecosystem and straightforward daily order management.",
+      linkText: "Explore Shopify Development",
+      destination: "/services/ecommerce-development/shopify",
       image: shopifyImg,
     },
     {
       title: "WooCommerce",
       description:
-        "A flexible ecommerce option for businesses that want their store closely integrated with WordPress, particularly when content, publishing and ecommerce need to work together within the same website.",
+        "A flexible WordPress-based ecommerce platform suited to businesses that want full data ownership, content-rich SEO publishing and custom plugin or checkout workflows.",
+      linkText: "Explore WooCommerce Development",
+      destination: "/services/ecommerce-development/woocommerce",
       image: wooImg,
-    },
-    {
-      title: "Custom Ecommerce",
-      description:
-        "A suitable approach for businesses with specialised workflows, complex integrations or unique commerce requirements that standard ecommerce platforms cannot support efficiently without significant compromises.",
-      image: customImg,
-    },
-    {
-      title: "Headless Commerce",
-      description:
-        "A specialised architecture that separates the storefront from the commerce backend. It can be valuable when a business needs greater frontend control, custom digital experiences or a more flexible technology architecture.",
-      image: headlessImg,
     },
     {
       title: "BigCommerce",
       description:
-        "A hosted ecommerce platform designed for businesses that need a broader set of built-in commerce capabilities, flexible catalogue management and an architecture that can support more complex ecommerce requirements.",
+        "As a BigCommerce partner, we build scalable stores for growing B2B and multi-channel catalogues that need strong native features, multi-storefront support and low transaction overhead.",
+      linkText: "Discuss a BigCommerce Build",
+      destination: "#plan-project",
       image: bigCommerceImg,
+    },
+    {
+      title: "Headless Commerce (Medusa, Next.js)",
+      description:
+        "A decoupled commerce architecture using Medusa.js and Next.js when you need sub-second storefront speed, custom checkout logic, multi-vendor flows or bespoke ERP integrations.",
+      linkText: "Plan a Headless Store",
+      destination: "#plan-project",
+      image: headlessImg,
+    },
+    {
+      title: "Custom Ecommerce",
+      description:
+        "Bespoke commerce applications engineered for specialized B2B ordering portals, subscription rules or proprietary workflows that off-the-shelf platforms cannot support cleanly.",
+      linkText: "Discuss Custom Ecommerce",
+      destination: "#plan-project",
+      image: customImg,
     },
   ] as PlatformOptionCard[],
 };
@@ -377,30 +394,30 @@ export const storeExperiencePreviewData = {
 // 9. Connected Business Systems
 // -----------------------------------------------------------------------------
 export const connectedSystemsPreviewData = {
-  eyebrow: "CONNECTED BUSINESS SYSTEMS",
-  h2: "Your Store Is Part of a Bigger Operation",
+  eyebrow: "PAYMENTS, SHIPPING & ERP",
+  h2: "Payments, Shipping and ERP Integrations",
   intro:
-    "An ecommerce website does not operate in isolation. Depending on the business, its success also depends on how orders, inventory, customer information and marketing data move between systems.",
+    "An ecommerce website succeeds when local payment gateways, shipping carriers and ERP/inventory systems work together seamlessly from checkout to delivery.",
   cards: [
     {
-      title: "Inventory & Order Management",
+      title: "Payment Gateways by Market",
       description:
-        "Connect relevant systems to help keep product availability and order information consistent.",
+        "India: Razorpay, PayU & Cashfree (UPI, cards, netbanking). Saudi Arabia: Mada, Tabby & Tamara (BNPL). US & Canada: Stripe, Apple Pay & major cards.",
     },
     {
-      title: "Customer & Marketing Systems",
+      title: "Shipping, Logistics & Fulfillment",
       description:
-        "Integrate CRM, email marketing, advertising platforms and analytics where they support the business's customer acquisition and retention workflows.",
+        "Automated label generation, live shipping rates, COD verification and order tracking via Shiprocket, Delhivery, Aramex, SMSA, FedEx or UPS.",
     },
     {
-      title: "Shipping & Fulfilment",
+      title: "Inventory, Accounting & ERP Sync",
       description:
-        "Connect appropriate shipping or fulfilment services to support the process from checkout to delivery.",
+        "Real-time stock and order syncing with ERPNext/Frappe, Zoho, Tally, SAP or custom inventory databases to prevent overselling.",
     },
     {
-      title: "Business-Specific Workflows",
+      title: "CRM, Retention & WhatsApp Automation",
       description:
-        "Where standard integrations are insufficient, assess whether custom APIs or development are needed to connect the store with existing business systems.",
+        "Sync customer order events with Klaviyo, HubSpot and WhatsApp automation for instant order confirmations and abandoned cart recovery.",
     },
   ] as ConnectedSystemCard[],
 };
@@ -410,7 +427,7 @@ export const connectedSystemsPreviewData = {
 // -----------------------------------------------------------------------------
 export const ecommerceProcessPreviewData = {
   eyebrow: "HOW WE WORK",
-  h2: "Make the Important Decisions Before Development Begins",
+  h2: "How We Build Your Ecommerce Website",
   stages: [
     {
       stageNumber: "01",
@@ -456,40 +473,68 @@ export const ecommerceProcessPreviewData = {
 // -----------------------------------------------------------------------------
 export const ecommerceInvestmentPreviewData = {
   eyebrow: "PROJECT SCOPE & COST",
-  h2: "What Determines the Cost of an Ecommerce Website?",
+  h2: "Ecommerce Development Cost",
   intro:
-    "The cost depends on the store you need to build, not simply the number of pages it contains.",
+    "Every build is scoped around your platform, catalogue size, payment gateways and integrations—with transparent deliverables before development starts.",
   cards: [
     {
-      title: "Platform & Functionality",
+      title: "Standard Launch Package (45 Days · Up to 50 Products)",
       description:
-        "A standard storefront, a customised platform and a bespoke commerce system involve different levels of development.",
+        "Includes responsive storefront UX, up to 50 products uploaded, regional payment gateway setup (Razorpay/Stripe/Mada), shipping rules and GA4 tracking.",
     },
     {
-      title: "Catalogue Complexity",
+      title: "Platform & Customizations",
       description:
-        "Product variants, filters, categories, bulk data and specialised product configurations affect the work involved.",
+        "A focused Shopify or WooCommerce build differs in cost from a BigCommerce multi-storefront or headless Medusa & Next.js architecture.",
     },
     {
-      title: "Design Requirements",
+      title: "Catalogue Complexity & Arabic/RTL",
       description:
-        "Custom layouts and buying journeys require different effort from adapting an existing theme.",
+        "Large SKU counts, custom product configurators, B2B tiered pricing or bilingual Arabic + English RTL storefronts add dedicated engineering scope.",
     },
     {
-      title: "Integrations & Migration",
+      title: "ERP, Shipping & Platform Migration",
       description:
-        "Connecting business systems or transferring products, content, URLs and order data can add substantial project work.",
+        "Syncing ERPNext/Zoho/SAP or migrating legacy Magento/WooCommerce data with 301 SEO redirects affects total project effort.",
     },
     {
-      title: "Ongoing Requirements",
+      title: "Ongoing Support & Growth",
       description:
-        "Maintenance, platform updates, new functionality and future improvements should be considered when planning the overall investment.",
+        "Post-launch maintenance, conversion optimization, new feature sprints and paid/organic acquisition can be scoped alongside the build.",
     },
   ] as InvestmentFactorCard[],
   closingCopy:
-    "We establish the scope and technical requirements before recommending an approach, so the proposed work reflects the actual needs of the business.",
-  buttonText: "Discuss My Ecommerce Project",
+    "Standard stores launch in 45 days with up to 50 products and payment gateway setup included. Request a scoped quote tailored to your market.",
+  buttonText: "Get a Scoped Ecommerce Quote",
   buttonHref: "#plan-project",
+};
+
+export const ecommerceTimelineAndMigrationData = {
+  eyebrow: "TIMELINES, INCLUSIONS & MIGRATIONS",
+  h2: "How Long a Store Takes and What It Includes",
+  intro:
+    "Whether you are launching a new D2C brand or moving from another platform, we work to clear milestones so your store goes live on schedule.",
+  panels: [
+    {
+      title: "45-Day Standard Delivery Timeline",
+      description:
+        "Most Shopify, WooCommerce and BigCommerce stores move from discovery and UX design to full QA and launch within 45 days—covering storefront build, mobile checkout optimization and speed tuning.",
+    },
+    {
+      title: "What Starting Builds Include",
+      description:
+        "Up to 50 products configured with variants and collections, regional payment gateway setup (Razorpay, PayU, Cashfree, Mada, Tabby, Tamara or Stripe), shipping/tax rules, GA4 ecommerce tracking and Arabic/RTL support where required.",
+    },
+    {
+      title: "Moving From Another Platform",
+      description:
+        "Migrating from Magento, legacy WooCommerce or custom carts? We transfer products, customer records and order history, map 301 redirects to protect SEO rankings, and validate checkout before switching DNS.",
+    },
+  ],
+  supportingLink: {
+    text: "Plan Your 45-Day Store Launch",
+    destination: "#plan-project",
+  },
 };
 
 // -----------------------------------------------------------------------------
@@ -497,37 +542,65 @@ export const ecommerceInvestmentPreviewData = {
 // -----------------------------------------------------------------------------
 export const ecommerceRelatedServicesPreviewData = {
   eyebrow: "EXPLORE OUR SERVICES",
-  h2: "Looking for a Specific Ecommerce Solution?",
+  h2: "Ecommerce Development by Platform",
   intro:
-    "Whether you need a complete online store or help with one part of the project, explore the service that matches your requirements.",
+    "Explore our platform-specific services: Shopify, WooCommerce, payment gateways, headless commerce and WhatsApp for ecommerce.",
   cards: [
     {
       title: "Shopify Development",
       description:
-        "For Shopify store builds, theme customisation and platform-specific development.",
+        "Custom Shopify & Shopify Plus store builds, theme engineering and app integrations.",
       linkText: "Explore Shopify Development",
       destination: "/services/ecommerce-development/shopify",
     },
     {
       title: "WooCommerce Development",
       description:
-        "For WordPress-based ecommerce stores, WooCommerce customisation and related development.",
+        "WordPress-based ecommerce stores, custom WooCommerce plugins and checkout optimization.",
       linkText: "Explore WooCommerce Development",
       destination: "/services/ecommerce-development/woocommerce",
     },
     {
-      title: "Payment Integration",
+      title: "Payment Gateway Integration",
       description:
-        "For businesses that need to connect payment providers or implement specific payment requirements.",
+        "Connect Razorpay, PayU, Cashfree, Mada, Tabby, Tamara or Stripe cleanly.",
       linkText: "Explore Payment Integration",
       destination: "/payment-gateway-integrations",
     },
     {
-      title: "WhatsApp Ecommerce Marketing",
+      title: "WhatsApp for Ecommerce",
       description:
-        "Connect your store catalogue, automated cart recovery, order updates, and customer broadcasts directly through WhatsApp.",
-      linkText: "Explore WhatsApp Ecommerce",
-      destination: "/services/ecommerce-development/whatsapp-marketing",
+        "Catalogue sharing, abandoned-cart reminders, order updates and customer broadcasts through WhatsApp.",
+      linkText: "Explore WhatsApp Automation",
+      destination: "/services/automation/whatsapp-marketing",
+    },
+    {
+      title: "Headless Commerce With Strapi",
+      description:
+        "A fast custom storefront with content managed in Strapi and products in your commerce platform.",
+      linkText: "Explore Strapi Development",
+      destination: "/services/web-design/strapi",
+    },
+    {
+      title: "Google Ads & Shopping",
+      description:
+        "Product feed optimization and high-intent Google Shopping campaigns to drive store sales.",
+      linkText: "Explore Google Ads",
+      destination: "/services/google-ads",
+    },
+    {
+      title: "Meta Ads for Ecommerce",
+      description:
+        "Dynamic product catalogue ads and full-funnel retargeting across Instagram and Facebook.",
+      linkText: "Explore Meta Ads",
+      destination: "/services/meta-ads",
+    },
+    {
+      title: "Ecommerce SEO Services",
+      description:
+        "Category architecture, product schema and technical SEO to grow non-paid store revenue.",
+      linkText: "Explore SEO Services",
+      destination: "/services/seo-services",
     },
   ] as RelatedServiceCard[],
 };
@@ -537,7 +610,7 @@ export const ecommerceRelatedServicesPreviewData = {
 // -----------------------------------------------------------------------------
 export const ecommerceFaqPreviewData = {
   eyebrow: "ECOMMERCE DEVELOPMENT FAQ",
-  h2: "What to Know Before Starting an Ecommerce Project",
+  h2: "Ecommerce Development FAQs",
   faqs: [
     {
       question: "Should I choose Shopify or WooCommerce?",
@@ -588,6 +661,16 @@ export const ecommerceFaqPreviewData = {
       question: "Can you also help with advertising and digital growth?",
       answer:
         "Yes. Bixeltek also provides services including Google Ads, SEO and Meta Ads, which can be considered alongside ecommerce development when they fit the business's goals.",
+    },
+    {
+      question: "How much does an ecommerce website cost?",
+      answer:
+        "Cost depends on your platform (Shopify, WooCommerce, BigCommerce or headless Medusa/Next.js), product count, payment and shipping integrations, Arabic/RTL localization and any platform migration. Standard stores launch in around 45 days with up to 50 products and payment gateway setup included.",
+    },
+    {
+      question: "Which payment gateways can you add?",
+      answer:
+        "We integrate Stripe, PayPal, Razorpay, PayU, Cashfree, UPI, mada, Tabby, Tamara, Apple Pay and other regional providers by country. See our Payment Gateway Integration page for details.",
     },
   ] as FAQItem[],
 };
@@ -643,9 +726,9 @@ export const ecommerceFinalOfferPreviewData = {
 // -----------------------------------------------------------------------------
 
 export const ecommercePostLaunchPreviewData = {
-  eyebrow: "BEYOND THE LAUNCH",
+  eyebrow: "AFTER LAUNCH",
 
-  h2: "Your Ecommerce Store Should Keep Improving After Launch",
+  h2: "After Launch: SEO, Google Shopping and Meta Ads",
 
   intro:
     "Launching the store is the starting point, not the end of the project. Once customers begin using it, real behaviour can reveal where they discover products, where they hesitate and where they leave.",
@@ -700,7 +783,7 @@ export const ecommercePostLaunchPreviewData = {
 export const ecommerceWhyChoosePreviewData: EcommerceWhyChooseData = {
   eyebrow: "WHY BIXELTEK",
 
-  h2: "Ecommerce Experience Built From Years of Real Projects",
+  h2: "Why Choose Bixeltek for Ecommerce Development",
 
   intro:
     "We have been designing and developing ecommerce experiences for 5+ years, working with different products, business models, platforms and operational requirements. That experience helps us make practical decisions that balance customer experience, technology and business growth.",
@@ -729,8 +812,8 @@ export const ecommerceWhyChoosePreviewData: EcommerceWhyChooseData = {
   closingCopy:
     "We don't believe in building ecommerce stores just to get them live. We build systems that give your business a stronger foundation for selling and growing online.",
 
-  ctaText: "Talk to an Expert",
-  ctaHref: "#plan-project",
+  ctaText: "See Our Ecommerce Work",
+  ctaHref: "#selected-work",
 };
 
 // -----------------------------------------------------------------------------
@@ -751,8 +834,8 @@ export const ecommerceOverviewData = {
 
 
 export const ecommerceBusinessMarkets = {
-  eyebrow: "STORES BUILT AROUND YOUR COMMERCE MODEL",
-  h2: "Architectures Tailored for Different Selling Models",
+  eyebrow: "BY SELLING MODEL",
+  h2: "Ecommerce Development for Your Selling Model",
   intro:
     "A direct-to-consumer fashion brand requires completely different speed, catalog navigation, and merchandising architecture than a high-volume B2B portal or a multi-location retailer. We tailor every build to your commerce dynamics.",
   cards: [
@@ -762,27 +845,27 @@ export const ecommerceBusinessMarkets = {
         "Fast, visual storefronts engineered for impulse discovery, mobile conversion, subscription retention, and seamless social commerce checkout.",
       visitorQuestion: "Is this shopping experience fast, smooth, and trustworthy on my phone?",
       focus: [
-        "Sub-second mobile speed & one-click checkout",
+        "Fast mobile pages & one-click checkout",
         "Rich product bundles, upsells & subscriptions",
         "Social proof, customer reviews & UGC gallery feeds",
       ],
-      link: "#plan-project",
-      linkText: "Request Consultation →",
+      link: "/industries/retail",
+      linkText: "Ecommerce for retail brands →",
       image: ecommerceImg,
       imageAlt: "Direct to consumer lifestyle brand ecommerce store",
     },
     {
       title: "Healthcare & Clinic Stores",
       description:
-        "Specialized product and treatment package sales with prescription verification, practitioner-recommended collections, and regulatory-compliant checkout.",
+        "Specialized product and treatment package sales with prescription verification, practitioner-recommended collections, and privacy-focused checkout.",
       visitorQuestion: "Can I safely purchase practitioner-recommended products and treatments online?",
       focus: [
         "Prescription & consultation intake workflows",
         "Service package vouchers & gift cards",
-        "HIPAA / privacy-compliant customer profiles",
+        "Privacy-focused customer account profiles",
       ],
-      link: "#plan-project",
-      linkText: "Request Consultation →",
+      link: "/industries/dental-marketing-agency",
+      linkText: "Healthcare & clinic ecommerce →",
       image: dentalImg,
       imageAlt: "Healthcare clinic product and treatment ecommerce checkout",
     },
@@ -796,8 +879,8 @@ export const ecommerceBusinessMarkets = {
         "Quick CSV order pads & request-a-quote modes",
         "ERP, CRM & inventory bidirectional sync",
       ],
-      link: "#plan-project",
-      linkText: "Request Consultation →",
+      link: "/services/erp-crm-integrations",
+      linkText: "ERP & CRM integrations →",
       image: b2bImg,
       imageAlt: "B2B wholesale portal with corporate accounts and tiered pricing",
     },
@@ -811,8 +894,8 @@ export const ecommerceBusinessMarkets = {
         "Location-based warehouse fulfillment routing",
         "Unified online & POS customer loyalty sync",
       ],
-      link: "#plan-project",
-      linkText: "Request Consultation →",
+      link: "/industries/retail",
+      linkText: "Omnichannel retail solutions →",
       image: localImg,
       imageAlt: "Omnichannel retail store with store locator and click and collect",
     },

@@ -20,6 +20,7 @@ import {
   ecommerceFinalOfferPreviewData,
   ecommerceWhyChoosePreviewData,
   ecommerceBusinessMarkets,
+  ecommerceTimelineAndMigrationData,
 } from "@/data/service/ecom";
 
 // Generic Data-Driven Reusable Service Components
@@ -30,6 +31,8 @@ import {
   ServicePlatformSection,
   ServiceContentPanels,
   ServiceSystemCards,
+  ServiceSelectedWork,
+  ServiceInvestment,
   ServiceProcess,
   ServicePostLaunchSection,
   ServiceWhyChooseUs,
@@ -38,6 +41,10 @@ import {
   ServiceFAQ,
   ServiceFinalCTA,
 } from "@/components/services/common";
+
+import guerrImg from "@/assets/guerr-case-study-1.jpeg";
+import tumbleImg from "@/assets/tumblewash.jpg";
+import omaImg from "@/assets/omacomputers.com_home_(hd screenshot).png";
 
 import TechnologiesSection, {
   TechnologyItem,
@@ -137,39 +144,39 @@ const ecommerceTechnologies: TechnologyItem[] = [
 
 const ecomTechTools: TechStackItem[] = [
   {
-    name: "Shopify",
-    category: "Ecommerce CRO",
-    description: "Optimizing product discovery, merchandising, cart flows, and checkout experiences.",
+    name: "Shopify & Shopify Plus",
+    category: "Managed Commerce",
+    description: "Custom Shopify themes, Liquid/Hydrogen storefronts, checkout extensions and app integrations.",
     icon: <SiShopify className="w-5 h-5 text-white" />,
   },
   {
-    name: "WooCommerce",
-    category: "Ecommerce CRO",
-    description: "Improving storefront journeys, product pages, cart behaviour, and purchase flows.",
+    name: "WooCommerce & WordPress",
+    category: "Flexible Storefronts",
+    description: "Content-rich WordPress stores with custom WooCommerce plugins, shipping rules and payment hooks.",
     icon: <SiWoo className="w-5 h-5 text-white" />,
   },
   {
-    name: "WordPress",
-    category: "Content & Lead Gen",
-    description: "Optimizing business websites, landing pages, forms, and lead-generation journeys.",
-    icon: <SiWordpress className="w-5 h-5 text-white" />,
+    name: "BigCommerce Partner",
+    category: "Multi-Channel Commerce",
+    description: "Scalable BigCommerce storefronts for B2B and D2C catalogues with native multi-currency support.",
+    icon: <ShoppingCart className="w-5 h-5 text-white" />,
   },
   {
-    name: "Next.js",
-    category: "Custom Web Experiences",
-    description: "Building and optimizing high-performance conversion experiences with custom development.",
-    icon: <SiNextdotjs className="w-5 h-5 text-white" />,
-  },
-  {
-    name: "Medusa",
-    category: "Headless Commerce",
-    description: "Optimizing flexible commerce experiences across custom storefronts and purchase journeys.",
+    name: "Headless Medusa & Next.js",
+    category: "Headless Architecture",
+    description: "Decoupled Next.js storefronts backed by Medusa.js for sub-second speed and custom checkout flows.",
     icon: <SiMedusa className="w-5 h-5 text-white" />,
   },
   {
-    name: "Custom Web Applications",
-    category: "Custom Experiences",
-    description: "Improving conversion flows across business-specific websites, portals, and web applications.",
+    name: "Regional Payment Gateways",
+    category: "India · KSA · US/CA",
+    description: "Razorpay, PayU & Cashfree (India); Mada, Tabby & Tamara (Saudi Arabia); Stripe (US & Canada).",
+    icon: <SiStripe className="w-5 h-5 text-white" />,
+  },
+  {
+    name: "Arabic RTL & ERP Sync",
+    category: "Localization & Ops",
+    description: "Bilingual Arabic/English RTL storefronts synced with ERPNext, Zoho, Tally, Shiprocket and Aramex.",
     icon: <Code2 className="w-5 h-5 text-white" />,
   },
 ];
@@ -190,7 +197,7 @@ export const dynamic = "force-dynamic";
 
 export default function EcommerceDevelopmentPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -229,8 +236,9 @@ export default function EcommerceDevelopmentPage() {
         id="related-services"
         eyebrow={ecommerceRelatedServicesPreviewData.eyebrow}
         h2={ecommerceRelatedServicesPreviewData.h2}
-        intro="Explore connected services across web design, custom Shopify development, WooCommerce, payment gateways, and WhatsApp ecommerce marketing."
+        intro={ecommerceRelatedServicesPreviewData.intro}
         cards={ecommerceRelatedServicesPreviewData.cards}
+        gridCols={4}
       />
 
       {/* 07 Platforms */}
@@ -270,12 +278,49 @@ export default function EcommerceDevelopmentPage() {
         cards={connectedSystemsPreviewData.cards}
       />
 
+      {/* 10B Timelines, Inclusions & Platform Migration */}
+      <ServiceContentPanels
+        id="timeline-inclusions"
+        eyebrow={ecommerceTimelineAndMigrationData.eyebrow}
+        h2={ecommerceTimelineAndMigrationData.h2}
+        intro={ecommerceTimelineAndMigrationData.intro}
+        panels={ecommerceTimelineAndMigrationData.panels}
+        image={ecommercePostLaunchPreviewData.image}
+        direction="right"
+        supportingLink={ecommerceTimelineAndMigrationData.supportingLink}
+      />
+
+      {/* 10C Ecommerce Development Cost */}
+      <ServiceInvestment
+        id="ecommerce-cost"
+        eyebrow={ecommerceInvestmentPreviewData.eyebrow}
+        h2={ecommerceInvestmentPreviewData.h2}
+        intro={ecommerceInvestmentPreviewData.intro}
+        cards={ecommerceInvestmentPreviewData.cards}
+        closingCopy={ecommerceInvestmentPreviewData.closingCopy}
+        buttonText={ecommerceInvestmentPreviewData.buttonText}
+        buttonHref={ecommerceInvestmentPreviewData.buttonHref}
+      />
+
+      {/* 10D Results From Stores We Built and Grew */}
+      <ServiceSelectedWork
+        id="selected-work"
+        eyebrow={ecommerceSelectedWorkPreviewData.eyebrow}
+        h2={ecommerceSelectedWorkPreviewData.h2}
+        intro={ecommerceSelectedWorkPreviewData.intro}
+        cards={ecommerceSelectedWorkPreviewData.cards.map((c, idx) => ({
+          ...c,
+          image: [guerrImg, tumbleImg, omaImg][idx],
+        }))}
+        supportingNote={ecommerceSelectedWorkPreviewData.supportingNote}
+      />
+
       {/* 11 Dynamic Technology Ecosystem Section */}
       <TechnologiesSection
         id="ecommerce-tech-stack"
-        eyebrow="COMMERCE PLATFORMS & ECOSYSTEM"
-        h2="Engineered for Scalable, High-Converting Commerce"
-        intro="From modern headless architectures to enterprise Shopify Plus setups, we build and scale on proven commerce platforms, payment gateways, and operational integrations."
+        eyebrow="PLATFORMS AND TOOLS"
+        h2="Ecommerce Platforms and Tools We Use"
+        intro="The platforms, payment providers and tools we build stores with."
         technologies={ecommerceTechnologies}
         ctaText="Running on Magento, BigCommerce, SAP, or a custom in-house ERP?"
         ctaButtonText="Discuss Custom Migration & Sync"
@@ -325,7 +370,6 @@ export default function EcommerceDevelopmentPage() {
         eyebrow={ecommerceFinalOfferPreviewData.eyebrow}
         h2={ecommerceFinalOfferPreviewData.h2}
         intro={ecommerceFinalOfferPreviewData.intro}
-        tools={ecomTechTools}
       />
 
       {/* 16 Footer */}

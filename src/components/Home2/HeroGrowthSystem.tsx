@@ -32,7 +32,7 @@ const partners: PartnerBadge[] = [
   {
     id: 'google',
     name: 'Google',
-    badgeLabel: 'Partner',
+    badgeLabel: 'Google Partner',
     src: googleLogo,
     scale: 1,
   },
@@ -71,8 +71,10 @@ const capabilities = [
   { name: 'Ecommerce Development', link: '/services/ecommerce-development' },
   { name: 'Google Ads Management', link: '/services/google-ads' },
   { name: 'SEO Services', link: '/services/seo-services' },
-  { name: 'Application Development', link: '/services/custom-app-development' },
-  { name: 'Automation & Analytics', link: '/services/automate' },
+  { name: 'Meta Ads Management', link: '/services/meta-ads' },
+  { name: 'App Development', link: '/services/custom-app-development' },
+  { name: 'ERP & CRM Integrations', link: '/services/erp-crm-integrations' },
+  { name: 'Automation & CRM', link: '/services/automation' },
 ];
 
 export default function HeroGrowthSystem({ 
@@ -164,9 +166,9 @@ export default function HeroGrowthSystem({
             className="text-4xl md:text-5xl md:text-6xl xl:text-7xl font-extrabold tracking-tight text-white leading-[1.06] mb-7 drop-shadow-sm"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            We build the digital systems that win customers{' '}
+            Websites, Apps, Automation and Digital Marketing{' '}
             <span className="text-[#8B45FF]">
-              and run the growth that fills them.
+              That Bring Your Business More Customers
             </span>
           </motion.h1>
 
@@ -178,7 +180,7 @@ export default function HeroGrowthSystem({
             className="text-base sm:text-lg md:text-xl text-neutral-300 font-normal leading-relaxed mb-9 max-w-4xl"
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
-            Bixeltek is a Digital Transformation and Growth Company active since 2021—one team for your website or app, ERP and CRM integrations, security and infrastructure, and Google and Meta growth marketing. Serving businesses across Saudi Arabia, Germany, the USA, the UAE, Canada, and India.
+            Bixeltek is a digital transformation and growth company. Since 2021 we have built websites, online stores, apps and ERP and CRM integrations, kept them secure, and run the Google Ads, SEO and Meta Ads that bring customers to them, for businesses in India, Saudi Arabia, Canada, the USA, the UAE and Germany.
           </motion.p>
 
           {/* Conversion CTA Group */}
@@ -194,7 +196,7 @@ export default function HeroGrowthSystem({
               onClick={onOpenAudit}
               className="w-full md:w-auto px-8 py-4 bg-[#670EF7] hover:bg-[#8B45FF] text-white rounded-full font-bold text-sm sm:text-base shadow-[0_8px_25px_rgba(103,14,247,0.35)] hover:shadow-[0_12px_32px_rgba(139,69,255,0.45)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer"
             >
-              <span>Talk to an Expert</span>
+              <span>Get a Free Digital Growth Audit</span>
               <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </button>
 
@@ -258,7 +260,7 @@ export default function HeroGrowthSystem({
               className="text-xs uppercase tracking-widest text-neutral-400 font-semibold mb-2.5"
               style={{ fontFamily: "'Poppins', sans-serif" }}
             >
-              Core Capabilities
+              Popular services
             </p>
             <div
               className="flex flex-wrap items-center gap-4"

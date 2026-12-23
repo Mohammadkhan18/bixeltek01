@@ -1,4 +1,4 @@
-﻿import type {
+import type {
   BreadcrumbItem,
   JumpLinkItem,
   ProblemCard,
@@ -110,7 +110,7 @@ export interface ShopifyFinalCtaData {
 export const shopifyMetadata: ShopifyMetadata = {
   title: "Shopify Development Services | Shopify Store Development | Bixeltek",
   description:
-    "Build or improve your Shopify store with theme customization, storefront development, integrations and migration planning shaped around your products and operations.",
+    "Shopify store development, theme customization, migrations and integrations for brands in India, the GCC, the US and Canada. Stores built around your catalogue and how you fulfil orders.",
   keywords: [
     "Shopify development services",
     "Shopify store development",
@@ -161,12 +161,12 @@ export const shopifyJumpLinks: JumpLinkItem[] = [
 
 export const shopifyHero = {
   eyebrow: "SHOPIFY STORE DEVELOPMENT & CUSTOMIZATION",
-  h1: "Shopify Development Built Around the Way Your Business Sells",
+  h1: "Shopify Development Services Built Around the Way You Sell",
   p1:
     "A Shopify store needs to do more than display products. Its catalogue, product pages, customer journey and connected systems must support how your business actually sells and fulfils orders.",
   p2:
     "Bixeltek helps businesses build new Shopify stores and improve existing ones through theme customization, storefront development, integrations and carefully planned changes to the shopping experience.",
-  primaryButtonText: "Talk to an Expert",
+  primaryButtonText: "Plan My Shopify Store",
   primaryButtonHref: "#final-cta",
   secondaryLinkText: "Explore Ecommerce Development",
   secondaryLinkHref: "/services/ecommerce-development",
@@ -180,24 +180,24 @@ export const shopifyHero = {
 
 export const shopifyProblems: ProblemCard[] = [
   {
-    title: "Product Information Is Difficult to Navigate",
+    title: "Your Shopify Store Gets Traffic but Few Sales",
     description:
-      "As a catalogue grows, inconsistent product data, unclear collections, variant complexity and weak filtering can make it harder for shoppers to find the right item. These decisions should be planned alongside the storefront, not left until after the design is complete.",
+      "We review product pages, collections, cart and checkout to find where shoppers stop, then fix the steps that lose the most sales.",
   },
   {
-    title: "Apps and Integrations Are Becoming Hard to Manage",
+    title: "Your Store Is Slow",
     description:
-      "Separate apps may solve individual needs, but overlapping functionality, recurring costs and disconnected data can complicate the store. We review what the business needs each system to do before deciding whether to configure, replace or connect it.",
+      "Too many apps and heavy theme code slow every page. We remove what you don't need and fix what's left.",
   },
   {
-    title: "The Store Needs to Connect With Daily Operations",
+    title: "Your Theme Can't Do What You Need",
     description:
-      "Orders, inventory, fulfilment, customer records and marketing data may need to move between Shopify and other systems. The implementation needs to account for the source of truth, data mapping, sync frequency, error handling and ownership of each workflow.",
+      "We build custom sections and templates, so you're not stuck with the limits of your theme.",
   },
   {
-    title: "The Business Has Outgrown Its Current Storefront",
+    title: "Inventory and Orders Don't Sync",
     description:
-      "A store that worked at launch may become harder to maintain as the catalogue, markets, content and customer expectations change. Before rebuilding everything, it is worth identifying which issues can be solved through theme improvements and which require deeper changes.",
+      "We connect Shopify to your ERP, warehouse or shipping tools, so stock and orders stay accurate without manual updates.",
   },
 ];
 
@@ -207,7 +207,7 @@ export const shopifyProblems: ProblemCard[] = [
 
 export const shopifyOverview = {
   eyebrow: "SHOPIFY DEVELOPMENT",
-  h2: "A Shopify Store Should Fit Your Commerce Workflow",
+  h2: "What Shopify Development Includes",
   intro:
     "Shopify provides a hosted commerce foundation, but the final store still depends on how the business organizes products, presents information, handles customer decisions and connects its operations.",
   body:
@@ -617,34 +617,82 @@ export const shopifyInvestmentFactors: InvestmentFactorCard[] = [
 // Confirm each destination exists in the repository before release.
 // ============================================================
 
+export const shopifySelectedWork = [
+  {
+    title: "D2C Consumer Brand — New Shopify Storefront",
+    description:
+      "Consumer goods · Online Store 2.0 custom sections, collection filtering, local payment gateways and GA4/Meta CAPI purchase tracking.",
+    periodLabel: "New Build · Online Store 2.0",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "WooCommerce to Shopify Migration",
+    description:
+      "Retail catalogue · Migrated products, collections and customer records with full 301 redirect mapping and checkout verification.",
+    periodLabel: "Migration · SEO Continuity",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Multi-Variant Store & ERP Inventory Sync",
+    description:
+      "Apparel & lifestyle · Custom product templates, bundle logic and automated inventory/order sync via Shopify APIs.",
+    periodLabel: "Redesign · ERP Sync",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+];
+
 export const shopifyRelatedServices: RelatedServiceCard[] = [
   {
     title: "Ecommerce Development",
     description:
-      "Explore the broader ecommerce development approach if you are still comparing platforms, architecture, operational needs or different ways to build your store.",
+      "Still comparing platforms or ways to build your store? Start with our full ecommerce service.",
     linkText: "Explore Ecommerce Development",
     destination: "/services/ecommerce-development",
   },
   {
     title: "WooCommerce Development",
     description:
-      "If your business is evaluating a WordPress-based commerce setup, compare the implementation and operational considerations before committing to a platform.",
+      "Prefer a store built on WordPress? Compare WooCommerce before choosing a platform.",
     linkText: "Explore WooCommerce Development",
     destination: "/services/ecommerce-development/woocommerce",
   },
   {
-    title: "Web Design & Development",
+    title: "Payment Gateway Integration",
     description:
-      "For requirements that extend beyond the Shopify storefront or involve a broader website experience, explore Bixeltek's wider web development capability.",
-    linkText: "Explore Web Design Services",
-    destination: "/services/web-design",
+      "Connect local payment methods such as Razorpay, mada, Tabby or Stripe to your store.",
+    linkText: "Explore Payment Gateway Integration",
+    destination: "/services/ecommerce-development/payment-gateway-integration",
+  },
+  {
+    title: "Google Ads Management",
+    description:
+      "Shopping and Performance Max campaigns that sell your products from your Shopify feed.",
+    linkText: "Explore Google Ads",
+    destination: "/services/google-ads",
+  },
+  {
+    title: "Meta Ads Management",
+    description:
+      "Facebook and Instagram ads that bring shoppers to your store, tracked with Conversions API.",
+    linkText: "Explore Meta Ads",
+    destination: "/services/meta-ads",
   },
   {
     title: "Conversion Rate Optimization",
     description:
-      "If a store already receives relevant traffic but shoppers struggle to progress, CRO can help diagnose product discovery, page friction and purchase-journey issues.",
+      "When your store gets the right visitors but too few buy, CRO finds where shoppers drop off.",
     linkText: "Explore CRO Services",
     destination: "/services/conversion-rate-optimization",
+  },
+  {
+    title: "Web Design & Development",
+    description:
+      "For needs that go beyond the store, such as a wider website.",
+    linkText: "Explore Web Design Services",
+    destination: "/services/web-design",
   },
 ];
 
@@ -694,9 +742,9 @@ export const shopifyFaqs: FAQItem[] = [
       "The timeline depends on the number of templates, catalogue complexity, custom functionality, migration needs, integrations, content readiness and feedback cycles. A focused theme update is different from a full store build or migration, so timing should be estimated after reviewing the scope.",
   },
   {
-    question: "What affects the cost of Shopify development?",
+    question: "How much does Shopify development cost?",
     answer:
-      "Cost is influenced by storefront complexity, theme changes, product data, integrations, migration work, custom functionality, SEO and tracking requirements, testing and post-launch support. A clear scope helps separate essential launch requirements from later improvements.",
+      "Cost depends on whether you are customizing an existing theme, building custom sections/templates, migrating from another platform, or connecting ERP/CRM integrations. Shopify's plan and app fees are separate. We confirm a fixed quote after reviewing your store requirements.",
   },
   {
     question: "Do you provide support after the Shopify store launches?",
@@ -707,6 +755,11 @@ export const shopifyFaqs: FAQItem[] = [
     question: "Is Shopify suitable for every ecommerce business?",
     answer:
       "Not necessarily. Suitability depends on the business model, catalogue, operational workflows, integration requirements, customization needs and budget. If your requirements are still being evaluated, the broader ecommerce development page is a useful starting point for comparing approaches.",
+  },
+  {
+    question: "Which payment gateways work with Shopify in India and Saudi Arabia?",
+    answer:
+      "In India, Shopify works with Razorpay, PayU and Cashfree; in Saudi Arabia, it supports mada, Tabby, Tamara and Apple Pay (alongside Stripe in supported markets). We configure and test your chosen gateway end-to-end.",
   },
 ];
 
@@ -890,7 +943,7 @@ export const shopifyPostLaunch: EcommercePostLaunchData = {
 
 export const shopifyPlatformComparison: EcommercePlatformComparisonData = {
   eyebrow: "CHOOSING YOUR COMMERCE ARCHITECTURE",
-  h2: "Shopify or Custom-Coded Ecommerce: Which Fits Your Business?",
+  h2: "Shopify vs Custom Ecommerce: Which Fits Your Business?",
   intro:
     "Shopify provides a managed commerce foundation with an established app ecosystem. Custom-coded ecommerce offers more control over architecture and business-specific workflows, but generally requires greater responsibility for development and ongoing maintenance.",
   platformLabel: "Shopify",

@@ -130,7 +130,7 @@ export const serviceCategoryGroups: ServiceCategoryGroup[] = [
         description:
           'Bespoke frontends and headless architectures engineered for performance, security, and complete design control.',
         tags: ['Next.js', 'React', 'Headless CMS', '95+ Lighthouse'],
-        link: '/custom-coded-websites',
+        link: '/services/web-design/custom-coded-websites',
         image: customCodedImg,
       },
       {

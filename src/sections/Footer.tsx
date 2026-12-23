@@ -70,7 +70,7 @@ export const Footer = ({ hidePhoneNumbers = false }: { hidePhoneNumbers?: boolea
 
           <div className="lg:mx-auto text-left">
             <h4 className="text-lg text-gray-100 font-medium mb-7">
-              <Link href="/services/build" className="hover:text-purple-400">Build</Link>
+              <Link href="/services" className="hover:text-purple-400">Build</Link>
             </h4>
             <ul className="text-sm transition-all duration-500">
               <li className="mb-6">
@@ -156,7 +156,7 @@ export const Footer = ({ hidePhoneNumbers = false }: { hidePhoneNumbers?: boolea
 
           <div className="lg:mx-auto text-left">
             <h4 className="text-lg text-gray-100 font-medium mb-7">
-              <Link href="/services/automate" className="hover:text-purple-400">Automate</Link>
+              <Link href="/services/automation" className="hover:text-purple-400">Automate</Link>
             </h4>
             <ul className="text-sm transition-all duration-500">
               <li className="mb-6">

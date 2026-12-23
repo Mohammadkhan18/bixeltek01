@@ -29,69 +29,69 @@ interface ServiceCard {
 const services: ServiceCard[] = [
   {
     id: '01',
-    title: 'Web Design & Development',
-    gridCopy: 'Websites that explain your business clearly, earn trust and make it easy for customers to take the next step.',
-    expandedCopy:
-      'We design and develop corporate websites, service websites and campaign landing pages around the questions customers ask before they enquire or buy. That means clear structure, considered UX, responsive design, fast performance, a CMS your team can use and conversion paths that suit the business. We work with WordPress, headless CMS and custom-coded solutions according to the requirements.',
-    labels: ['Corporate Websites', 'Website Redesign', 'WordPress', 'Custom Development', 'Landing Pages', 'Web Apps', 'APIs'],
-    cta: 'Explore Web Design & Development',
-    link: '/services/web-design',
+    title: 'Your Website Gets Visitors but Few Enquiries',
+    gridCopy:
+      'We find where visitors leave, then fix the message, the page layout and the forms so more of them get in touch.',
+    expandedCopy: '',
+    labels: [],
+    cta: 'Conversion rate optimization',
+    link: '/services/conversion-rate-optimization',
     icon: Layout
   },
   {
     id: '02',
-    title: 'Ecommerce Development',
-    gridCopy: 'Stores and commerce platforms that make products easier to discover, compare and purchase.',
-    expandedCopy:
-      'We build ecommerce experiences around your catalogue, customers and operations. From Shopify and WooCommerce to headless or custom commerce, we plan the storefront, product journey, checkout and required integrations together. The result should be a store customers can use with confidence and your team can run effectively.',
-    labels: ['Shopify', 'WooCommerce', 'Headless Commerce', 'Checkout', 'Payments & Integrations'],
-    cta: 'Explore Ecommerce Development',
-    link: '/services/ecommerce-development',
-    icon: ShoppingBag
-  },
-  {
-    id: '03',
-    title: 'Mobile App & Development',
-    gridCopy: 'Digital products for customers, teams and business processes that need more than an off-the-shelf tool.',
-    expandedCopy:
-      'We develop mobile apps, portals and internal platforms for defined users and workflows. Our team helps shape the requirements, design the experience, build the functionality and connect it with the systems it depends on. The work is scoped around what the product needs to do at launch and how it may evolve.',
-    labels: ['Mobile Apps', 'Customer Portals', 'Internal Platforms',  'Conversion Optimization'],
-    cta: 'Explore Application Development',
-    link: '/services/custom-app-development',
-    icon: Smartphone
-  },
-  {
-    id: '04',
-    title: 'Google Ads Management',
-    gridCopy: 'Campaigns built to reach people with relevant intent and turn advertising spend into qualified opportunities.',
-    expandedCopy:
-      'We plan and manage Google Ads campaigns around the searches, locations and services that matter to your business. We support Meta Ads where the audience and offer call for it. Campaign structure, messaging, landing pages, conversion tracking and optimization form one acquisition journey. Reporting focuses on enquiries, sales and the quality of results, not clicks in isolation.',
-    labels: ['Google Ads Management', 'PPC', 'Meta Ads', 'Landing Pages', 'Conversion Tracking','GA4 & Analytics'],
-    cta: 'Explore Google Ads Management',
+    title: 'Your Google Ads Cost Too Much for the Leads You Get',
+    gridCopy:
+      'We rebuild campaigns around high-intent searches, cut wasted spend and track every call and form, so you can see what each real lead costs.',
+    expandedCopy: '',
+    labels: [],
+    cta: 'Google Ads management',
     link: '/services/google-ads',
     icon: TrendingUp
   },
   {
-    id: '05',
-    title: 'SEO & Search Visibility',
-    gridCopy: 'Help the right customers find your business when they are researching solutions and ready to act.',
-    expandedCopy:
-      'Our SEO services connect technical health, site structure, useful content and local relevance. We identify how customers search, improve the pages that should answer them and address issues that make the site difficult to discover or use. For location-based businesses, we strengthen local search visibility and the path from search result to enquiry.',
-    labels: ['SEO Services', 'Technical SEO', 'Local SEO', 'Content Strategy', 'On-Page SEO'],
-    cta: 'Explore SEO Services',
+    id: '03',
+    title: "Customers Can't Find You on Google or Google Maps",
+    gridCopy:
+      'We fix the technical issues, page content and Google Business Profile details that keep you out of search and map results.',
+    expandedCopy: '',
+    labels: [],
+    cta: 'SEO services',
     link: '/services/seo-services',
     icon: BarChart3
   },
   {
-    id: '06',
-    title: 'Automation',
-    gridCopy: 'Connect marketing, enquiries and operations so fewer opportunities are lost between tools and teams.',
-    expandedCopy:
-      'We improve what happens after a customer clicks, submits a form or places an order. That can mean CRM integrations, lead routing, reporting, customer communication workflows, conversion optimization or practical automation. We find where information is lost or manual work slows the business, then build a more dependable process.',
-    labels: ['CRM Integrations', 'Automation',],
-    cta: 'Explore Connected Systems',
-    link: '/services/automate',
+    id: '04',
+    title: 'Your Online Store Gets Traffic but Few Sales',
+    gridCopy:
+      'We improve product pages, checkout and payment options, then run Shopping and Meta campaigns that bring buyers back.',
+    expandedCopy: '',
+    labels: [],
+    cta: 'Ecommerce development',
+    link: '/services/ecommerce-development',
+    icon: ShoppingBag
+  },
+  {
+    id: '05',
+    title: 'Your Team Re-types the Same Data Into Different Tools',
+    gridCopy:
+      'We connect your website, CRM, ERP and accounting so leads, orders and stock update in one place.',
+    expandedCopy: '',
+    labels: [],
+    cta: 'ERP and CRM integrations',
+    link: '/services/erp-crm-integrations',
     icon: Workflow
+  },
+  {
+    id: '06',
+    title: 'New Enquiries Wait Too Long for a Reply',
+    gridCopy:
+      'We set up WhatsApp, email and CRM follow-up that answers every enquiry straight away and tells your team who to call next.',
+    expandedCopy: '',
+    labels: [],
+    cta: 'Automation and CRM',
+    link: '/services/automation',
+    icon: Smartphone
   }
 ];
 
@@ -135,7 +135,7 @@ export default function ServicesEditorial() {
           >
             <Sparkles className="w-3.5 h-3.5 text-[#670EF7]" />
             <span className="text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#670EF7]">
-              OUR EXPERTISE
+              PROBLEMS WE FIX
             </span>
           </div>
 
@@ -143,14 +143,14 @@ export default function ServicesEditorial() {
             className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#08080C] leading-[1.08] mb-6"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            The expertise to build your presence and turn it into growth.
+            Common Digital Problems We Fix for Businesses
           </h2>
 
           <p 
             className="text-base sm:text-lg md:text-xl text-neutral-600 font-normal leading-relaxed max-w-3xl mx-auto"
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
-            A website alone cannot fix a weak customer journey, and more traffic cannot fix a website that fails to convert. We work across the connected pieces of digital growth, from the platform customers see to the campaigns, content and systems that support it.
+            More traffic will not fix a website that fails to convert, and a new website will not fix ads that reach the wrong people. These are the problems businesses most often bring to us, and where we start on each.
           </p>
         </div>
 
@@ -209,66 +209,13 @@ export default function ServicesEditorial() {
                   >
                     {service.gridCopy}
                   </p>
-
-                  {/* Collapsible / Expandable Panel */}
-                  <AnimatePresence initial={false}>
-                    {isExpanded && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: 'auto', opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.28, ease: 'easeInOut' }}
-                        className="overflow-hidden"
-                      >
-                        <div className="pt-4 pb-6 border-t border-neutral-100 space-y-4">
-                          <p 
-                            className="text-xs sm:text-sm text-neutral-600 font-normal leading-relaxed"
-                            style={{ fontFamily: "'Poppins', sans-serif" }}
-                          >
-                            {service.expandedCopy}
-                          </p>
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-
-                  {/* Labels / Pills */}
-                  <div className="flex flex-wrap gap-1.5 mb-6">
-                    {service.labels.map((label) => (
-                      <span
-                        key={label}
-                        className="px-2.5 py-1 rounded-full border border-neutral-200/80 bg-[#FBFBFA] text-neutral-600 text-xs font-medium"
-                        style={{ fontFamily: "'Poppins', sans-serif" }}
-                      >
-                        {label}
-                      </span>
-                    ))}
-                  </div>
                 </div>
 
-                {/* CARD FOOTER: Expand Toggle & Direct Destination Link */}
+                {/* CARD FOOTER: Direct Destination Link */}
                 <div className="pt-5 border-t border-neutral-100 flex flex-col gap-3">
-                  <div className="flex items-center justify-between">
-                    <button
-                      type="button"
-                      onClick={() => toggleCard(service.id)}
-                      className="text-xs font-semibold uppercase tracking-wider text-[#670EF7] hover:text-[#520bc4] inline-flex items-center gap-1.5 transition-colors cursor-pointer"
-                      style={{ fontFamily: "'Poppins', sans-serif" }}
-                    >
-                      <span>{isExpanded ? 'Less Details' : 'Full Scope'}</span>
-                      <ChevronDown 
-                        className={`w-3.5 h-3.5 transition-transform duration-300 ${
-                          isExpanded ? 'rotate-180' : ''
-                        }`} 
-                      />
-                    </button>
-
-                    <span className="w-2 h-2 rounded-full bg-[#670EF7]/40 group-hover:bg-[#670EF7] transition-colors" />
-                  </div>
-
                   <Link
                     href={service.link}
-                    className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#08080C] hover:text-[#670EF7] inline-flex items-center justify-between gap-2 pt-2 border-t border-neutral-50 transition-colors group/link"
+                    className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#08080C] hover:text-[#670EF7] inline-flex items-center justify-between gap-2 pt-1 transition-colors group/link"
                     style={{ fontFamily: "'Poppins', sans-serif" }}
                   >
                     <span>{service.cta}</span>

@@ -19,6 +19,7 @@ import {
   woocommerceProcess,
   woocommerceInvestment,
   woocommerceWhyChoose,
+  woocommerceSelectedWork,
   woocommercePostLaunch,
   woocommerceRelatedServices,
   woocommerceFAQs,
@@ -105,7 +106,7 @@ const wooCtaTools: TechStackItem[] = [
   {
     name: "WordPress & WooCommerce Core",
     category: "Commerce Platform",
-    description: "Configured without plugin bloat, keeping database queries lean and core files maintainable.",
+    description: "Configured with only the plugins it needs, keeping database queries lean and core files maintainable.",
     icon: <SiWoocommerce />,
   },
   {
@@ -142,7 +143,7 @@ const wooCtaTools: TechStackItem[] = [
 
 export default function WooCommerceDevelopmentPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -156,9 +157,7 @@ export default function WooCommerceDevelopmentPage() {
         primaryButtonHref={woocommerceHero.primaryButtonHref}
         microcopy={woocommerceHero.microcopy}
         visualImage={wooHeroImg}
-        visualTagSubtitle="WooCommerce Storefront Delivery"
-        visualTagTitle="WordPress Commerce · Custom Themes · Integrations"
-        visualBadgeText="WordPress Enterprise"
+        visualTagTitle="Custom Themes · Integrations · Speed"
       />
 
       {/* 03 Client Trust Marquee */}
@@ -176,24 +175,32 @@ export default function WooCommerceDevelopmentPage() {
         direction="left"
       />
 
-      
+      {/* 05b WooCommerce Stores We've Built */}
+      <ServiceSelectedWork
+        id="woocommerce-work"
+        eyebrow="OUR WORK"
+        h2="WooCommerce Stores We've Built"
+        intro="WooCommerce stores, WordPress shop additions and speed/checkout fixes built around real catalogues."
+        cards={woocommerceSelectedWork}
+        emptyStateCtaText="See All Case Studies"
+        emptyStateCtaHref="/case-studies"
+      />
 
       {/* 06 Common Challenges */}
       <ServiceProblemSection
         id="woocommerce-challenges"
-        eyebrow="COMMON WOOCOMMERCE CHALLENGES"
-        h2="Why WooCommerce Stores Need Thoughtful Engineering"
-        intro="Plugin bloat, sluggish database queries, brittle updates, and fragmented operational systems can limit store stability if not properly engineered from the beginning."
+        eyebrow="WOOCOMMERCE PROBLEMS WE FIX"
+        h2="WooCommerce Problems We Fix"
+        intro="Too many plugins, slow database queries, fragile updates and disconnected systems make a store unstable if they're not dealt with early."
         cards={woocommerceProblems}
       />
       {/* 08 Capabilities / Scope of Work */}
       <ServiceScopeSection
         id="woocommerce-capabilities"
         eyebrow="WOOCOMMERCE DEVELOPMENT SCOPE"
-        h2="Technical Scope of Work Across Storefronts, Plugins & APIs"
-        intro="We engineer clean WordPress ecommerce architectures, tailor templates, optimize database queries, and connect critical operational tools."
+        h2="WooCommerce Development Services We Offer"
+        intro="Store builds, theme work, catalogue setup, payments and shipping, integrations, speed fixes and migrations."
         cards={woocommerceCapabilities}
-        scopeNote="Every project is planned around your catalogue hierarchy, WordPress editorial setup, and operational goals—minimizing plugin dependencies wherever possible."
       />
 
       {/* 09 Practical WooCommerce Use Cases */}
@@ -201,18 +208,30 @@ export default function WooCommerceDevelopmentPage() {
         <ServiceUseCaseSection
           id="woocommerce-use-cases"
           eyebrow="WOOCOMMERCE USE CASES"
-          h2="Practical Store Scenarios Where WooCommerce Excels"
-          intro="From content-rich brand websites adding ecommerce to stores with complex product configurations and operational syncing, WooCommerce provides deep flexibility."
+          h2="When WooCommerce Is the Right Platform"
+          intro="From content-rich brand sites adding a shop to stores with complex products and connected systems, these are the situations where WooCommerce works best."
           cards={woocommerceUseCases}
         />
       )}
+
+      {/* 09b How Much Does a WooCommerce Store Cost? */}
+      <ServiceInvestment
+        id="woocommerce-investment"
+        eyebrow={woocommerceInvestment.eyebrow}
+        h2={woocommerceInvestment.h2}
+        intro={woocommerceInvestment.intro}
+        cards={woocommerceInvestment.cards}
+        closingCopy="Paid extensions and hosting are separate. We confirm a fixed quote and timeline after reviewing your store scope."
+        buttonText="Get a Fixed Quote"
+        buttonHref="#contact"
+      />
     
       {/* 10 Implementation Decisions (Editorial Split) */}
       <ServiceContentPanels
         id="woocommerce-decisions"
-        eyebrow="ARCHITECTURAL TRADE-OFFS"
-        h2="The Key Implementation Decisions Behind a Reliable WooCommerce Store"
-        intro="We evaluate theme capabilities, extension overlap, hosting performance, and maintenance responsibilities before committing to code."
+        eyebrow="BEFORE WE BUILD"
+        h2="Four Decisions to Make Before Building a WooCommerce Store"
+        intro="We look at what your theme can do, which plugins overlap, how your hosting performs and who will maintain the store before writing code."
         panels={woocommerceImplementationDecisions.map((d) => ({
           title: d.title,
           description: `${d.context} ${d.consideration}`,
@@ -221,20 +240,20 @@ export default function WooCommerceDevelopmentPage() {
         imageAlt="WooCommerce implementation decision architecture"
         direction="left"
         supportingLink={{
-          text: "Explore Overarching Ecommerce Solutions",
+          text: "See All Ecommerce Services",
           destination: "/services/ecommerce-development",
         }}
-        supportingNote="We choose maintainable, high-performance solutions that keep your WordPress store secure and easy to manage."
+        supportingNote="We choose maintainable solutions that keep your WordPress store fast, secure and easy to manage."
       />
 
       {/* 11 Connected Systems & Integrations */}
       <ServiceSystemCards
         id="woocommerce-integrations"
         eyebrow="CONNECTED SYSTEMS & INTEGRATIONS"
-        h2="Connect WooCommerce With Your Business Operations"
-        intro="A reliable ecommerce website cannot live in isolation. We connect WooCommerce with payments, inventory, accounting, CRM, and marketing tools."
+        h2="WooCommerce Integrations: Payments, Inventory, CRM and Accounting"
+        intro="A store can't work on its own. We connect WooCommerce to your payments, inventory, accounting, CRM and marketing tools."
         cards={woocommerceSystems}
-        supportingNote="Integrations are built with clean webhook pipelines, explicit data ownership, and error-recovery mechanisms."
+        supportingNote="How we build integrations: With clear webhooks, agreed data ownership and a way to recover when something fails."
       />
 
       {/* 12 WooCommerce vs Custom-Coded Ecommerce Comparison */}
@@ -246,13 +265,13 @@ export default function WooCommerceDevelopmentPage() {
         platformLabel={woocommercePlatformComparison.woocommerceLabel}
         customCodedLabel={woocommercePlatformComparison.customCodedLabel}
         rows={woocommercePlatformComparison.rows}
-        platformBestFor={woocommercePlatformComparison.woocommerceBestFor}
+        platformBestFor={`WordPress Content and a Large Extension Library: ${woocommercePlatformComparison.woocommerceBestFor}`}
         customCodedBestFor={woocommercePlatformComparison.customCodedBestFor}
         closingNote={woocommercePlatformComparison.closingNote}
-        pillarHref="/services/ecommerce-development"
-        pillarText="Explore Ecommerce Architecture"
-        customEcommerceHref="/custom-coded-websites"
-        customEcommerceText="Explore Custom Coded Websites"
+        pillarHref="/services/ecommerce-development/shopify"
+        pillarText="Compare With Shopify"
+        customEcommerceHref="/services/web-design/custom-coded-websites"
+        customEcommerceText="Explore Custom-Coded Websites"
       />
 
       {/* 13 Structured Development Process */}
@@ -260,25 +279,9 @@ export default function WooCommerceDevelopmentPage() {
         id="woocommerce-process"
         eyebrow={woocommerceProcess.eyebrow}
         h2={woocommerceProcess.h2}
-        intro="We follow a disciplined process from requirements discovery to staging quality assurance and launch handover."
+        intro="We plan the store before adding moving parts, then build, test in a staging copy and hand over."
         stages={woocommerceProcess.stages}
-        supportingParagraph="We test payment flows, variant combinations, and integration webhooks in staging before touching production traffic."
-      />
-
-      {/* 15 Why Choose Bixeltek */}
-      <ServiceWhyChooseUs
-        id="why-bixeltek"
-        data={{
-          eyebrow: woocommerceWhyChoose.eyebrow,
-          h2: woocommerceWhyChoose.h2,
-          intro: woocommerceWhyChoose.intro,
-          image: whyChooseWooImg,
-          points: woocommerceWhyChoose.points.map((pt) => ({ title: pt.title })),
-          closingCopy: woocommerceWhyChoose.closingCopy,
-          ctaText: "Talk to an Expert",
-          ctaHref: "#contact",
-        }}
-        defaultImage={whyChooseWooImg}
+        supportingParagraph="What We Test Before Launch: We test payment flows, variant combinations and integration webhooks in a staging copy before any real customer sees them."
       />
 
       {/* 18 Post-Launch Support & Maintenance */}
@@ -291,13 +294,42 @@ export default function WooCommerceDevelopmentPage() {
         image={wooPostLaunch}
         ctaText="Plan Store Maintenance"
         ctaHref="#contact"
-      />   
+      />
+
+      {/* 15 Why Choose Bixeltek */}
+      <ServiceWhyChooseUs
+        id="why-bixeltek"
+        data={{
+          eyebrow: woocommerceWhyChoose.eyebrow,
+          h2: woocommerceWhyChoose.h2,
+          intro: woocommerceWhyChoose.intro,
+          image: whyChooseWooImg,
+          points: woocommerceWhyChoose.points.map((pt) => ({
+            title: pt.title,
+            description: pt.description,
+          })),
+          closingCopy: woocommerceWhyChoose.closingCopy,
+          ctaText: "Plan My WooCommerce Store",
+          ctaHref: "#contact",
+        }}
+        defaultImage={whyChooseWooImg}
+      />
+
+      {/* 19 Related Services */}
+      <ServiceRelatedServices
+        id="related-services"
+        eyebrow="RELATED SERVICES"
+        h2="Services Related to WooCommerce Development"
+        intro="Explore related services across WordPress, Shopify, payment gateways, ecommerce development, SEO and Google Ads."
+        cards={woocommerceRelatedServices}
+        gridCols={3}
+      />
 
       {/* 20 FAQs */}
       <ServiceFAQ
         id="woocommerce-faqs"
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Everything You Need to Know About WooCommerce Development"
+        h2="WooCommerce Development FAQs"
         faqs={woocommerceFAQs}
       />
 
@@ -307,7 +339,7 @@ export default function WooCommerceDevelopmentPage() {
         eyebrow={woocommerceFinalCTA.eyebrow}
         h2={woocommerceFinalCTA.h2}
         intro={woocommerceFinalCTA.description}
-        sectionSubtitle="WooCommerce Engineering & Quality Architecture"
+        sectionSubtitle="What Every WooCommerce Build Includes"
         tools={wooCtaTools}
       />
 

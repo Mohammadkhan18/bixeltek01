@@ -67,9 +67,9 @@ export interface PaymentIntegrationFinalCtaData {
 }
 
 export const paymentIntegrationMetadata: PaymentIntegrationMetadata = {
-  title: "Payment Gateway Integration Services for Ecommerce | Bixeltek",
+  title: "Payment Gateway Integration: Razorpay, Stripe, mada, Tabby & Tamara | Bixeltek",
   description:
-    "Integrate payment gateways with your ecommerce store or custom checkout. Plan payment verification, order status handling, refunds and testing around your platform and business workflow.",
+    "Payment gateway integration for websites, stores and apps: Razorpay and UPI in India, mada, Apple Pay, Tabby and Tamara in Saudi Arabia, Stripe and PayPal worldwide.",
   keywords: [
     "payment gateway integration",
     "payment gateway integration services",
@@ -124,16 +124,16 @@ export const paymentIntegrationJumpLinks: JumpLinkItem[] = [
 // ============================================================
 
 export const paymentIntegrationHero = {
-  eyebrow: "ECOMMERCE PAYMENTS & CHECKOUT INTEGRATION",
-  h1: "Payment Integration That Keeps Checkout and Orders in Sync",
+  eyebrow: "PAYMENT GATEWAY INTEGRATION",
+  h1: "Payment Gateway Integration for Websites, Stores and Apps",
   p1:
-    "A payment gateway is only one part of getting an ecommerce order paid. The checkout, backend, provider response and order record must agree on what happened-even when a customer closes the page, a response arrives late or a transaction needs to be retried.",
+    "We connect your website, store or app to the payment gateways your customers use: Razorpay and UPI in India, mada, Apple Pay, Tabby and Tamara in Saudi Arabia, and Stripe or PayPal elsewhere. Orders, refunds and receipts update automatically.",
   p2:
-    "Bixeltek helps businesses connect payment providers to Shopify, WooCommerce and custom ecommerce systems, with the integration approach shaped around the existing platform, payment requirements and order workflow.",
-  primaryButtonText: "Talk to an Expert",
+    "Bixeltek connects payment providers to Shopify, WooCommerce and custom ecommerce systems, with the integration approach shaped around your platform, payment methods and order workflow.",
+  primaryButtonText: "Add a Payment Gateway",
   primaryButtonHref: "#final-cta",
-  secondaryLinkText: "Explore Ecommerce Development",
-  secondaryLinkHref: "/services/ecommerce-development",
+  secondaryLinkText: "Fix My Checkout",
+  secondaryLinkHref: "#final-cta",
   microcopy:
     "Launching online payments, replacing a fragile integration or fixing checkout and order-status issues? Start with the current setup and the payment flow your business needs.",
 };
@@ -144,34 +144,69 @@ export const paymentIntegrationHero = {
 
 export const paymentIntegrationProblems: ProblemCard[] = [
   {
-    title: "The Customer Pays, but the Order Still Looks Unpaid",
+    title: "Payments Succeed but Orders Don't Update",
     description:
-      "A browser redirect or front-end success message is not, by itself, a dependable source of payment truth. The integration needs to verify the transaction with the provider and update the order through a controlled server-side flow.",
+      "The customer is charged, but the order stays pending or never reaches your system. We set up and test webhooks so every payment updates the order straight away.",
   },
   {
-    title: "A Retry Can Create Confusion-or a Duplicate Charge",
+    title: "Customers Can't Pay the Way They Want",
     description:
-      "Customers may click again when a page appears stuck, or return after a bank or network delay. The checkout should distinguish a retry from a new payment attempt and handle repeated provider notifications safely.",
+      "We add the methods your customers expect: UPI and wallets in India, mada and Apple Pay in Saudi Arabia, and buy-now-pay-later options such as Tabby and Tamara.",
   },
   {
-    title: "Failed and Pending Payments Have No Clear Next Step",
+    title: "Payments Fail on Mobile",
     description:
-      "A payment can be declined, interrupted or left awaiting confirmation. Without clear states and recovery paths, customers may be unsure whether to retry, contact support or wait-and operations staff may struggle to investigate.",
+      "Broken redirects, pop-ups and card verification steps (3-D Secure) often fail on phones. We test the whole flow on real devices and fix where it breaks.",
   },
   {
-    title: "Refunds and Cancellations Do Not Match the Order Record",
+    title: "Refunds and Settlements Don't Match Your Records",
     description:
-      "Issuing a refund is only one part of the workflow. The store may also need to reflect refund status, update the customer, preserve the transaction reference and account for partial refunds or cancellations where supported.",
+      "We connect refunds and settlement reports to your store, accounting or CRM so the numbers match without manual checking.",
+  },
+];
+
+export const paymentGatewayRegions = [
+  {
+    title: "India: Razorpay, UPI, Cashfree & PayU",
+    description:
+      "Accept UPI deep links, cards, wallets and EMI with automatic GST invoices, refund and settlement tracking via webhooks, card tokenization and encryption built to Razorpay's security requirements.",
   },
   {
-    title: "The Gateway Fits the Market but Not the Store",
+    title: "Saudi Arabia & UAE: mada, Apple Pay, PayTabs, HyperPay, Tabby & Tamara",
     description:
-      "Provider availability, merchant eligibility, currencies, payment methods, platform limits and settlement needs vary. Choosing by brand recognition alone can create avoidable configuration work or leave a critical payment method unavailable.",
+      "Process mada, Visa, Mastercard and Apple Pay across Saudi Arabia and the UAE, plus Tabby and Tamara BNPL, split payouts, local settlement and Arabic/English RTL checkout.",
   },
   {
-    title: "Checkout Works in One Test, Not Across Real Scenarios",
+    title: "Worldwide: Stripe & PayPal",
     description:
-      "A happy-path test will not reveal every issue. Redirect interruptions, delayed notifications, duplicate webhooks, mobile browsers, cancelled payments and live-versus-test configuration need deliberate validation before launch.",
+      "Handle international card payments, Apple Pay, Google Pay, one-click checkout, recurring subscriptions and VAT across currencies and regions.",
+  },
+];
+
+export const paymentIntegrationSelectedWork = [
+  {
+    title: "Saudi Ecommerce Store — mada, Tabby & Tamara",
+    description:
+      "Saudi Arabia · Bilingual Arabic/English store · Integrated mada, Apple Pay, Tabby and Tamara with automated order and refund status sync.",
+    periodLabel: "Saudi Arabia · mada + BNPL",
+    linkText: "Our services in Saudi Arabia",
+    destination: "/saudi-arabia/riyadh",
+  },
+  {
+    title: "Indian D2C Store — Razorpay & UPI Checkout",
+    description:
+      "India · Shopify & WooCommerce · Configured Razorpay UPI, cards, webhooks and GST invoice sync with GA4 purchase tracking.",
+    periodLabel: "India · Razorpay + UPI",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "International SaaS & Store — Stripe & PayPal",
+    description:
+      "Global · Next.js & WooCommerce · Set up Stripe subscriptions, Apple Pay, Google Pay and webhook verification.",
+    periodLabel: "Global · Stripe + PayPal",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
   },
 ];
 
@@ -558,44 +593,37 @@ export const paymentIntegrationRelatedServices: RelatedServiceCard[] = [
   {
     title: "Ecommerce Development",
     description:
-      "For a broader store build, platform decision or connected commerce workflow, start with the parent ecommerce service.",
+      "Online stores built with checkout and payments planned from the start.",
     linkText: "Explore Ecommerce Development",
     destination: "/services/ecommerce-development",
   },
   {
     title: "Shopify Development",
     description:
-      "For payment requirements within a Shopify store, assess the platform's available payment options and checkout constraints alongside the wider storefront.",
+      "Shopify stores with the right local payment methods for your market.",
     linkText: "Explore Shopify Development",
     destination: "/services/ecommerce-development/shopify",
   },
   {
     title: "WooCommerce Development",
     description:
-      "For WordPress-based commerce, review compatible gateway extensions, plugin interactions and the order workflow around WooCommerce.",
+      "WooCommerce stores with Razorpay, Stripe, mada or Tabby set up and tested.",
     linkText: "Explore WooCommerce Development",
     destination: "/services/ecommerce-development/woocommerce",
   },
   {
-    title: "Strapi Headless CMS",
+    title: "Custom App Development",
     description:
-      "For headless commerce or custom checkout architectures where catalogue, content and transactional workflows connect via decoupled APIs.",
-    linkText: "Explore Strapi Development",
-    destination: "/services/web-design/strapi",
+      "Payments inside your web or mobile app, from one-off purchases to subscriptions.",
+    linkText: "Explore Custom App Development",
+    destination: "/services/custom-app-development",
   },
   {
     title: "Analytics & Tracking",
     description:
-      "Once transactions are measured, tracking can help interpret checkout progress and purchase events while keeping analytics events distinct from the payment provider's authoritative records.",
+      "Purchase tracking that matches what your gateway reports.",
     linkText: "Explore Analytics & Tracking",
     destination: "/services/analytics-tracking",
-  },
-  {
-    title: "Web Design & Development",
-    description:
-      "For a checkout requirement within a wider website or custom digital experience, review the relevant web development scope and integration boundaries.",
-    linkText: "Explore Web Development",
-    destination: "/services/web-design",
   },
 ];
 
@@ -655,9 +683,9 @@ export const paymentIntegrationFaqs: FAQItem[] = [
       "Refund and cancellation workflows can be scoped according to the gateway's APIs and the store's order rules. Partial refunds, multiple captures and cancellation timing should be checked with the provider and represented accurately in the store's records.",
   },
   {
-    question: "Does using a payment gateway automatically make checkout PCI compliant?",
+    question: "Is the integration PCI compliant?",
     answer:
-      "No. The provider and checkout architecture affect the data handled by the store, but they do not remove every security or compliance responsibility. The applicable requirements depend on how payment data is collected, transmitted and processed; compliance scope should be confirmed with the provider and the business's qualified adviser.",
+      "We build to the gateway's PCI requirements. Using a gateway's hosted checkout or card fields keeps card data off your servers, which keeps your own PCI scope minimal.",
   },
   {
     question: "How long does payment gateway integration take?",
@@ -665,9 +693,19 @@ export const paymentIntegrationFaqs: FAQItem[] = [
       "Timing depends on the platform, provider approval, existing code quality, required payment methods, order-state complexity, refunds, testing access and launch dependencies. A supported plugin configuration is different from a custom checkout or a repair to a failing integration, so a timeline should follow discovery.",
   },
   {
-    question: "What affects the cost of payment gateway integration?",
+    question: "How much does payment gateway integration cost?",
     answer:
-      "Key factors include platform compatibility, provider setup, custom backend work, payment-state logic, webhook and retry handling, refunds, regional methods, advanced workflows, QA and handover. Provider transaction fees and settlement charges are separate from development cost and should be checked directly with the provider.",
+      "Adding a gateway to Shopify or WooCommerce vs building a custom API integration in a website or app has different scopes. Gateway transaction fees are charged by the provider and are separate. We confirm a fixed quote after reviewing your platform and payment methods.",
+  },
+  {
+    question: "How do I accept mada and Apple Pay in Saudi Arabia?",
+    answer:
+      "Through a Saudi gateway such as PayTabs or HyperPay. We set up your merchant account connection, add mada and Apple Pay to checkout and test both before launch.",
+  },
+  {
+    question: "Can I add Tabby or Tamara to Shopify or WooCommerce?",
+    answer:
+      "Yes. Both offer Shopify apps and WooCommerce plugins. We install and set them up, and show the instalment option on product pages and at checkout.",
   },
   {
     question: "Can you fix an integration where payments succeed but orders are not updated?",
@@ -682,16 +720,16 @@ export const paymentIntegrationFaqs: FAQItem[] = [
 
 export const paymentIntegrationFinalCta: PaymentIntegrationFinalCtaData = {
   id: "final-cta",
-  eyebrow: "PLANNING OR REPAIRING A PAYMENT FLOW?",
-  h2: "Let's Review the Payment Flow Your Store Actually Needs",
+  eyebrow: "FREE CHECKOUT REVIEW",
+  h2: "Get a Free Checkout and Payments Review",
   description:
-    "Tell us which platform and gateway you use, where the current flow breaks or what you need to launch. We'll review the requirements, dependencies and implementation options before defining the scope.",
+    "We'll review your payment process from end to end, from how reliable the gateway is to how easy checkout is on a phone.",
   primaryCta: {
-    label: "Discuss Your Payment Integration",
-    href: "/contact-us",
+    label: "Get My Free Checkout Review",
+    href: "#final-cta",
   },
   supportingCopy:
-    "Provider approval, platform restrictions and advanced payment features will be confirmed as part of scoping rather than assumed in advance.",
+    "Includes payment success rate and API speed check, security and PCI requirements check, refund and webhook reliability, mobile checkout experience, and a 30-day improvement plan.",
 };
 
 // ============================================================
@@ -730,8 +768,8 @@ export const paymentIntegrationImplementationNotes = {
 };
 
 export const paymentIntegrationOverview = {
-  eyebrow: "PAYMENT INTEGRATION, END TO END",
-  h2: "Connect Checkout, Payment Confirmation and Order Management",
+  eyebrow: "WHAT'S INCLUDED",
+  h2: "What Payment Gateway Integration Includes",
   intro:
     "A payment integration connects more than a checkout form to a provider. It links the customer's payment attempt with the provider's transaction record, your store's order status and the next step in fulfilment or support.",
   body:

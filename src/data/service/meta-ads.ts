@@ -18,9 +18,9 @@ import schoolImg from "@/assets/school.jpg";
  */
 
 export const metaAdsMetadata = {
-  title: "Meta Ads Management Services | Facebook & Instagram Ads - Bixeltek",
+  title: "Meta Ads Management Services: Facebook & Instagram Ads | Bixeltek",
   description:
-    "Plan and manage Facebook and Instagram advertising around your business goals. Bixeltek connects campaign strategy, creative testing, conversion tracking and landing-page experience.",
+    "Facebook and Instagram ads management for leads and sales: strategy, creative, Pixel and Conversions API tracking, and reporting on lead quality, not just cost per lead.",
   // Confirm the canonical route in the existing site architecture.
   canonicalPath: "/services/meta-ads",
   keywords: [
@@ -53,10 +53,10 @@ export const metaAdsJumpLinks = [
 
 export const metaAdsHero = {
   eyebrow: "META ADS MANAGEMENT · FACEBOOK & INSTAGRAM",
-  h1: "Meta Ads Built Around the Actions That Grow Your Business",
+  h1: "Meta Ads Management for Facebook and Instagram Leads and Sales",
   description:
     "Reach potential customers on Facebook and Instagram with campaigns built around a clear business objective. We connect audience strategy, ad creative, campaign structure and conversion measurement - so decisions are guided by more than clicks, likes or low-cost leads.",
-  primaryCta: { label: "Talk to our Meta Ads Expert", href: "#meta-ads-contact" },
+  primaryCta: { label: "Get a Free Meta Ads Audit", href: "#meta-ads-contact" },
   secondaryCta: { label: "Explore Our Work", href: "/case-studies" },
   supportingText:
     "For businesses looking to generate relevant enquiries, acquire customers or grow ecommerce sales.",
@@ -64,10 +64,10 @@ export const metaAdsHero = {
 };
 
 export const metaAdsPositioning = {
-  eyebrow: "PAID SOCIAL WITH A CLEAR COMMERCIAL PURPOSE",
-  h2: "Advertising Is Only One Part of the Customer Journey",
+  eyebrow: "WHAT IS META ADS MANAGEMENT?",
+  h2: "What Is Meta Ads Management?",
   intro:
-    "A campaign can reach the right people and still struggle to produce business results. The offer may not be clear, the creative may not earn attention, the landing page may create friction, or conversion tracking may not show which enquiries turn into customers. We plan Meta Ads with these connected parts in view, then prioritize improvements based on the evidence available.",
+    "Meta Ads are paid ads on Facebook, Instagram, Messenger and WhatsApp, run from Meta Ads Manager. Meta Ads management means planning the campaigns, making and testing the ads, setting up tracking and checking every week which ads bring enquiries and sales.",
   points: [
     {
       title: "Start with the business objective",
@@ -89,32 +89,42 @@ export const metaAdsPositioning = {
 
 export const metaAdsChallenges = {
   id: "meta-ads-challenges",
-  eyebrow: "WHEN CAMPAIGNS UNDERPERFORM",
-  h2: "Good Reach Means Little Without Meaningful Results",
+  eyebrow: "META ADS PROBLEMS WE FIX",
+  h2: "Meta Ads Problems We Fix",
   intro:
-    "Meta Ads can reach the right number of people and generate activity without bringing in valuable enquiries. We investigate what happens between ad exposure, form submission and sales follow-up to identify where performance breaks down.",
+    "Meta Ads can reach plenty of people and create activity without bringing valuable enquiries. We look at everything between someone seeing the ad, filling in a form and your team following up, to find where it breaks down.",
   cards: [
     {
-      title: "Good Reach, but No Real Results",
+      title: "Your Facebook Ads Get Reach but No Leads",
       description:
         "Your ads are reaching people and getting impressions, but enquiries or sales remain low. We review the campaign objective, audience relevance, creative message and post-click journey to understand why visibility is not translating into action.",
     },
     {
-      title: "Form Submissions From Low-Intent Leads",
+      title: "Your Facebook Leads Are Low Quality",
       description:
-        "Your forms are filling up, but many people are unreachable, unqualified or not genuinely interested. We assess audience targeting, offer relevance, form questions and lead quality data to help attract people who are more likely to become customers.",
+        "Forms fill up, but many people can't be reached, don't qualify or aren't genuinely interested. We adjust targeting, the offer and the form questions, and use your lead quality feedback to attract people more likely to become customers.",
     },
     {
-      title: "Engagement Without Enquiries",
+      title: "People Like and Watch Your Ads but Don't Enquire",
       description:
         "People watch your videos, like your ads or visit your profile, but few take the next step. We examine whether the creative builds the right intent, communicates a clear value proposition and gives interested prospects a relevant path to enquire or purchase.",
+    },
+    {
+      title: "Your Cost per Lead Keeps Going Up",
+      description:
+        "Tired creative, audiences that are too narrow or a weak offer push costs up. We test new angles, widen targeting where the data allows and fix the landing page or form.",
+    },
+    {
+      title: "You Can't Tell Which Ads Bring Customers",
+      description:
+        "We check your Meta Pixel, Conversions API and CRM so leads and sales are tracked back to the ad that brought them.",
     },
   ],
 };
 
 export const metaAdsObjectives = {
   eyebrow: "CAMPAIGNS BUILT FOR THE JOB",
-  h2: "Choose the Campaign Approach That Fits Your Goal",
+  h2: "Meta Ads Campaign Types We Manage",
   intro:
     "Meta offers different ways to reach people and encourage action. The right setup depends on your offer, buying cycle, available conversion data, creative resources and the outcome your business needs.",
   cards: [
@@ -149,6 +159,13 @@ export const metaAdsObjectives = {
   bestFor:
     "Accounts that need to identify which campaign setup delivers stronger results, not just more clicks or cheaper leads.",
 },
+{
+  title: "Click-to-WhatsApp Ads",
+  description:
+    "Ads that open a WhatsApp chat with your business, with instant replies and handoff to your team, so interested people can ask questions and book straight away.",
+  bestFor:
+    "Businesses that close consultations, bookings or local orders in chat.",
+},
 
   ],
 };
@@ -156,7 +173,7 @@ export const metaAdsObjectives = {
 export const metaAdsScope = {
   id: "meta-ads-scope",
   eyebrow: "WHAT WE MANAGE",
-  h2: "A Practical Meta Ads Management Scope",
+  h2: "What Our Meta Ads Management Covers",
   intro:
     "The work should reflect the condition of your account and the resources available to your business. We establish priorities first, then agree on the management, creative, measurement and website work needed for the campaign.",
   items: [
@@ -192,7 +209,7 @@ export const metaAdsScope = {
     },
   ],
   scopeNote:
-    "Landing-page development, new creative production, Meta Pixel implementation, Conversions API integration, CRM integrations and automated lead follow-up may require separate scoping. Confirm included deliverables before publishing this section as a fixed package.",
+    "What's quoted separately: landing-page development, new creative production, Meta Pixel implementation, Conversions API integration, CRM integrations and automated lead follow-up.",
 };
 
 export const metaAdsStartingSituations = {
@@ -247,7 +264,7 @@ export const metaAdsConversionJourney = {
     },
   ],
   supportingLink: {
-    text: "Book an Consultation for Meta Ads",
+    text: "Get a Free Meta Ads Audit",
     destination: "#meta-ads-contact",
   },
 };
@@ -255,7 +272,7 @@ export const metaAdsConversionJourney = {
 export const metaAdsMeasurement = {
   id: "meta-ads-measurement",
   eyebrow: "MEASUREMENT THAT SUPPORTS BETTER DECISIONS",
-  h2: "Understand What the Campaign Is Producing",
+  h2: "Meta Ads Tracking: Pixel, Conversions API and Lead Quality",
   intro:
     "Platform reporting is useful, but it is not the whole business picture. We agree on the conversion events and indicators that matter, review the reliability of available data and explain what the numbers can - and cannot - tell us.",
   items: [
@@ -292,7 +309,7 @@ export const metaAdsMeasurement = {
 export const metaAdsProcess = {
   id: "meta-ads-process",
   eyebrow: "HOW WE WORK",
-  h2: "A Clear Process of Launch , Scale and Optimize",
+  h2: "How Meta Ads Management Works",
   intro:
     "The objective is not to make constant changes for their own sake. We establish a sound starting point, run focused tests and use the evidence available to decide what should change next.",
   steps: [
@@ -336,8 +353,8 @@ export const metaAdsProcess = {
 };
 
 export const metaAdsBusinessMarkets = {
-  eyebrow: "CAMPAIGNS SHAPED AROUND YOUR BUSINESS MODEL",
-  h2: "Different Offers Need Different Meta Ads Strategies",
+  eyebrow: "BY INDUSTRY",
+  h2: "Meta Ads for Your Industry",
   intro:
     "The right creative, conversion path and measurement approach depend on what you sell and how customers decide. These are useful starting points, not claims that one campaign structure works for every business.",
   cards: [
@@ -353,23 +370,23 @@ export const metaAdsBusinessMarkets = {
       ],
       image: dentalImg,
       imageAlt: "Healthcare and dental practice paid social advertising",
-      link: "#meta-ads-contact",
+      link: "/industries/dental-marketing-agency",
       linkText: "Dental Meta Ads →",
     },
     {
-      title: "Roofing & Home Contracting Services",
+      title: "Plumbing, HVAC and Home Services",
       description:
-        "Run localized video reels showing storm damage diagnostics and crew craftsmanship. Guide local homeowners through fast Meta Instant Forms with automated email and SMS notification to your sales team.",
-      visitorQuestion: "How do we generate qualified roof replacement leads from local homeowners on Instagram and Facebook?",
+        "Run localized video reels and before-and-after promos targeting local homeowners, guiding enquiries through fast Meta Instant Forms with automated CRM notification to your sales team.",
+      visitorQuestion: "How do we generate qualified home service leads from local homeowners on Instagram and Facebook?",
       focus: [
         "Zip-code & homeowner radius targeting",
-        "Free roof inspection offer hooks",
+        "Free inspection & seasonal offer hooks",
         "Automated CRM lead notification pipeline",
       ],
       image: roofingImg,
-      imageAlt: "Roofing and home contractor Facebook and Instagram ad campaigns",
-      link: "#meta-ads-contact",
-      linkText: "Roofing Meta Ads →",
+      imageAlt: "Plumbing and HVAC home contractor Facebook and Instagram ad campaigns",
+      link: "/industries/plumbing",
+      linkText: "Home Services Meta Ads →",
     },
     {
       title: "Ecommerce & Consumer Brands",
@@ -383,7 +400,7 @@ export const metaAdsBusinessMarkets = {
       ],
       image: ecommerceImg,
       imageAlt: "Ecommerce social media shopping and catalogue campaigns",
-      link: "#meta-ads-contact",
+      link: "/industries/retail",
       linkText: "Ecommerce Meta Ads →",
     },
     {
@@ -398,7 +415,7 @@ export const metaAdsBusinessMarkets = {
       ],
       image: realEstateImg,
       imageAlt: "Real estate development paid social advertising",
-      link: "#meta-ads-contact",
+      link: "/industries/real-estate",
       linkText: "Real Estate Meta Ads →",
     },
     {
@@ -413,7 +430,7 @@ export const metaAdsBusinessMarkets = {
       ],
       image: localImg,
       imageAlt: "Local service business targeted social advertising",
-      link: "#meta-ads-contact",
+      link: "/industries",
       linkText: "Local Services Meta Ads →",
     },
     {
@@ -428,8 +445,8 @@ export const metaAdsBusinessMarkets = {
       ],
       image: corporateLegalImg,
       imageAlt: "B2B enterprise paid social lead generation",
-      link: "#meta-ads-contact",
-      linkText: "B2B Consulting Meta Ads →",
+      link: "/industries/legal",
+      linkText: "B2B & Legal Meta Ads →",
     },
     {
       title: "Technology & SaaS Platforms",
@@ -443,7 +460,7 @@ export const metaAdsBusinessMarkets = {
       ],
       image: b2bImg,
       imageAlt: "Technology and SaaS software Meta advertising",
-      link: "#meta-ads-contact",
+      link: "/industries/technology-saas",
       linkText: "Tech & SaaS Meta Ads →",
     },
     {
@@ -458,23 +475,8 @@ export const metaAdsBusinessMarkets = {
       ],
       image: carImg,
       imageAlt: "Automotive dealership and service center Meta advertising",
-      link: "#meta-ads-contact",
+      link: "/industries/automotive",
       linkText: "Automotive Meta Ads →",
-    },
-    {
-      title: "Education & Online Academies",
-      description:
-        "Recruit qualified applicants for degree programs, bootcamps, and professional certifications with authentic graduate transformation reels and deadline-driven scholarship funnels.",
-      visitorQuestion: "Can Instagram & Facebook reels drive qualified student application submissions?",
-      focus: [
-        "Student success story video campaigns",
-        "Admission deadline & early-bird hooks",
-        "Multi-step applicant qualification forms",
-      ],
-      image: schoolImg,
-      imageAlt: "Education institution and training academy Meta advertising",
-      link: "#meta-ads-contact",
-      linkText: "Education Meta Ads →",
     },
   ],
 };
@@ -654,7 +656,7 @@ export const metaAdsLaunchReadiness = {
 
 export const metaAdsWhyBixeltek = {
   eyebrow: "WHY BIXELTEK",
-  h2: "Campaigns Considered as Part of Your Digital Growth System",
+  h2: "Why Choose Bixeltek as Your Meta Ads Agency",
   intro:
     "Meta Ads do not operate in isolation. The website, offer, measurement setup and response process all affect what happens after someone sees an ad. Bixeltek works across marketing and digital technology, which can make it easier to identify when the next improvement belongs outside the ad account.",
   points: [
@@ -682,8 +684,8 @@ export const metaAdsWhyBixeltek = {
 };
 
 export const metaAdsInvestment = {
-  eyebrow: "SCOPE & INVESTMENT",
-  h2: "What Shapes the Cost of Meta Ads Management?",
+  eyebrow: "COST",
+  h2: "How Much Does Meta Ads Management Cost?",
   intro:
     "The right scope depends on the work required to manage the account responsibly. Before recommending an engagement, clarify campaign goals, existing setup, creative requirements, reporting needs and the support required after a lead or purchase.",
   factors: [
@@ -714,7 +716,7 @@ export const metaAdsInvestment = {
     },
   ],
   note:
-    "Media spend paid to Meta is separate from the agency's management fee and any separately scoped production, development or integration work. Confirm the commercial model and inclusions before publishing prices or package promises.",
+    "Media spend paid to Meta is separate from the agency's management fee and any separately scoped production, development or integration work.",
 };
 
 export const metaAdsRelatedServices = [
@@ -737,10 +739,34 @@ export const metaAdsRelatedServices = [
     href: "/services/web-design",
   },
   {
-    title: "Analytics, CRO & Automation",
+    title: "Analytics & Tracking",
     description:
-      "Improve conversion measurement and the workflows that help teams handle new enquiries.",
-    href: "/analytics-and-cro-services",
+      "Set up GA4, Google Tag Manager, Meta Pixel and Conversions API so results are tracked cleanly.",
+    href: "/services/analytics-tracking",
+  },
+  {
+    title: "Conversion Rate Optimization",
+    description:
+      "Improve landing pages, offers and forms so more paid social clicks become enquiries.",
+    href: "/services/conversion-rate-optimization",
+  },
+  {
+    title: "Content Creation",
+    description:
+      "Video scripts, ad copy and campaign content built around what buyers need to see.",
+    href: "/services/content-creation",
+  },
+  {
+    title: "Graphic Design",
+    description:
+      "Static ad creative, carousels and brand visuals designed for feeds, Stories and Reels.",
+    href: "/services/graphic-design",
+  },
+  {
+    title: "Digital Marketing Services",
+    description:
+      "See how Meta Ads, Google Ads, SEO and CRO work together as one connected plan.",
+    href: "/services/grow",
   },
 ];
 
@@ -794,6 +820,11 @@ export const metaAdsFaqs = [
     question: "Do you guarantee leads, sales or ROAS?",
     answer:
       "No responsible campaign plan can guarantee a particular number of leads, sales or return on ad spend. Results depend on factors including the offer, market, competition, budget, creative, website experience, measurement and follow-up. We focus on clear objectives, transparent reporting and evidence-led improvement.",
+  },
+  {
+    question: "Should I run Meta Ads or Google Ads?",
+    answer:
+      "Google Ads reaches people already searching for what you sell; Meta Ads reaches people who aren't searching yet but match your customer. Most of our clients start with the one that fits how their customers buy, then add the other.",
   },
 ];
 

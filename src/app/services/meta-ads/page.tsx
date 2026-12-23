@@ -330,46 +330,8 @@ const metaHeroButtons: HeroButton[] = [
   },
 ];
 
-// Floating hero cards. Slots follow the reference layout:
-// topLeft = image, midLeft = rating pill, bottomLeft = stat,
-// topRight = social post, bottomRight = product / ROAS card.
-const metaHeroCards: HeroCard[] = [
-  {
-    position: "topLeft",
-    variant: "image",
-    src: tashSocialImg.src,
-    alt: "Social commerce engagement creative",
-    timestamp: "High ROAS",
-  },
-  {
-    position: "midLeft",
-    variant: "rating",
-    stars: 5,
-  },
-  {
-    position: "bottomLeft",
-    variant: "stat",
-    label: "Cost Per Qualified Lead",
-    value: "-34%",
-  },
-  {
-    position: "topRight",
-    variant: "social",
-    src: saasPostImg.src,
-    alt: "High performing SaaS ad creative test",
-    likes: "4.8k",
-  },
-  {
-    position: "bottomRight",
-    variant: "product",
-    count: "3.8x",
-    unit: "ROAS",
-    subtitle: "Dynamic Product Ads",
-    price: "Catalog Ad",
-    src: tshirtAdImg.src,
-    alt: "Meta dynamic ecommerce product ad creative",
-  },
-];
+// ConversionHero floating cards cleared of unattributed performance figures
+const metaHeroCards: HeroCard[] = [];
 
 // Curated Meta Ecosystem Logos for Hero Trust Strip
 const metaHeroLogos: HeroLogo[] = [
@@ -422,7 +384,7 @@ const metaHeroLogos: HeroLogo[] = [
 
 export default function MetaAdsPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -431,11 +393,11 @@ export default function MetaAdsPage() {
         id="meta-ads-hero"
         h1={
           <>
-            Meta Ads Built Around the{" "}
+            Meta Ads Management for{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600">
-              Actions That Grow
+              Facebook and Instagram
             </span>{" "}
-            Your Business
+            Leads and Sales
           </>
         }
         description={metaAdsHero.description}
@@ -460,7 +422,6 @@ export default function MetaAdsPage() {
         h2={metaAdsPositioning.h2}
         intro={metaAdsPositioning.intro}
         body={metaAdsPositioning.points.map((p) => `${p.title}: ${p.description}`).join("\n\n")}
-        closingCopy="We plan Meta Ads with the entire customer journey in view—from thumb-stopping creative to post-click conversion and qualified sales feedback."
         imageSrc={metaOverviewImg}
         imageAlt="Meta advertising analytics and audience engagement dashboard"
         direction="left"
@@ -484,7 +445,7 @@ export default function MetaAdsPage() {
         intro={metaAdsObjectives.intro}
         cards={metaCampaignObjectivesCards}
         cta={{
-          text: "Book a Free Consultation",
+          text: "Get a Free Meta Ads Audit",
           href: "#meta-ads-contact",
         }}
       />
@@ -494,11 +455,11 @@ export default function MetaAdsPage() {
         id="campaign-creatives"
         variant="wall"
         direction="left" // "left" showcases creatives on the left; "right" on the right
-       eyebrow="META AD CREATIVE SHOWCASE"
-        h2="Creative that captures attention, communicates value, and drives action."
-        intro="Explore a range of static ad creatives designed for Facebook and Instagram, from attention grabbing hooks and product focused visuals to compelling offers and conversion led messaging. Every creative brings together the right message, visual direction, and call to action to help brands stand out in crowded feeds, connect with relevant audiences, and move potential customers toward the next step. These examples reflect how we approach creative development around campaign objectives, audience needs, and ongoing testing."
+        eyebrow="META AD CREATIVE SHOWCASE"
+        h2="Facebook and Instagram Ad Creative Examples"
+        intro="Static ads we've made for Facebook and Instagram, by industry. Each one pairs a clear message with a single next step."
         cta={{
-          label: "Get a free consultation",
+          label: "Get a Free Consultation",
           href: "#meta-ads-contact",
         }}
         speed={55}
@@ -512,6 +473,18 @@ export default function MetaAdsPage() {
         intro={metaAdsScope.intro}
         cards={metaAdsScope.items}
         scopeNote={metaAdsScope.scopeNote}
+      />
+
+      {/* 07B How Much Meta Ads Management Cost */}
+      <ServiceInvestment
+        id="meta-ads-cost"
+        eyebrow={metaAdsInvestment.eyebrow}
+        h2={metaAdsInvestment.h2}
+        intro={metaAdsInvestment.intro}
+        cards={metaAdsInvestment.factors}
+        closingCopy={metaAdsInvestment.note}
+        buttonText="Get a Free Meta Ads Audit"
+        buttonHref="#meta-ads-contact"
       />
 
       {/* 08 Practical Use Cases */}
@@ -565,9 +538,9 @@ export default function MetaAdsPage() {
       {/* 12 Technologies Ecosystem (Honeycomb Cluster) */}
       <ServiceTechnologySection
         id="meta-technologies"
-        eyebrow="PAID SOCIAL & ATTRIBUTION ECOSYSTEM"
-        h2="Platforms & Measurement Tools Engineered for Scale"
-        intro="From pixel telemetry and Conversions API to server-side tracking, CRM integration and multi-touch attribution, we deploy enterprise marketing technologies to optimize every ad dollar."
+        eyebrow="TOOLS"
+        h2="Meta Ads Tools We Use"
+        intro="The tools we use to run campaigns, track leads and sales, and report results."
         technologies={metaTechnologies}
         ctaText="Need server-side Conversions API, CRM sync or custom event measurement?"
         ctaButtonText="Discuss Your Project"
@@ -581,7 +554,6 @@ export default function MetaAdsPage() {
         h2={metaAdsMeasurement.h2}
         intro={metaAdsMeasurement.intro}
         cards={metaAdsMeasurement.items}
-        supportingNote={metaAdsMeasurement.technologyNote}
       />
 
            <ServiceWhyChooseUs
@@ -601,8 +573,8 @@ export default function MetaAdsPage() {
         <ServiceRelatedServices
         id="related-services"
         eyebrow="RELATED SERVICES"
-        h2="Integrated Digital Capabilities That Complement Our Meta Ads"
-        intro="Explore connected services across paid search, organic search visibility, high-converting landing pages, and lead attribution workflows."
+        h2="Services That Make Meta Ads Work Better"
+        intro="Explore connected services across paid search, organic search visibility, high-converting landing pages, creative, and lead attribution workflows."
         cards={metaAdsRelatedServices.map((s) => ({
           title: s.title,
           description: s.description,
@@ -631,7 +603,7 @@ export default function MetaAdsPage() {
       <ServiceFAQ
         id={metaAdsFaqs[0]?.question ? "meta-ads-faqs" : "faqs"}
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Everything You Need to Know About Meta Ads Management"
+        h2="Meta Ads Management FAQs"
         faqs={metaAdsFaqs}
       />
 
@@ -642,8 +614,6 @@ export default function MetaAdsPage() {
         h2={metaAdsFinalCta.h2}
         intro={metaAdsFinalCta.description}
         supportingCopy="Start with the business goal and customer economics. Campaign setup and scaling come next."
-        sectionSubtitle="Paid Social & Attribution Stack"
-        tools={metaFinalCtaTools}
       />
 
       {/* 22 Global Footer */}

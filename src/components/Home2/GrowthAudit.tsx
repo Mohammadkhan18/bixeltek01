@@ -110,16 +110,16 @@ export default function GrowthAudit({ onOpenAudit }: GrowthAuditProps) {
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
             <Zap className="w-3.5 h-3.5" />
-            <span>A PRACTICAL FIRST STEP</span>
+            <span>FREE DIGITAL GROWTH AUDIT</span>
           </div>
 
           <h2 
             className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.08] mb-6"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            Not sure where the biggest opportunity is?{' '}
+            Free Digital Growth Audit:{' '}
             <span className="text-[#8C45FF]">
-              Let’s find out.
+              Find Out What Is Holding Your Growth Back
             </span>
           </h2>
 
@@ -297,7 +297,7 @@ export default function GrowthAudit({ onOpenAudit }: GrowthAuditProps) {
                     className="px-7 py-3.5 rounded-xl bg-[#670EF7] hover:bg-[#8B45FF] text-white font-semibold text-sm tracking-wide transition-all duration-200 shadow-[0_8px_25px_rgba(103,14,247,0.35)] hover:shadow-[0_12px_32px_rgba(139,69,255,0.45)] inline-flex items-center justify-center gap-2 group cursor-pointer shrink-0"
                     style={{ fontFamily: "'Poppins', sans-serif" }}
                   >
-                    <span>Request an Initial Conversation</span>
+                    <span>Get My Free Audit</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </button>
                 </div>

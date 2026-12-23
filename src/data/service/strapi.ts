@@ -1,4 +1,4 @@
-﻿import type {
+import type {
   BreadcrumbItem,
   JumpLinkItem,
   ProblemCard,
@@ -74,7 +74,7 @@ export interface StrapiFinalCtaData {
 export const strapiMetadata: StrapiMetadata = {
   title: "Strapi Development Services | Headless CMS Development | Bixeltek",
   description:
-    "Build a Strapi-powered content platform with structured content models, API integrations, custom frontend development, migration planning and maintainable publishing workflows.",
+    "Strapi headless CMS development with Next.js or React: content models, APIs, previews, Arabic and English content, and migrations from WordPress or other CMSs.",
   keywords: [
     "Strapi development services",
     "Strapi development company",
@@ -121,13 +121,13 @@ export const strapiJumpLinks: JumpLinkItem[] = [
 
 export const strapiHero = {
   eyebrow: "STRAPI CMS & HEADLESS DEVELOPMENT",
-  h1: "Strapi Development Built Around Your Content and Applications",
+  h1: "Strapi and Headless CMS Development Built Around Your Content",
   p1:
     "When content needs to power more than one website - or needs a structure your team can manage reliably - a headless CMS can offer a more flexible foundation.",
   p2:
     "Bixeltek builds Strapi content models, APIs and frontend integrations around how your business publishes and uses information, from Next.js websites to application-backed content experiences.",
-  primaryButtonText: "Talk to an Expert",
-  primaryButtonHref: "#Contact-us",
+  primaryButtonText: "Plan My Headless CMS",
+  primaryButtonHref: "#contact-us",
   microcopy:
     "Planning a new headless website, connecting Strapi to an existing frontend or moving content from another CMS? Start with the content model and the job the system needs to do.",
 };
@@ -138,7 +138,7 @@ export const strapiHero = {
 
 export const strapiProblems: ProblemCard[] = [
   {
-    title: "Your Content Is Locked Into One Frontend",
+    title: "Your Content Can't Be Reused on Your App or Other Sites",
     description:
       "When the website and content system are tightly coupled, reusing the same information in an app or another digital experience can take extra work. A headless setup can separate content management from presentation when multi-channel delivery is a real requirement.",
   },
@@ -148,7 +148,7 @@ export const strapiProblems: ProblemCard[] = [
       "Generic fields can become difficult to manage when pages, products, locations or resources have different relationships and publishing needs. A considered Strapi content model makes those relationships explicit instead of leaving editors to work around the structure.",
   },
   {
-    title: "Editors Depend on Developers for Routine Changes",
+    title: "Your Team Needs a Developer for Every Content Change",
     description:
       "A flexible API alone does not create a good editorial workflow. Content types, components, permissions and preview need to be designed so editors can update approved content without accidentally breaking the frontend.",
   },
@@ -175,7 +175,7 @@ export const strapiProblems: ProblemCard[] = [
 
 export const strapiOverview = {
   eyebrow: "STRAPI HEADLESS CMS DEVELOPMENT",
-  h2: "A Content Platform Designed Around How Your Business Publishes",
+  h2: "What Is Strapi and What Does Strapi Development Include?",
   intro:
     "Strapi is an open-source headless CMS that lets teams manage structured content and expose it through APIs to websites, apps and other digital experiences. The frontend can be developed separately using the framework that fits the project.",
   body:
@@ -431,7 +431,7 @@ export const strapiProcess: StrapiProcessStage[] = [
 
 export const strapiWhyChoose: StrapiWhyChooseData = {
   eyebrow: "WHY BIXELTEK",
-  h2: "Strapi Development That Connects Content, APIs and Frontend",
+  h2: "Why Choose Bixeltek for Strapi Development",
   intro:
     "A useful headless CMS needs more than a working API. Its content model, editing workflow, frontend integration and deployment approach must fit together as one maintainable system.",
   points: [
@@ -467,10 +467,37 @@ export const strapiWhyChoose: StrapiWhyChooseData = {
     },
   ],
   closingCopy:
-    "The goal is a content system your team can operate and your applications can depend on - not complexity for its own sake.",
-  ctaText: "Talk to an Expert",
+    "The goal is a content system your team can operate and your apps can depend on - not complexity for its own sake.",
+  ctaText: "Plan My Headless CMS",
   ctaHref: "#contact-us",
 };
+
+export const strapiSelectedWork = [
+  {
+    title: "Bilingual Arabic & English Corporate Platform",
+    description:
+      "Saudi enterprise · Strapi + Next.js · Localized RTL/LTR content models with role-based publishing and draft previews.",
+    periodLabel: "Strapi + Next.js · Arabic/English",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Omnichannel Content Hub (Website + App)",
+    description:
+      "Multi-channel service brand · Strapi REST & GraphQL APIs powering both the marketing site and mobile app from one CMS.",
+    periodLabel: "Strapi · Multi-Channel API",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "WordPress to Strapi Content Migration",
+    description:
+      "Content-heavy platform · Structured migration of entries, media and relationships with 301 redirect verification.",
+    periodLabel: "Migration · Headless CMS",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+];
 
 // ============================================================
 // INVESTMENT FACTORS
@@ -542,9 +569,16 @@ export const strapiRelatedServices: RelatedServiceCard[] = [
   {
     title: "Custom-Coded Websites",
     description:
-      "Explore custom frontend and application development when the main requirement is a tailored digital experience beyond CMS configuration.",
+      "A fast, custom Next.js or React front end for your Strapi content.",
     linkText: "Explore Custom-Coded Websites",
-    destination: "/custom-coded-websites",
+    destination: "/services/web-design/custom-coded-websites",
+  },
+  {
+    title: "Mobile App Development",
+    description:
+      "iOS and Android apps that use the same Strapi content as your website.",
+    linkText: "Explore Mobile App Development",
+    destination: "/services/custom-app-development/mobile-app-development",
   },
   {
     title: "Ecommerce Development",
@@ -630,14 +664,24 @@ export const strapiFaqs: FAQItem[] = [
       "Timing depends on the content model, frontend page types, integrations, migration work, preview requirements and deployment setup. A small CMS integration differs substantially from a multi-channel platform, so a realistic estimate requires reviewing the scope first.",
   },
   {
-    question: "What affects the cost of Strapi development?",
+    question: "How much does Strapi development cost?",
     answer:
-      "Key factors include content-model complexity, frontend scope, custom APIs, integrations, migration, permissions, preview workflows, hosting, testing and handover. The estimate should distinguish essential launch requirements from optional later improvements.",
+      "A Strapi CMS with a Next.js website vs adding Strapi to an existing front end has different scopes. Cost depends on content-model complexity, front-end templates, custom APIs, languages, migration and hosting (Strapi Cloud or server hosting is separate). We confirm a fixed quote after reviewing your requirements.",
   },
   {
     question: "Does Strapi require ongoing maintenance?",
     answer:
       "Yes. The CMS, dependencies, frontend and hosting environment need appropriate updates, backups, security checks and monitoring. Responsibility for deployment, recovery and future changes should be clear before launch.",
+  },
+  {
+    question: "Can Strapi handle Arabic and English content?",
+    answer:
+      "Yes. Strapi's localization features let you manage Arabic and English versions of each item, and we build the front end for right-to-left and left-to-right layouts.",
+  },
+  {
+    question: "Strapi Cloud or self-hosted: which should we use?",
+    answer:
+      "Strapi Cloud is simpler to run. Your own server gives more control and can cost less at scale, but needs someone to maintain it. We'll recommend one based on your team and needs.",
   },
   {
     question: "Can you guarantee faster performance or higher search rankings with Strapi?",
@@ -653,7 +697,7 @@ export const strapiFaqs: FAQItem[] = [
 export const strapiFinalCta: StrapiFinalCtaData = {
   id: "contact-us",
   eyebrow: "PLANNING A STRAPI PROJECT?",
-  h2: "Let's Define the Right Content Architecture for Your Project",
+  h2: "Plan Your Headless CMS",
   description:
     "Tell us what your team needs to publish, which websites or applications will use the content and what your current CMS cannot handle. We can help define a practical scope for the content model, frontend integration and delivery workflow.",
   primaryCta: {

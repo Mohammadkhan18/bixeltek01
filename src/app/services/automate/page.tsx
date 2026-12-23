@@ -98,7 +98,7 @@ export default function AutomatePillarPage() {
 
   return (
     <PillarModalProvider>
-      <main className="min-h-screen bg-white">
+      <main className="min-h-screen bg-white w-full overflow-x-clip">
         <Header />
 
         {/* 01. Hero */}

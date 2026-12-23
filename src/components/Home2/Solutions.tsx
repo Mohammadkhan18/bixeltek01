@@ -10,6 +10,7 @@ interface Solution {
   title: string;
   description: string;
   items: string[];
+  ctaText: string;
   link: string;
   featured?: boolean;
 }
@@ -17,49 +18,80 @@ interface Solution {
 const solutions: Solution[] = [
   {
     number: '01',
-    label: 'BUILD',
-    title: 'Build',
+    label: 'MARKETING & GROWTH',
+    title: 'Digital Marketing: Google Ads, SEO and Meta Ads',
     description:
-      'Digital platforms that earn trust, support your customer journey and give your business a stronger foundation for growth.',
-    items: [
-      'Websites & redesigns',
-      'Ecommerce — Shopify, WooCommerce & headless',
-      'Web & mobile applications',
-      'APIs & integrations',
-      'Custom CRMs & internal tools',
-    ],
-    link: '/services/build',
-  },
-  {
-    number: '02',
-    label: 'GROW',
-    title: 'Grow',
-    description:
-      'Performance marketing and search strategies designed to turn the right demand into qualified enquiries, customers and revenue.',
+      'Campaigns and search work that bring in enquiries and sales you can measure, with tracking that shows which channel paid for itself.',
     items: [
       'Google Ads management',
+      'SEO and local SEO',
       'Meta Ads',
-      'SEO & Local SEO',
-      'Conversion tracking & analytics',
-      'Landing pages & CRO',
+      'Analytics and conversion tracking',
+      'Conversion rate optimization',
     ],
+    ctaText: 'Explore Digital Marketing Services',
     link: '/services/grow',
     featured: true,
   },
   {
-    number: '03',
-    label: 'AUTOMATE',
-    title: 'Automate',
+    number: '02',
+    label: 'WEB DEVELOPMENT',
+    title: 'Website Design and Development',
     description:
-      'Connected systems that reduce manual work, respond faster and help your team capture more of the opportunities already coming in.',
+      'Business websites that explain what you do, load fast and turn visitors into enquiries, built on WordPress, Strapi or custom code.',
     items: [
-      'AI automation',
-      'Content generation',
-      'CRM & workflow automation',
-      'Reporting dashboards',
-      'Lead follow-up systems',
+      'Website design and redesign',
+      'Custom-coded websites',
+      'WordPress development',
+      'Strapi headless CMS',
+      'Web applications',
     ],
-    link: '/services/automate',
+    ctaText: 'Explore Web Design & Development',
+    link: '/services/web-design',
+  },
+  {
+    number: '03',
+    label: 'ECOMMERCE',
+    title: 'Ecommerce Development',
+    description:
+      'Online stores that make products easy to find and buy, with payments and shipping set up for your market.',
+    items: [
+      'Shopify development',
+      'WooCommerce development',
+      'Headless commerce',
+      'Payment gateway integration',
+    ],
+    ctaText: 'Explore Ecommerce Development',
+    link: '/services/ecommerce-development',
+  },
+  {
+    number: '04',
+    label: 'APPS & AUTOMATION',
+    title: 'Apps, Automation and System Integrations',
+    description:
+      'Mobile apps, custom software and connected systems that cut manual work and keep your customer and order data in one place.',
+    items: [
+      'Mobile apps (Flutter and React Native)',
+      'Web applications and portals',
+      'ERP and CRM integrations',
+      'Workflow, WhatsApp and AI automation',
+      'Security and infrastructure',
+    ],
+    ctaText: 'Explore Custom App Development',
+    link: '/services/custom-app-development',
+  },
+  {
+    number: '05',
+    label: 'CREATIVE & CONTENT',
+    title: 'Creative and Content',
+    description:
+      'Ad creatives, graphics and content that keep your brand consistent across ads, social media and your website.',
+    items: [
+      'Graphic design',
+      'Content creation',
+    ],
+    ctaText: 'Explore Graphic Design',
+    link: '/services/graphic-design',
   },
 ];
 
@@ -92,28 +124,26 @@ export default function Solutions() {
             className="mb-3 block text-xs font-bold uppercase tracking-[0.2em] text-[#670EF7]"
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
-            HOW WE HELP BUSINESSES GROW
+            OUR SERVICES
           </span>
 
           <h2
             className="text-3xl font-extrabold tracking-tight text-[#08080C] sm:text-4xl md:text-5xl lg:text-6xl"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            Everything You Need to Launch, Grow & Scale Online.
+            Digital Services to Build, Market and Run Your Business Online
           </h2>
 
           <p
             className="mx-auto mt-5 max-w-4xl text-base leading-relaxed text-neutral-600 sm:text-lg"
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
-            From building your digital foundation to generating demand and
-            connecting the systems behind it, we bring the right capabilities
-            together around what your business needs next.
+            Choose one service or bring them together. Each one is planned around what your business needs next: more enquiries, more online sales, or less manual work behind the scenes.
           </p>
         </div>
 
         {/* Solution Cards */}
-        <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-3 lg:gap-7">
+        <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-7">
           {solutions.map((solution) => {
             const isFeatured = solution.featured;
 
@@ -221,23 +251,13 @@ export default function Solutions() {
                     }`}
                     style={{ fontFamily: "'Poppins', sans-serif" }}
                   >
-                    Explore {solution.title}
+                    {solution.ctaText}
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </div>
               </div>
             );
           })}
-        </div>
-
-        {/* Closing statement */}
-        <div className="mt-12 text-center sm:mt-16">
-          <p
-            className="text-xs font-medium uppercase tracking-[0.16em] text-neutral-400 sm:text-sm"
-            style={{ fontFamily: "'Poppins', sans-serif" }}
-          >
-            Build the foundation. Generate demand. Connect what happens next.
-          </p>
         </div>
       </div>
     </section>

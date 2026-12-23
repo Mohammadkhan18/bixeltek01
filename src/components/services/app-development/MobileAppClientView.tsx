@@ -7,8 +7,11 @@ import { MicrosoftBooking } from "@/components/DentalMarketing/Variant_C/Microso
 // Generic Reusable Service Components
 import {
   ServiceHero,
+  ServiceSelectedWork,
+  ServiceProblemSection,
   ServiceOverviewSection,
   ServiceScopeSection,
+  ServiceInvestment,
   ServiceContentPanels,
   ServiceProcess,
   ServiceWhyChooseUs,
@@ -31,10 +34,13 @@ import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA
 interface MobileAppClientViewProps {
   hero: any;
   overview: any;
+  selectedWork: any[];
+  problems: any[];
   scope: any[];
   relatedServices: any[];
   systems: any[];
   useCases: any[];
+  investmentFactors: any[];
   experienceSection: any;
   process: any[];
   whyChoose: any;
@@ -50,10 +56,13 @@ interface MobileAppClientViewProps {
 export default function MobileAppClientView({
   hero,
   overview,
+  selectedWork,
+  problems,
   scope,
   relatedServices,
   systems,
   useCases,
+  investmentFactors,
   experienceSection,
   process,
   whyChoose,
@@ -83,7 +92,7 @@ export default function MobileAppClientView({
 
   return (
     <>
-      <main className="bg-[#08080C] min-h-screen">
+      <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
         {/* 01 Global Header */}
         <Header />
 
@@ -96,9 +105,7 @@ export default function MobileAppClientView({
           primaryButtonText={hero.primaryButtonText}
           primaryButtonHref={hero.primaryButtonHref}
           microcopy={hero.microcopy}
-          visualTagSubtitle="Mobile Engineering"
           visualTagTitle="iOS · Android · Cross-Platform"
-          visualBadgeText="Production Ready"
           visualImage={heroImg}
         />
 
@@ -120,45 +127,68 @@ export default function MobileAppClientView({
           direction="left"
         />
 
+        {/* 05b Apps We've Built */}
+        <ServiceSelectedWork
+          id="apps-we-built"
+          eyebrow="OUR WORK"
+          h2="Mobile Apps We've Built"
+          intro="iOS and Android applications built for customer bookings, field operations and product launches."
+          cards={selectedWork}
+          emptyStateCtaText="See All Case Studies"
+          emptyStateCtaHref="/case-studies"
+        />
+
+        {/* 06 Problems an App Solves */}
+        <ServiceProblemSection
+          id="when-you-need-an-app"
+          eyebrow="WHEN YOU NEED AN APP"
+          h2="When Your Business Needs a Mobile App"
+          intro="Common situations where a dedicated iOS and Android app solves what a website or spreadsheet cannot."
+          cards={problems}
+          gridCols={2}
+        />
+
         {/* 07 What Our App Development Work Covers with Dynamic Booking Calendar CTA */}
         <ServiceScopeSection
           id="what-we-build"
           eyebrow="WHAT OUR APP DEVELOPMENT WORK COVERS"
-          h2="End-to-End Application Engineering From Discovery to Store Release"
+          h2="Mobile App Development Services We Offer"
           intro="We handle the complete product lifecycle, combining mobile product definition, user experience, application architecture, API integration and store release."
           cards={scope}
-          scopeNote="Every engagement is structured around your specific product requirements, platform target, device capabilities and integration roadmap."
-          ctaText="Book a 1-on-1 Consultation"
+          ctaText="Discuss My App"
           ctaVariant="purple"
           onCtaClick={handleOpenBooking}
         />
 
-        <ServiceRelatedServices
-          id="related-services"
-          eyebrow="CONNECTED CAPABILITIES"
-          h2="Digital Services That Complement Your Mobile Application"
-          intro="Mobile products frequently connect with websites, online stores, search visibility, paid campaigns, and analytical reporting across your digital ecosystem."
-          cards={relatedServices}
+        <ServiceUseCaseSection
+          id="app-types"
+          eyebrow="APP TYPES"
+          h2="Types of Mobile Apps We Build"
+          intro="From customer-facing services and marketplace platforms to internal tools and product MVPs, we structure mobile engineering around how the application will be used in practice."
+          cards={useCases}
+          badgeLabel="App Type"
+          examplesTitle="Common Applications"
         />
 
         {/* 10 Systems & Integrations */}
         <AppSystemsSection
           id="systems-integrations"
           eyebrow="SYSTEMS & INTEGRATIONS"
-          h2="A Mobile App Must Seamlessly Connect to Your Operational Infrastructure"
-          intro="Mobile development is more than front-end screens. The application relies on secure backend APIs, identity management, payment processing, push messaging, databases and third-party services to function in the real world."
+          h2="Backend, Payments and Integrations Your App Connects To"
+          intro="An app is more than screens. It depends on secure APIs, sign-in, payments, notifications, databases and third-party services to work in the real world."
           cards={systems}
-          supportingNote="A mobile application does not live in isolation. Its durability and usability depend directly on how securely and efficiently it connects to your existing business workflows, databases, and operational systems."
         />
 
-        <ServiceUseCaseSection
-          id="app-types"
-          eyebrow="WHAT WE BUILD / APP TYPES"
-          h2="Mobile Applications Designed Around Distinct Business Contexts"
-          intro="From customer-facing services and marketplace platforms to internal tools and product MVPs, we structure mobile engineering around how the application will be used in practice."
-          cards={useCases}
-          badgeLabel="Context"
-          examplesTitle="Common Applications"
+        {/* 10b How Much Does Mobile App Development Cost? */}
+        <ServiceInvestment
+          id="investment"
+          eyebrow="PRICING"
+          h2="How Much Does Mobile App Development Cost?"
+          intro="An MVP for iOS and Android vs a full customer app with a back end and payments are scoped around your screens, roles, backend and integrations. App store fees and hosting are separate."
+          cards={investmentFactors}
+          closingCopy="We confirm a fixed quote and timeline after reviewing your product scope and integrations."
+          buttonText="Get a Fixed Quote"
+          buttonHref="#plan-project"
         />
 
         {/* 11 Mobile Experience */}
@@ -178,20 +208,14 @@ export default function MobileAppClientView({
         <ServiceProcess
           id="app-process"
           eyebrow="OUR PROCESS"
-          h2="A Disciplined Development Cycle From Definition to Iterative Growth"
-          intro="We structure development into transparent phases, ensuring requirements, user flows, architecture and integrations are verified before and after release."
+          h2="How We Build Your Mobile App"
+          intro="We work in clear stages, so requirements, user journeys, structure and integrations are checked before and after release."
           stages={process.map((stage: any) => ({
             stageNumber: stage.number,
             title: stage.title,
             description: stage.description,
           }))}
-          supportingParagraph="Effective mobile development requires continuous alignment between product requirements, user experience, and technical implementation."
-        />
-
-        {/* 13 Why Bixeltek */}
-        <ServiceWhyChooseUs
-          id="why-bixeltek"
-          data={whyChoose}
+          supportingParagraph="What We Need From You: A product owner who can review builds every week, and your App Store and Google Play developer accounts."
         />
 
         {/* 16 Post Launch (Beyond the First Release) */}
@@ -202,19 +226,30 @@ export default function MobileAppClientView({
           intro={postLaunch.intro}
           items={postLaunch.points}
           image={heroImg}
-          ctaText="Plan My App Project"
+          ctaText="Discuss My App"
           ctaHref="#plan-project"
-          browserUrl="app.bixeltek.com/release-monitoring"
-          statusText="Active Telemetry"
-          badgeSubtitle="Continuous Product Evolution"
-          badgeTitle="Iterative Engineering · Telemetry Ready"
+        />
+
+        {/* 13 Why Bixeltek */}
+        <ServiceWhyChooseUs
+          id="why-bixeltek"
+          data={whyChoose}
+        />
+
+        {/* 17 Related Services */}
+        <ServiceRelatedServices
+          id="related-services"
+          eyebrow="RELATED SERVICES"
+          h2="Mobile App Development Services by Technology"
+          intro="Explore Flutter, React Native, web applications and analytics tracking across our app development services."
+          cards={relatedServices}
         />
        
         {/* 18 FAQs */}
         <ServiceFAQ
           id="faqs"
           eyebrow="FREQUENTLY ASKED QUESTIONS"
-          h2="Frequently Asked Questions About Mobile App Development"
+          h2="Mobile App Development FAQs"
           faqs={faqs}
         />
 
@@ -224,8 +259,6 @@ export default function MobileAppClientView({
           eyebrow={finalCta.eyebrow}
           h2={finalCta.h2}
           intro={finalCta.description}
-          sectionSubtitle="Mobile Engineering & Architecture Stack"
-          tools={techStack}
         />
 
         {/* 20 Global Footer */}

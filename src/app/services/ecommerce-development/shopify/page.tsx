@@ -19,6 +19,7 @@ import {
   shopifyTechnologies,
   shopifyProcess,
   shopifyWhyChoose,
+  shopifySelectedWork,
   shopifyInvestmentFactors,
   shopifyRelatedServices,
   shopifyFaqs,
@@ -96,37 +97,31 @@ export const dynamic = "force-dynamic";
 // Technology Stack Adaptations for Honeycomb Section
 const shopifyHoneycombTech: TechnologyItem[] = [
   {
-    name: "Shopify OS 2.0",
+    name: "Online Store 2.0",
     icon: <SiShopify />,
     iconColor: "text-[#95BF47]",
-    href: "https://shopify.dev/docs/themes",
   },
   {
     name: "Liquid Templates",
     icon: <Code2 className="w-full h-full text-blue-500" />,
-    href: "https://shopify.dev/docs/api/liquid",
   },
   {
     name: "GraphQL Storefront API",
     icon: <Cpu className="w-full h-full text-pink-500" />,
-    href: "https://shopify.dev/docs/api/storefront",
   },
   {
     name: "Checkout Extensibility",
     icon: <ShoppingBag className="w-full h-full text-purple-500" />,
-    href: "https://shopify.dev/docs/apps/checkout",
   },
   {
     name: "Google Analytics 4",
     icon: <SiGoogleanalytics />,
     iconColor: "text-[#E37400]",
-    href: "https://analytics.google.com",
   },
   {
     name: "Google Tag Manager",
     icon: <SiGoogletagmanager />,
     iconColor: "text-[#246FDB]",
-    href: "https://tagmanager.google.com",
   },
   {
     name: "Meta Conversions API",
@@ -189,7 +184,7 @@ const shopifyCtaTools: TechStackItem[] = [
 
 export default function ShopifyDevelopmentPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       <Header/>
 
       {/* 02 Hero Section */}
@@ -202,9 +197,7 @@ export default function ShopifyDevelopmentPage() {
         primaryButtonHref={shopifyHero.primaryButtonHref}
         microcopy={shopifyHero.microcopy}
         visualImage={shopifyHeroImg}
-        visualTagSubtitle="Shopify Storefront Delivery"
-        visualTagTitle="Theme Customization · Integrations · Architecture"
-        visualBadgeText="Production Tested"
+        visualTagTitle="Theme Customization · Integrations · Migration"
       />
 
       {/* 03 Client Trust Marquee */}
@@ -222,23 +215,34 @@ export default function ShopifyDevelopmentPage() {
         direction="left"
       />
 
+      {/* 04 Shopify Stores We've Built */}
+      <ServiceSelectedWork
+        id="shopify-work"
+        eyebrow="OUR WORK"
+        h2="Shopify Stores We've Built"
+        intro="Shopify storefronts, migrations and custom integrations built around how brands sell and fulfil orders."
+        cards={shopifySelectedWork}
+        emptyStateCtaText="See All Case Studies"
+        emptyStateCtaHref="/case-studies"
+      />
 
-         <ServiceRelatedServices
-        id="related-services"
-        eyebrow="RELATED SERVICES"
-        h2="Connected Digital Capabilities That Complement Your Store"
-        intro="An online store flourishes when web development, search visibility, paid ad attribution, and conversion rate optimization work together seamlessly."
-        cards={shopifyRelatedServices}
+      {/* 05 Shopify Problems We Fix */}
+      <ServiceProblemSection
+        id="shopify-challenges"
+        eyebrow="PROBLEMS WE FIX"
+        h2="Shopify Problems We Fix"
+        intro="Most Shopify bottlenecks come from slow theme code, overlapping apps, or disconnected inventory and tracking."
+        cards={shopifyProblems}
+        gridCols={2}
       />
 
       {/* 09 Capabilities / Scope of Work */}
       <ServiceScopeSection
         id="shopify-capabilities"
         eyebrow="SHOPIFY DEVELOPMENT SCOPE"
-        h2="Technical Scope of Work Across Storefronts, Migrations & APIs"
-        intro="We handle store setups, deep theme refactors, migration continuity, and systems integration with a focus on code maintainability and commercial reliability."
+        h2="Shopify Development Services We Offer"
+        intro="Store setup, theme customization, custom sections, migrations, integrations and SEO-ready builds."
         cards={shopifyScope}
-        scopeNote="Every project is scoped around your catalogue hierarchy, operational systems, and commerce goals—avoiding unnecessary bespoke code where native configuration suffices."
       />
 
       {/* 10 Practical Shopify Use Cases */}
@@ -246,30 +250,22 @@ export default function ShopifyDevelopmentPage() {
         <ServiceUseCaseSection
           id="shopify-use-cases"
           eyebrow="SHOPIFY STORE SCENARIOS"
-          h2="Practical Store Scenarios Where Shopify Excels"
-          intro="From direct-to-consumer store launches to catalogue expansions and operational systems sync, we build around how your business sells."
+          h2="When Shopify Is the Right Platform"
+          intro="From new brand launches to growing catalogues and connected operations, these are the situations where Shopify works best."
           cards={shopifyUseCases}
         />
       )}
 
-      {/* 11 Implementation Decisions & Trade-Offs (Editorial Split - 4 Panels) */}
-      <ServiceContentPanels
-        id="shopify-decisions"
-        eyebrow="ARCHITECTURAL TRADE-OFFS"
-        h2="The Key Implementation Decisions Behind a Reliable Shopify Store"
-        intro="We evaluate your store's requirements, platform limitations and long-term maintenance needs before choosing the right implementation approach."
-        panels={shopifyImplementationDecisions.map((d) => ({
-          title: d.title,
-          description: `${d.context} ${d.consideration}`,
-        }))}
-        image={shopifyPanels}
-        imageAlt="Shopify implementation decision architecture"
-        direction="right"
-        supportingLink={{
-          text: "Explore Our Ecommerce Development Solutions",
-          destination: "/services/ecommerce-development",
-        }}
-        supportingNote="We choose the simplest maintainable solution that meets your business requirements."
+      {/* 10b How Much Does a Shopify Store Cost? */}
+      <ServiceInvestment
+        id="investment"
+        eyebrow="PRICING"
+        h2="How Much Does a Shopify Store Cost?"
+        intro="A Shopify store on a customized theme, a custom theme build, or a platform migration is scoped around your catalogue, integrations and store features. Shopify's own plan and app fees are paid separately."
+        cards={shopifyInvestmentFactors}
+        closingCopy="We confirm a fixed quote and timeline after reviewing your store scope and integrations."
+        buttonText="Get a Fixed Quote"
+        buttonHref="#final-cta"
       />
 
       {/* 12 Shopify vs Custom-Coded Ecommerce Comparison */}
@@ -285,24 +281,44 @@ export default function ShopifyDevelopmentPage() {
         customCodedBestFor={shopifyPlatformComparison.customCodedBestFor}
         closingNote={shopifyPlatformComparison.closingNote}
         pillarHref="/services/ecommerce-development"
-        pillarText="Explore Ecommerce Architecture"
-        customEcommerceHref="/custom-coded-websites"
-        customEcommerceText="Explore Custom Coded Websites"
+        pillarText="Explore Ecommerce Development"
+        customEcommerceHref="/services/web-design/custom-coded-websites"
+        customEcommerceText="Explore Custom-Coded Websites"
+      />
+
+      {/* 11 Implementation Decisions & Trade-Offs (Editorial Split - 4 Panels) */}
+      <ServiceContentPanels
+        id="shopify-decisions"
+        eyebrow="BEFORE WE BUILD"
+        h2="Four Decisions to Make Before Building a Shopify Store"
+        intro="We look at your store's needs, Shopify's limits and long-term upkeep before choosing how to build."
+        panels={shopifyImplementationDecisions.map((d) => ({
+          title: d.title,
+          description: `${d.context} ${d.consideration}`,
+        }))}
+        image={shopifyPanels}
+        imageAlt="Shopify implementation decision architecture"
+        direction="right"
+        supportingLink={{
+          text: "Explore Our Ecommerce Development Solutions",
+          destination: "/services/ecommerce-development",
+        }}
+        supportingNote="We choose the simplest solution that meets your needs and is easy to maintain."
       />
 
       {/* 14 Technology & Integration Ecosystem (Honeycomb Cluster) */}
       <TechnologiesSection
         id="shopify-integrations"
         eyebrow="TECHNOLOGY & INTEGRATIONS"
-        h2="Connected Systems Built on Shopify's Modern Architecture"
-        intro="We connect your Shopify storefront to your ERP, CRM, fulfilment, and analytics infrastructure via standard APIs, webhooks, and theme app extensions."
+        h2="Shopify Integrations: ERP, CRM, Shipping and Analytics"
+        intro="We connect your Shopify store to your ERP, CRM, fulfilment and analytics tools through Shopify's APIs, webhooks and app extensions."
         technologies={shopifyHoneycombTech}
         centerTitle="Shopify Core"
-        centerSubtitle="OS 2.0 & APIs"
+        centerSubtitle="Online Store 2.0"
         centerIcon={<SiShopify className="text-white" />}
-        ctaTitle="Have proprietary or third-party systems?"
-        ctaText="We connect custom APIs, ERP software, and marketing platforms directly into Shopify's event ecosystem."
-        ctaButtonText="Get In Touch"
+        ctaTitle="Have your own or third-party systems?"
+        ctaText="We connect custom APIs, ERP software and marketing tools directly to Shopify."
+        ctaButtonText="Get in Touch"
         ctaHref="#final-cta"
       />
 
@@ -310,14 +326,14 @@ export default function ShopifyDevelopmentPage() {
       <ServiceProcess
         id="shopify-process"
         eyebrow="OUR DELIVERY PROCESS"
-        h2="A Methodical, Step-by-Step Shopify Implementation Workflow"
-        intro="From requirement analysis through schema structure and payment verification, our workflow ensures seamless launch delivery."
+        h2="How We Build Your Shopify Store"
+        intro="From understanding your needs to testing payments and launch, each step keeps the build on track."
         stages={shopifyProcess.map((p) => ({
           stageNumber: p.number,
           title: p.title,
           description: p.description,
         }))}
-        supportingParagraph="We believe disciplined launch checks, staging validation, and documented handovers are the foundations of long-term store stability."
+        supportingParagraph="What We Check Before Launch: We run launch checks in a staging copy and document the handover, because those are what keep a store stable long after launch."
       />
 
       {/* 16 Why Choose Bixeltek */}
@@ -328,17 +344,32 @@ export default function ShopifyDevelopmentPage() {
           h2: shopifyWhyChoose.h2,
           intro: shopifyWhyChoose.intro,
           image: whyChooseShopifyImg,
-          points: shopifyWhyChoose.points.map((pt) => ({ title: pt.title })),
+          points: shopifyWhyChoose.points.map((pt) => ({
+            title: pt.title,
+            description: pt.description,
+          })),
           closingCopy: shopifyWhyChoose.closingCopy,
+          ctaText: "Plan My Shopify Store",
+          ctaHref: "#final-cta",
         }}
         defaultImage={whyChooseShopifyImg}
+      />
+
+      {/* 18 Related Services (Moved below Why Bixeltek) */}
+      <ServiceRelatedServices
+        id="related-services"
+        eyebrow="RELATED SERVICES"
+        h2="Services Related to Shopify Development"
+        intro="Explore related services across ecommerce development, WooCommerce, payment gateways, paid acquisition, CRO and web design."
+        cards={shopifyRelatedServices}
+        gridCols={3}
       />
 
       {/* 20 FAQs */}
       <ServiceFAQ
         id="faqs"
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Everything You Need to Know About Shopify Development with Bixeltek"
+        h2="Shopify Development FAQs"
         faqs={shopifyFaqs}
       />
 
@@ -348,8 +379,6 @@ export default function ShopifyDevelopmentPage() {
         eyebrow={shopifyFinalCta.eyebrow}
         h2={shopifyFinalCta.h2}
         intro={shopifyFinalCta.description}
-        sectionSubtitle="Technology & Verification Architecture"
-        tools={shopifyCtaTools}
       />
     <Footer/>
     </main>

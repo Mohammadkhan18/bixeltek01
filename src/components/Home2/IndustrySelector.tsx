@@ -9,51 +9,63 @@ import dentalImg from '@/assets/digital marketing for health care practices.jpg'
 import localServiceImg from '@/assets/digital marketing for roofing industries.jpg';
 import ecommerceImg from '@/assets/ecommerce.png';
 import b2bImg from '@/assets/campaign-creators-gMsnXqILjp4-unsplash.jpg';
+import realEstateImg from '@/assets/real-estate.jpg';
 
 const industries = [
   {
     id: 0,
-    title: 'B2B & Established Businesses',
-    focus: 'Complex Offers & Long Cycles',
-    description:
-      'When the offer is complex or the buying cycle is long, the website must do more than look credible. We help businesses explain their value, guide prospective buyers toward an enquiry and connect that journey with the teams responsible for follow-up.',
-    cta: 'Discuss Your Project',
-    link: '/contact-us',
-    image: b2bImg,
-    tag: 'B2B & Established'
-  },
-  {
-    id: 1,
-    title: 'Dental & Healthcare',
+    title: 'Dental and Healthcare Clinics',
     focus: 'Trust & Local Demand',
     description:
-      'Choosing a dentist or clinic takes trust. We build practice websites, run Google Ads and Meta Ads, and manage local SEO for dental and healthcare practices across Canada, the US and India.',
-    cta: 'See our dental work',
+      'Patients choose a dentist or clinic on trust. We build practice websites, run Google Ads and Meta Ads, and manage local SEO for dental and healthcare practices across Canada, the US and India, so the right patients find you and book.',
+    cta: 'Dental marketing',
     link: '/industries/dental-marketing-agency',
     image: dentalImg,
     tag: 'Healthcare'
   },
   {
+    id: 1,
+    title: 'Home and Local Services',
+    focus: 'Location Pages & Inbound',
+    description:
+      'Help customers find the right service in the right place and call the right team. We connect location pages, local SEO, Google Ads and call tracking for HVAC, plumbing and landscaping businesses.',
+    cta: 'Marketing for home services',
+    link: '/industries/hvac',
+    image: localServiceImg,
+    tag: 'Local Services'
+  },
+  {
     id: 2,
-    title: 'Ecommerce & Consumer Brands',
+    title: 'Real Estate, Construction and Legal',
+    focus: 'Complex Offers & Long Cycles',
+    description:
+      'When the offer is complex or the buying cycle is long, the website has to do more than look credible. We help you explain your projects or services, guide buyers toward an enquiry and pass every lead to the right person to follow up.',
+    cta: 'Real estate marketing',
+    link: '/industries/real-estate',
+    image: realEstateImg,
+    tag: 'Real Estate & B2B'
+  },
+  {
+    id: 3,
+    title: 'Ecommerce and D2C Brands',
     focus: 'Storefront to Scale',
     description:
-      'From a new brand’s first store to a growing catalogue that needs a better platform, we design commerce experiences that connect product discovery, buying and the operations behind every order.',
-    cta: 'Explore Ecommerce Solutions',
-    link: '/services/ecommerce-development',
+      'From a new brand’s first store to a growing catalogue that has outgrown its platform, we build stores and run campaigns that connect product discovery, checkout and the operations behind every order.',
+    cta: 'Ecommerce for retail brands',
+    link: '/industries/retail',
     image: ecommerceImg,
     tag: 'Ecommerce'
   },
   {
-    id: 3,
-    title: 'Local & Multi-Location Services',
-    focus: 'Location Pages & Inbound',
+    id: 4,
+    title: 'Technology, Manufacturing and Energy',
+    focus: 'Systems & Long Sales Cycles',
     description:
-      'Help customers find the right service in the right place, understand why they should choose you and contact the right team. We connect location pages, local SEO, Google Ads and enquiry handling around that journey.',
-    cta: 'Explore Local Growth Solutions',
-    link: '/local-seo',
-    image: localServiceImg,
-    tag: 'Local Services'
+      'Established companies modernising how they work: ERP and CRM integrations, custom portals, secure infrastructure and websites that support long B2B sales cycles.',
+    cta: 'Manufacturing',
+    link: '/industries/manufacturing',
+    image: b2bImg,
+    tag: 'Industrial & Tech'
   },
 ];
 
@@ -91,7 +103,7 @@ export default function IndustrySelector() {
             >
               <Sparkles className="w-3.5 h-3.5 text-[#8C45FF]" />
               <span className="text-xs md:text-sm font-semibold tracking-wider uppercase text-neutral-300">
-                WHO WE WORK WITH
+                INDUSTRIES WE SERVE
               </span>
             </div>
 
@@ -99,7 +111,7 @@ export default function IndustrySelector() {
               className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.05] mb-6"
               style={{ fontFamily: "'Inter', sans-serif" }}
             >
-              Different businesses. A solution shaped around yours.
+              Industries We Serve
             </h2>
             <p 
               className="text-base sm:text-lg md:text-xl text-[#A1A1AA] font-normal leading-relaxed"
@@ -264,6 +276,18 @@ export default function IndustrySelector() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* View all industries CTA */}
+        <div className="mt-12 text-center">
+          <Link
+            href="/industries"
+            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-white/20 hover:border-[#8C45FF] bg-white/5 hover:bg-[#670EF7] text-white font-semibold text-sm transition-all duration-200"
+            style={{ fontFamily: "'Poppins', sans-serif" }}
+          >
+            <span>View all industries</span>
+            <ArrowUpRight className="w-4 h-4" />
+          </Link>
         </div>
 
       </div>

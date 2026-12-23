@@ -54,9 +54,9 @@ export interface WebApplicationsFinalCtaData {
 }
 
 export const webApplicationsMetadata: WebApplicationsMetadata = {
-  title: "Web Application Development Services | Bixeltek",
+  title: "Web Application Development: Portals, Internal Tools & Dashboards | Bixeltek",
   description:
-    "Build custom web applications around your business workflows, users and data with considered UX, API integrations and maintainable development.",
+    "Custom web applications for your team and customers: client portals, internal tools, approval workflows and dashboards, connected to the systems you already use.",
   keywords: [
     "web application development",
     "custom web application development",
@@ -98,12 +98,12 @@ export const webApplicationsJumpLinks: JumpLinkItem[] = [
 
 export const webApplicationsHero = {
   eyebrow: "CUSTOM WEB APPLICATION DEVELOPMENT",
-  h1: "Web Applications Built Around How Your Business Works",
+  h1: "Web Application Development Built Around How Your Business Works",
   p1:
     "When a website needs to do more than present information, a web application can bring your workflows, users and business data into one practical digital experience.",
   p2:
     "Bixeltek designs and develops custom web applications for defined business needs - from internal portals and customer-facing tools to workflow systems and API-connected platforms.",
-  primaryButtonText: "Talk to an Expert",
+  primaryButtonText: "Discuss My Web App",
   primaryButtonHref: "#final-cta",
   secondaryLinkText: "Explore Web Design & Development",
   secondaryLinkHref: "/services/web-design",
@@ -117,7 +117,7 @@ export const webApplicationsHero = {
 
 export const webApplicationsOverview = {
   eyebrow: "WHAT IS A WEB APPLICATION?",
-  h2: "A Digital Tool Designed to Help People Get Work Done",
+  h2: "What Is a Web Application (and How Is It Different From a Website)?",
   intro:
     "A web application is an interactive browser-based system that lets people complete tasks, manage information or use business functionality - not just read pages. It may include accounts, dashboards, forms, permissions, data workflows or connections to other services.",
   body:
@@ -252,7 +252,7 @@ export const webApplicationsProcess: WebApplicationsProcessStage[] = [
 
 export const webApplicationsWhyChoose: WebApplicationsWhyChooseData = {
   eyebrow: "WHY BIXELTEK",
-  h2: "A Practical Application, Not Features for the Sake of Features",
+  h2: "Why Choose Bixeltek for Web Application Development",
   intro:
     "A useful web application starts with a clear workflow and a realistic scope. The interface, data model, permissions and integrations should work together to help people complete tasks reliably.",
   points: [
@@ -290,25 +290,39 @@ export const webApplicationsWhyChoose: WebApplicationsWhyChooseData = {
 
 export const webApplicationsRelatedServices: RelatedServiceCard[] = [
   {
+    title: "Custom App Development",
+    description:
+      "All our app services, from browser-based web applications to iOS and Android mobile apps.",
+    linkText: "Explore Custom App Development",
+    destination: "/services/custom-app-development",
+  },
+  {
     title: "Web Design & Development",
     description:
-      "For business websites focused on communicating your offer, presenting services and generating enquiries, start with the main web development service.",
+      "For business websites that explain your services and bring in enquiries.",
     linkText: "Explore Web Design & Development",
     destination: "/services/web-design",
   },
   {
     title: "Custom-Coded Websites",
     description:
-      "Explore custom-coded website development when you need a tailored public-facing website or frontend experience.",
+      "A fast, custom Next.js front end for your public-facing website.",
     linkText: "Explore Custom-Coded Websites",
-    destination: "/custom-coded-websites",
+    destination: "/services/web-design/custom-coded-websites",
   },
   {
-    title: "Custom CMS Websites",
+    title: "Strapi Headless CMS",
     description:
-      "For content-heavy websites that need structured editing and publishing workflows, compare a custom CMS approach.",
-    linkText: "Explore Custom CMS Websites",
-    destination: "/custom-cms-websites",
+      "Structured content that feeds your website, web application and other screens through an API.",
+    linkText: "Explore Strapi CMS",
+    destination: "/services/web-design/strapi",
+  },
+  {
+    title: "Workflow and CRM Automation",
+    description:
+      "Automate the steps around your application, such as lead routing, reminders and follow-ups.",
+    linkText: "Explore Automation",
+    destination: "/services/automation",
   },
 ];
 
@@ -340,7 +354,32 @@ export const webApplicationsFaqs: FAQItem[] = [
   {
     question: "How long does web application development take?",
     answer:
-      "The timeline depends on workflow complexity, user roles, data requirements, integrations and testing needs. A focused first version is very different from a large multi-role platform, so a realistic estimate should follow discovery and scope definition.",
+      "The timeline depends on workflow complexity, user roles, data requirements, integrations and testing needs. A focused first version is very different from a large multi-role platform, so a realistic estimate follows discovery and scope definition.",
+  },
+  {
+    question: "How much does a web application cost?",
+    answer:
+      "Cost depends on the number of user roles, screens, CRM or ERP integrations, and reporting requirements. Focused internal tools and portals are scoped for a lean first release, and larger platforms are priced after discovery.",
+  },
+  {
+    question: "Who owns the code?",
+    answer:
+      "You do. The code repository and hosting accounts are set up in your name, with full handover documentation.",
+  },
+  {
+    question: "Can it work on mobile too?",
+    answer:
+      "Yes. Our web applications work cleanly in mobile browsers. If your users also need a dedicated iOS or Android app from the app stores, we can build one connected to the same data via Mobile App Development (/services/custom-app-development/mobile-app-development).",
+  },
+  {
+    question: "Do you host and support it after launch?",
+    answer:
+      "Yes. We can host the application, monitor uptime and errors, fix issues, and add new features on a monthly support plan.",
+  },
+  {
+    question: "Can you take over a web app another developer built?",
+    answer:
+      "Usually, yes. We review the codebase, hosting environment and documentation first, then tell you what we can support as-is and what should be stabilized or refactored.",
   },
 ];
 
@@ -365,34 +404,84 @@ export const webApplicationsFinalCta: WebApplicationsFinalCtaData = {
 
 export const webApplicationsUseCases: WebApplicationsPoint[] = [
   {
-    title: "Replace Spreadsheet-Driven Processes",
+    title: "Your Team Runs the Business on Spreadsheets",
     description:
       "Bring scattered records, manual updates and repetitive coordination into a structured application with shared data, defined responsibilities and clearer status tracking.",
   },
   {
-    title: "Give Customers a Self-Service Workspace",
+    title: "Customers Keep Calling or Emailing for Updates",
     description:
       "Let customers access relevant records, submit requests, track progress or manage account-specific information without relying on every interaction being handled manually.",
   },
   {
-    title: "Coordinate Teams & Approvals",
+    title: "Approvals Get Lost in Email and Chat",
     description:
       "Structure requests, assignments, review stages and approvals so teams can understand what needs attention, who owns the next step and where work is delayed.",
   },
   {
-    title: "Bring Disconnected Systems Together",
+    title: "Your Data Is Spread Across Too Many Tools",
     description:
       "Connect supported APIs and business tools to reduce duplicate data entry and make important information easier to access across existing workflows.",
   },
   {
-    title: "Monitor Operations in One Place",
+    title: "Managers Build Reports by Hand Every Week",
     description:
       "Give managers and operational teams a consolidated view of relevant activity, exceptions and performance indicators without manually compiling multiple reports.",
   },
   {
-    title: "Turn a Digital Product Idea into a Working Application",
+    title: "You Have a SaaS or Product Idea to Test",
     description:
       "Validate the core user journey and essential functionality with a focused first version before committing to a broader product roadmap and additional capabilities.",
+  },
+];
+
+export const webApplicationsSelectedWork = [
+  {
+    title: "SalesGrid — Internal Sales & Operations Portal",
+    description:
+      "Bixeltek internal team · Built on Frappe/ERPNext · Replaced scattered spreadsheets and manual follow-ups with structured pipeline, task and client tracking.",
+    periodLabel: "Frappe · Internal Portal",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Client & Partner Self-Service Portals",
+    description:
+      "Service & B2B teams · Next.js & PostgreSQL · Replaced email status requests with role-based logins, request tracking and document uploads.",
+    periodLabel: "Next.js · Customer Portal",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Approval & Operational Dashboards",
+    description:
+      "Multi-department operations · Custom React & REST APIs · Consolidated reporting and multi-step approvals into one live admin workspace.",
+    periodLabel: "React · Operations Dashboard",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+];
+
+export const webApplicationsInvestmentFactors = [
+  {
+    title: "User Roles & Permissions",
+    description:
+      "The number of distinct user types (staff, managers, clients, partners) and role-specific access rules.",
+  },
+  {
+    title: "Screens & Workflow Complexity",
+    description:
+      "Forms, approval chains, status transitions, and operational views required for your first useful version.",
+  },
+  {
+    title: "CRM, ERP & API Integrations",
+    description:
+      "Connecting external software, webhooks, payment gateways, or existing databases cleanly.",
+  },
+  {
+    title: "Reporting & Data Exports",
+    description:
+      "Custom dashboards, filtered search views, audit logs, and scheduled exports.",
   },
 ];
 

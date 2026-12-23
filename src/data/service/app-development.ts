@@ -144,7 +144,7 @@ export const appDevelopmentMetadata: AppDevelopmentMetadata = {
     "Mobile App Development Services | iOS & Android App Development | Bixeltek",
 
   description:
-    "Build custom mobile applications for iOS and Android with Bixeltek. We design and develop business apps with mobile UX, backend integration, APIs, testing and launch support.",
+    "iOS and Android app development in Flutter, React Native or native code, with the backend, payments and integrations your app needs. From MVP to App Store launch and support.",
 
   keywords: [
     "mobile app development services",
@@ -248,7 +248,7 @@ export const appDevelopmentHeroPreviewData: AppDevelopmentHeroData = {
     "MOBILE APP DEVELOPMENT · IOS · ANDROID · CROSS-PLATFORM",
 
   h1:
-    "Build a Mobile App Around How Your Customers Actually Use Your Business",
+    "Mobile App Development for iOS and Android, Built Around How Your Customers Use Your Business",
 
   p1:
     "A successful mobile application needs to do more than put your website on a smaller screen. It needs to make important actions easier, work reliably on real devices and give users a reason to keep coming back.",
@@ -257,7 +257,7 @@ export const appDevelopmentHeroPreviewData: AppDevelopmentHeroData = {
     "We design and develop custom mobile applications for iOS and Android, choosing the right combination of React Native, Flutter or native development based on your product, users, integrations, performance requirements and plans for growth.",
 
   primaryButtonText:
-    "Talk to an Expert",
+    "Discuss My App",
 
   primaryButtonHref:
     "#plan-project",
@@ -281,10 +281,10 @@ export const appDevelopmentHeroPreviewData: AppDevelopmentHeroData = {
 
 export const appDevelopmentOverview: AppDevelopmentOverviewData = {
   eyebrow:
-    "WHAT MOBILE APP DEVELOPMENT ACTUALLY MEANS",
+    "WHAT IS MOBILE APP DEVELOPMENT?",
 
   h2:
-    "A Mobile App Is a Product Experience, Not Just a Collection of Screens",
+    "What Mobile App Development Includes",
 
   intro:
     "Mobile app development covers the design, engineering, testing and release of applications built specifically for smartphones and tablets. Depending on the product, an app may connect users to accounts, payments, location services, notifications, business data, commerce systems or other digital services.",
@@ -779,7 +779,7 @@ export const appDevelopmentWhyChoose = {
     "WHY BIXELTEK",
 
   h2:
-    "Mobile Development Connected to the Rest of Your Digital Business",
+    "Why Choose Bixeltek as Your App Development Company",
 
   intro:
     "A mobile application rarely operates on its own. It usually connects to websites, APIs, payments, analytics, advertising, customer data and internal workflows. Our broader web and digital capabilities allow us to consider those connections while building the application itself.",
@@ -838,13 +838,63 @@ export const appDevelopmentWhyChoose = {
     "The goal is not simply to get an application published. It is to build a mobile product that has a clear reason to exist and a practical foundation for what comes next.",
 
   ctaText:
-    "Talk to an Expert",
+    "Discuss My App",
 
   ctaHref:
     "#plan-project",
 
     image: whyChoose,
 };
+
+export const appDevelopmentSelectedWork = [
+  {
+    title: "On-Demand & Booking Customer App",
+    description:
+      "Service & retail · Flutter (iOS & Android) · Customer accounts, saved addresses, push reminders and online payment gateway integration.",
+    periodLabel: "Flutter · iOS & Android",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Field-Service & CRM Companion App",
+    description:
+      "Operations & field teams · React Native · Job logging, photo capture, offline sync and live status updates connected to the office CRM.",
+    periodLabel: "React Native · Field Ops",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "B2B & SaaS Mobile MVP",
+    description:
+      "Product launch · Cross-platform iOS & Android · Focused first release built around core workflows, analytics tracking and App Store release.",
+    periodLabel: "MVP · App Store & Play Store",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+];
+
+export const appDevelopmentProblems = [
+  {
+    title: "Customers Want to Book or Reorder Faster Than Your Website Allows",
+    description:
+      "An app keeps customers signed in, remembers their details and sends reminders, so booking or reordering takes seconds.",
+  },
+  {
+    title: "Field Teams Work From Paper or WhatsApp",
+    description:
+      "Give your staff an app to log jobs, take photos, collect signatures and update records on site, with everything synced to the office.",
+  },
+  {
+    title: "Your App Idea Needs a First Version to Test",
+    description:
+      "We build a focused first version (an MVP) around the core feature, so you can test the idea with real users before investing more.",
+  },
+  {
+    title: "Your Existing App Crashes, Is Outdated or Was Rejected by the App Store",
+    description:
+      "We review the code, fix stability and performance problems, update it for current iOS and Android versions and get it through store review.",
+  },
+];
 
 
 
@@ -911,7 +961,7 @@ export const appDevelopmentInvestmentFactors = [
 export const appDevelopmentPostLaunch: AppPostLaunchData = {
   eyebrow: "BEYOND THE FIRST RELEASE",
 
-  h2: "Launch Gives You a Product to Learn From, Not a Finished Product",
+  h2: "App Maintenance and Support After Launch",
 
   intro:
     "A mobile application changes once real users start interacting with it. Store feedback, usage patterns, crashes, support requests and business priorities can all reveal what should be improved next.",
@@ -1004,13 +1054,26 @@ export const appDevelopmentRelatedServices = [
       "Analytics & Conversion Tracking",
 
     description:
-      "Understanding acquisition, onboarding and important in-app actions helps teams make better decisions after the application launches.",
+      "Track sign-ups, onboarding and key in-app actions so you can see what's working after launch.",
 
     linkText:
-      "Explore Analytics Services",
+      "Explore Analytics & Tracking",
 
     destination:
-      "/services/conversion-rate-optimization",
+      "/services/analytics-tracking",
+  },
+  {
+    title:
+      "Custom App Development",
+
+    description:
+      "All our app services, from web applications to iOS and Android mobile apps.",
+
+    linkText:
+      "Explore Custom App Development",
+
+    destination:
+      "/services/custom-app-development",
   },
 ];
 
@@ -1089,7 +1152,7 @@ export const appDevelopmentFaqs = [
       "How much does mobile app development cost?",
 
     answer:
-      "There is no useful single price for mobile app development. Cost depends on product scope, platforms, UX complexity, backend requirements, integrations, testing coverage and post-launch requirements. We scope those factors before providing a project estimate.",
+      "An MVP for iOS and Android vs a full customer app with a back end and payments have different scopes. Cost depends on features, screens, UX complexity, integrations and testing coverage. We confirm a fixed quote after reviewing your requirements.",
   },
 
   {
@@ -1107,6 +1170,14 @@ export const appDevelopmentFaqs = [
     answer:
       "Post-launch support can include bug fixes, performance improvements, store updates, feature development and ongoing product improvements depending on the support arrangement agreed for the project.",
   },
+
+  {
+    question:
+      "Do you build apps in Arabic and English?",
+
+    answer:
+      "Yes. We build Arabic and English apps with right-to-left (RTL) layouts for Saudi Arabia and the GCC, connected to the same backend and content.",
+  },
 ];
 
 
@@ -1122,7 +1193,7 @@ export const appDevelopmentFinalCta: AppFinalCTAData = {
     "READY TO BUILD YOUR APP?",
 
   h2:
-    "Let’s Turn the App Idea Into a Product That Can Actually Be Built",
+    "Let’s Turn Your App Idea Into a Product That Can Actually Be Built",
 
   description:
     "Whether you have a defined product, an early-stage idea or an existing application that needs improvement, we can start by understanding the users, workflows, platforms and systems involved before recommending the right development approach.",

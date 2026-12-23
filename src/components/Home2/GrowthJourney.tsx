@@ -37,7 +37,7 @@ export default function GrowthJourney() {
             >
               <span className="w-2 h-2 rounded-full bg-[#670EF7]" />
               <span className="text-xs uppercase tracking-widest font-semibold text-neutral-600">
-                WHO WE ARE
+                WHAT WE DO
               </span>
             </div>
 
@@ -45,9 +45,9 @@ export default function GrowthJourney() {
               className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#08080C] leading-[1.1] mb-6"
               style={{ fontFamily: "'Inter', sans-serif" }}
             >
-              Every stage of business creates a{' '}
+              What Bixeltek Does for{' '}
               <span className="bg-gradient-to-r from-[#670EF7] to-[#8B45FF] bg-clip-text text-transparent">
-                new digital challenge.
+                Growing Businesses
               </span>
             </h2>
 
@@ -56,10 +56,10 @@ export default function GrowthJourney() {
               style={{ fontFamily: "'Poppins', sans-serif" }}
             >
               <p>
-                A new business needs to establish itself and win its first customers. A growing business needs a website and marketing system that can keep up with demand. An established company may have a strong reputation offline but an online experience that no longer reflects the quality of its work. The challenge changes, but the need is the same: digital investment should make the business easier to discover, easier to buy from and easier to operate.
+                Every stage of a business brings a different digital problem. A new business has to get found and win its first customers. A growing business needs a website, online store and marketing that keep up with demand. An established company often has a strong name offline but a website, app or set of tools that no longer matches the quality of its work.
               </p>
               <p>
-                That is where Bixeltek works. We bring web design and development, ecommerce, applications, performance marketing and search together around the business objective. Sometimes the right answer is a focused website rebuild or a better Google Ads campaign. Sometimes it is a connected platform, new customer journey or application. We define the work by the problem it must solve, then build and improve it with you.
+                Bixeltek fixes the part that is holding you back. We are one team for website design and development, ecommerce, mobile and web apps, ERP and CRM integrations, automation, and digital marketing through Google Ads, SEO and Meta Ads. Sometimes the answer is a faster website or a better Google Ads account. Sometimes it is an app, a connected CRM or a new way to handle enquiries. We agree the problem first, then build, run and improve the work with you.
               </p>
             </div>
 

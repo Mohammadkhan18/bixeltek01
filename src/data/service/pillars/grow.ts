@@ -117,10 +117,10 @@ export interface GrowFinalCTAData {
 
 export const growMetadata: GrowMetadata = {
   title:
-    "Digital Growth Services | Google Ads, SEO, CRO & Performance Marketing | Bixeltek",
+    "Digital Marketing Services: Google Ads, SEO & Meta Ads | Bixeltek",
 
   description:
-    "Build a more measurable growth engine with Google Ads, SEO, Meta Ads, conversion optimization, landing pages and analytics from Bixeltek.",
+    "Google Ads, SEO, Meta Ads, tracking and landing pages run as one plan, reported in calls, bookings and sales. For clinics, local services and ecommerce brands.",
 
   keywords: [
     "digital growth services",
@@ -197,19 +197,18 @@ export const growJumpLinks: JumpLinkItem[] = [
 
 export const growHero: GrowHeroData = {
   eyebrow:
-    "GROW · GOOGLE ADS · SEO · META ADS · CRO · ANALYTICS",
+    "DIGITAL MARKETING · GOOGLE ADS · SEO · META ADS · CRO · ANALYTICS",
 
   h1:
-    "Google Ads, SEO and Meta Ads That Bring You Enquiries You Can Measure",
+    "Digital Marketing Services: Google Ads, SEO and Meta Ads That Bring You Enquiries You Can Measure",
 
   p1:
-    "We run paid search, paid social and SEO for dental practices, local service businesses and ecommerce brands. We report on calls, bookings and sales, not just clicks.",
+    "We run Google Ads, SEO and Meta Ads for dental practices, local service businesses and ecommerce brands. We report on calls, bookings and sales, not just clicks.",
 
-  p2:
-    "We bring paid search, paid social, SEO, landing pages, conversion optimization and measurement together around your business goals — whether that means more qualified enquiries, ecommerce revenue, booked appointments or another measurable outcome.",
+  p2: "",
 
   primaryButtonText:
-    "Talk to an Expert",
+    "Get a Free Digital Growth Audit",
 
   primaryButtonHref:
     "#growth-project",
@@ -231,20 +230,20 @@ export const growHero: GrowHeroData = {
 
 export const growOverview: GrowOverviewData = {
   eyebrow:
-    "THE GROWTH LAYER",
+    "WHAT DIGITAL MARKETING SHOULD DO",
 
   h2:
-    "Growth Is More Than Sending More People to Your Website",
+    "Digital Marketing Is More Than Sending More People to Your Website",
 
   intro:
-    "A growth channel only creates business value when the right audience can find you, understand the offer, take the next step and move through a measurable customer journey.",
+    "A marketing channel only pays off when the right people can find you, understand your offer, take the next step and become customers you can count.",
 
   paragraphs: [
-    "That means the work does not always begin with another advertising campaign. Sometimes the biggest opportunity is improving search visibility. Sometimes it is fixing the landing page, tightening the offer, improving conversion tracking or understanding why existing traffic is not turning into enquiries or purchases.",
+    "So the work doesn't always start with another ad campaign. Sometimes the biggest gain is ranking higher on Google. Sometimes it's fixing the landing page, sharpening the offer, setting up proper conversion tracking or finding out why the traffic you already have isn't turning into enquiries or sales.",
 
-    "We look at the growth journey as a connected system rather than treating Google Ads, SEO, Meta Ads, CRO and analytics as completely separate activities.",
+    "That's why we plan Google Ads, SEO, Meta Ads, conversion rate optimization and analytics as one customer journey instead of five separate jobs.",
 
-    "The right mix depends on your market, customer journey, existing demand, sales cycle, competition, available data and business goals. We recommend the channels and improvements that make sense for the situation rather than forcing every business into the same marketing package.",
+    "The right mix depends on your market, how much demand already exists, your sales cycle, your competitors and your goals. We recommend the channels that fit your situation, not the same marketing package for every business.",
   ],
 };
 
@@ -263,19 +262,26 @@ export const growCapabilities: GrowCapability[] = [
       "Google Ads Management",
 
     description:
-      "Capture existing search demand with campaigns structured around the products, services, locations and customer actions that matter to the business.",
+      "Capture existing high-intent search demand with Search, Performance Max, Shopping, and Local Services Ads structured around qualified calls and sales.",
 
     items: [
-      "Search campaigns",
-      "Performance Max",
-      "Local and location-based campaigns",
-      "Lead generation campaigns",
-      "Ecommerce campaigns",
+      "Search & Performance Max campaigns",
+      "Shopping & Merchant Center feeds",
+      "Local Services Ads (US & Canada)",
+      "Lead generation & call tracking",
+      "Weekly negative keyword pruning",
       "Conversion tracking and optimization",
     ],
 
+    links: [
+      {
+        label: "Google Ads Management",
+        href: "/services/google-ads",
+      },
+    ],
+
     ctaText:
-      "Explore Google Ads",
+      "Explore Google Ads Management",
 
     ctaHref:
       "/services/google-ads",
@@ -287,18 +293,37 @@ export const growCapabilities: GrowCapability[] = [
     label: "ORGANIC SEARCH",
 
     title:
-      "SEO & Search Visibility",
+      "SEO Services",
 
     description:
-      "Build sustainable search visibility around the services, products, locations and questions your potential customers actually use when looking for a solution.",
+      "Build compounding organic visibility across Google and AI search around the services, locations, and commercial queries your customers actually use.",
 
     items: [
-      "Technical SEO",
-      "On-page optimization",
-      "Service and commercial pages",
-      "Local SEO",
-      "Content strategy",
-      "Search performance analysis",
+      "Technical SEO & Core Web Vitals",
+      "On-page commercial optimization",
+      "Local SEO & Google Business Profile",
+      "Bilingual English & Arabic SEO",
+      "Topic & service-page architecture",
+      "Search Console & ranking analysis",
+    ],
+
+    links: [
+      {
+        label: "SEO Services",
+        href: "/services/seo-services",
+      },
+      {
+        label: "Local SEO",
+        href: "/local-seo",
+      },
+      {
+        label: "Technical SEO",
+        href: "/technical-seo",
+      },
+      {
+        label: "On-Page SEO",
+        href: "/on-page-seo",
+      },
     ],
 
     ctaText:
@@ -314,22 +339,29 @@ export const growCapabilities: GrowCapability[] = [
     label: "PAID SOCIAL",
 
     title:
-      "Meta Ads & Social Acquisition",
+      "Meta Ads Management",
 
     description:
-      "Use paid social to reach relevant audiences, test offers and creative angles, and create demand where search intent alone may not be enough.",
+      "Reach targeted audiences on Instagram and Facebook, test offers and creative angles, and retarget visitors who did not convert on their first visit.",
 
     items: [
-      "Meta advertising",
-      "Audience targeting",
-      "Lead generation campaigns",
-      "Creative testing",
-      "Retargeting",
-      "Campaign performance analysis",
+      "Facebook & Instagram campaigns",
+      "Audience & lookalike targeting",
+      "Lead generation & WhatsApp ads",
+      "Creative & hook testing",
+      "Dynamic product retargeting",
+      "ROAS & CPL performance analysis",
+    ],
+
+    links: [
+      {
+        label: "Meta Ads Management",
+        href: "/services/meta-ads",
+      },
     ],
 
     ctaText:
-      "Explore Meta Ads",
+      "Explore Meta Ads Management",
 
     ctaHref:
       "/services/meta-ads",
@@ -341,18 +373,25 @@ export const growCapabilities: GrowCapability[] = [
     label: "CONVERSION",
 
     title:
-      "Landing Pages & CRO",
+      "Conversion Rate Optimization",
 
     description:
-      "Improve what happens after someone reaches your website by identifying friction, strengthening important journeys and testing changes that can increase meaningful actions.",
+      "Improve what happens after someone clicks by removing form friction, clarifying the offer, and testing landing pages that convert more existing traffic.",
 
     items: [
-      "Conversion and funnel analysis",
-      "Landing page optimization",
-      "User behaviour analysis",
-      "Form and lead-flow optimization",
-      "Ecommerce conversion optimization",
-      "Experimentation and testing",
+      "Dedicated ad landing pages",
+      "Conversion & funnel analysis",
+      "Heatmap & scroll behavior review",
+      "Form & lead-flow optimization",
+      "Ecommerce checkout optimization",
+      "A/B testing & iteration",
+    ],
+
+    links: [
+      {
+        label: "Landing Pages & CRO",
+        href: "/services/conversion-rate-optimization",
+      },
     ],
 
     ctaText:
@@ -368,54 +407,131 @@ export const growCapabilities: GrowCapability[] = [
     label: "MEASUREMENT",
 
     title:
-      "Analytics & Conversion Measurement",
+      "Analytics and Conversion Tracking",
 
     description:
-      "Connect the important actions in the customer journey to reliable measurement so marketing decisions are based on useful business data rather than surface-level traffic numbers.",
+      "Connect calls, forms, WhatsApp clicks, and CRM deals to GA4 and server-side GTM so bidding and budget decisions rely on real revenue data.",
 
     items: [
-      "Conversion tracking",
-      "Analytics configuration",
-      "Lead and enquiry measurement",
-      "Campaign attribution",
-      "Funnel reporting",
-      "Performance analysis",
+      "GA4 & server-side GTM setup",
+      "Call & form conversion tracking",
+      "Offline CRM conversion imports",
+      "Multi-channel attribution",
+      "Looker Studio live dashboards",
+      "Clean UTM & campaign taxonomy",
+    ],
+
+    links: [
+      {
+        label: "Analytics & Conversion Tracking",
+        href: "/services/analytics-tracking",
+      },
     ],
 
     ctaText:
-      "Discuss Your Measurement Setup",
+      "Explore Analytics & Tracking",
 
     ctaHref:
-      "#growth-project",
+      "/services/analytics-tracking",
   },
 
   {
     number: "06",
 
-    label: "GROWTH STRATEGY",
+    label: "STRATEGY",
 
     title:
-      "Growth Strategy & Channel Planning",
+      "Marketing Strategy and Channel Planning",
 
     description:
-      "Bring search, social, content, conversion and measurement together around clear business goals so each channel has a defined role in the growth journey.",
+      "Select the right channel sequence for dental clinics, home services, ecommerce brands, and B2B companies instead of forcing one generic package.",
 
     items: [
-      "Growth opportunity analysis",
-      "Channel planning",
-      "Audience and market research",
-      "Offer and positioning review",
-      "Growth funnel planning",
-      "Performance priorities",
+      "Dental & medical patient acquisition",
+      "Home services & local lead gen",
+      "Ecommerce Shopping & Meta retargeting",
+      "B2B & legal high-ticket search",
+      "English & Arabic market adaptation",
+      "90-day priority roadmap",
+    ],
+
+    links: [
+      {
+        label: "Dental Marketing",
+        href: "/industries/dental-practices",
+      },
+      {
+        label: "HVAC & Home Services",
+        href: "/industries/hvac",
+      },
+      {
+        label: "Ecommerce Growth",
+        href: "/services/ecommerce-development",
+      },
     ],
 
     ctaText:
-      "Discuss Your Growth Plan",
+      "View All Industries",
 
     ctaHref:
-      "#growth-project",
+      "/industries",
   },
 ];
+
+export const growChannelMixAndPricingData = {
+  industries: [
+    {
+      industry: "Dental & Medical Clinics",
+      channels: "Google Search · Local SEO · Meta",
+      summary:
+        "High-intent treatment search captures immediate bookings, while Local SEO and Meta retargeting build long-term patient trust.",
+      href: "/industries/dental-practices",
+      linkLabel: "Dental Marketing",
+    },
+    {
+      industry: "Home & Local Services",
+      channels: "Google Search · LSAs · Local SEO",
+      summary:
+        "Emergency and service-area Google Search paired with map-pack SEO and call tracking drives direct phone enquiries.",
+      href: "/industries/hvac",
+      linkLabel: "Home Services Marketing",
+    },
+    {
+      industry: "Ecommerce & D2C Brands",
+      channels: "Shopping · PMax · Meta Retargeting",
+      summary:
+        "Google Shopping and Performance Max capture buying intent while Meta dynamic retargeting recovers abandoned carts.",
+      href: "/services/ecommerce-development",
+      linkLabel: "Ecommerce Growth",
+    },
+    {
+      industry: "B2B & Professional Services",
+      channels: "Commercial Search · SEO · LinkedIn/Meta",
+      summary:
+        "Commercial-intent search and authoritative service pages capture decision-makers and sync qualified leads into your CRM.",
+      href: "/industries/legal",
+      linkLabel: "B2B & Legal Marketing",
+    },
+  ],
+  pricingCards: [
+    {
+      title: "Ad Budget (Paid Directly to Platforms)",
+      description:
+        "Minimum sensible budgets vary by market CPCs: ₹40,000+/mo in India, $1,500+/mo in the US & Canada, and SAR 5,000+/mo in Saudi Arabia.",
+    },
+    {
+      title: "Management Fee (Separate Retainer)",
+      description:
+        "Flat monthly retainer or tiered spend percentage covering strategy, ad management, tracking, and reporting—confirmed upfront.",
+    },
+  ],
+  reportMetrics: [
+    "Qualified phone calls, form submissions & WhatsApp leads (tracked separately)",
+    "Cost per lead (CPL) and Return on Ad Spend (ROAS) by campaign & channel",
+    "Top converting search terms, wasted queries pruned, and landing page conversion rate",
+    "Clear next-month priorities across paid ads, SEO, and CRO",
+  ],
+};
 
 
 /* =========================================================
@@ -624,23 +740,23 @@ export const growProcess: GrowProcessStage[] = [
 export const growEngagementOptions: GrowEngagementOption[] = [
   {
     title:
-      "Focused Growth Project",
+      "Focused Marketing Project",
 
     description:
-      "A defined engagement around a specific growth problem, channel or conversion opportunity.",
+      "A set piece of work on one problem, channel or page, such as a Google Ads rebuild or a landing page.",
 
     bestFor:
-      "Businesses with a clear priority that needs focused attention.",
+      "Businesses with one clear priority.",
 
     items: [
       "Defined scope",
-      "Specific growth objective",
-      "Clear deliverables",
-      "Useful when one area needs improvement first",
+      "One clear goal",
+      "Agreed deliverables",
+      "A good first step when one area needs fixing first",
     ],
 
     ctaText:
-      "Discuss a Growth Project",
+      "Discuss a Marketing Project",
 
     ctaHref:
       "#growth-project",
@@ -648,23 +764,23 @@ export const growEngagementOptions: GrowEngagementOption[] = [
 
   {
     title:
-      "Ongoing Growth Partnership",
+      "Monthly Marketing Management",
 
     description:
-      "A continuous approach for businesses that need ongoing campaign management, optimization, testing and performance review.",
+      "Ongoing management of your Google Ads, SEO or Meta Ads, with weekly optimization, testing and a monthly review.",
 
     bestFor:
-      "Businesses already investing in growth and looking for consistent improvement.",
+      "Businesses already spending on marketing that want steady improvement.",
 
     items: [
       "Ongoing optimization",
-      "Performance reviews",
+      "Monthly performance reviews",
       "Testing and iteration",
       "Channel and conversion improvements",
     ],
 
     ctaText:
-      "Explore Ongoing Growth",
+      "Explore Monthly Management",
 
     ctaHref:
       "#growth-project",
@@ -674,23 +790,23 @@ export const growEngagementOptions: GrowEngagementOption[] = [
 
   {
     title:
-      "Growth Audit & Roadmap",
+      "Digital Growth Audit and Roadmap",
 
     description:
-      "A structured review when you know growth needs improvement but are not yet sure which channel or part of the customer journey deserves attention first.",
+      "A structured review for when you know marketing should be doing more but aren't sure which channel or page to fix first.",
 
     bestFor:
-      "Businesses with existing traffic, campaigns or digital activity but unclear priorities.",
+      "Businesses with traffic or campaigns but no clear priorities.",
 
     items: [
-      "Current-state review",
-      "Opportunity identification",
+      "Review of what you have now",
+      "Biggest opportunities",
       "Priority recommendations",
       "Practical next steps",
     ],
 
     ctaText:
-      "Request a Growth Review",
+      "Get a Free Digital Growth Audit",
 
     ctaHref:
       "#growth-project",
@@ -705,10 +821,10 @@ export const growEngagementOptions: GrowEngagementOption[] = [
 export const growWhyChoose: GrowWhyChoosePoint[] = [
   {
     title:
-      "Google Partner Agency Running Paid and Organic Growth",
+      "Google Partner Agency for Paid and Organic Search",
 
     description:
-      "Managing performance and organic campaigns across India, Canada, the US and Saudi Arabia, with a focus on dental and healthcare practices, local services and ecommerce.",
+      "We manage Google Ads and SEO for businesses in India, Canada, the US and Saudi Arabia, with most of our work for dental and healthcare practices, local services and ecommerce brands.",
   },
 
   {
@@ -760,30 +876,30 @@ export const growWhyChoose: GrowWhyChoosePoint[] = [
 export const growRelatedServices: GrowRelatedService[] = [
   {
     title:
-      "Build the Experience Behind the Growth",
+      "Websites and Landing Pages That Convert",
 
     description:
-      "Your website, ecommerce store or application is where much of the customer journey happens. A stronger digital foundation can make acquisition efforts more effective.",
+      "Your website or online store is where most of the customer journey happens. A faster, clearer site makes every ad and every ranking bring in more enquiries.",
 
     href:
-      "/services/build",
+      "/services/web-design",
 
     ctaText:
-      "Explore Build",
+      "Explore Web Design & Development",
   },
 
   {
     title:
-      "Connect What Happens After the Lead",
+      "Follow Up Every Lead Automatically",
 
     description:
-      "As demand increases, CRM workflows, lead routing, communication and reporting can help your team respond consistently instead of losing opportunities between systems.",
+      "As enquiries grow, CRM workflows, lead routing, WhatsApp replies and reporting help your team respond quickly instead of losing leads between tools.",
 
     href:
-      "/services/automate",
+      "/services/automation",
 
     ctaText:
-      "Explore Automate",
+      "Explore Automation & CRM",
   },
 
   {
@@ -791,7 +907,7 @@ export const growRelatedServices: GrowRelatedService[] = [
       "Improve the Experience Before Spending More",
 
     description:
-      "If traffic already exists but conversion is the problem, CRO can help identify friction and prioritize improvements before simply increasing acquisition spend.",
+      "If you already have traffic but conversion is the problem, CRO finds what stops visitors and fixes it before you raise your ad budget.",
 
     href:
       "/services/conversion-rate-optimization",
@@ -809,10 +925,10 @@ export const growRelatedServices: GrowRelatedService[] = [
 export const growFAQs: FAQItem[] = [
   {
     question:
-      "What does Bixeltek mean by Grow?",
+      "What do your digital marketing services include?",
 
     answer:
-      "Grow covers the strategies and services we use to help businesses create demand, capture existing demand and improve the journey from visitor to meaningful business action. This can include Google Ads, SEO, Meta Ads, CRO, landing pages and measurement.",
+      "Our digital marketing services cover the channels and systems we use to help businesses create demand, capture existing demand and improve the journey from visitor to meaningful business action. This includes Google Ads, SEO, Meta Ads, CRO, landing pages and conversion tracking.",
   },
 
   {
@@ -902,6 +1018,13 @@ export const growFAQs: FAQItem[] = [
     answer:
       "That is often a good reason to begin with an audit or growth review. We can look at the existing customer journey, channels, performance data and conversion points before recommending where effort is most likely to have an impact.",
   },
+  {
+    question:
+      "How much do digital marketing services cost?",
+
+    answer:
+      "Pricing depends on the channels, markets and scope of management required—whether a single-channel retainer or multi-channel Google Ads, SEO and Meta Ads programme. Ad spend is paid by you directly to Google or Meta and is never marked up.",
+  },
 ];
 
 
@@ -914,13 +1037,13 @@ export const growFinalCTA: GrowFinalCTAData = {
     "READY TO GROW?",
 
   h2:
-    "Find Where Your Growth Journey Is Losing Opportunities",
+    "Find Out Where Your Marketing Is Losing Customers",
 
   description:
     "Whether you need more qualified demand, stronger search visibility, better campaign performance or higher conversion from the traffic you already have, start with the business objective and work backwards from there.",
 
   primaryButtonText:
-    "Find where your growth is leaking",
+    "Get a Free Digital Growth Audit",
 
   primaryButtonHref:
     "#growth-project",

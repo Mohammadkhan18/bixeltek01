@@ -14,7 +14,7 @@ const principles = [
   {
     num: "02",
     title: "Build the Right Foundation",
-    tagline: "Digital Before Disconnected Tactics",
+    tagline: "A Foundation First",
     desc: "Your website, digital products, customer experience, and technology should give the business a strong foundation. We focus on building things that can support where you're going, not just where you are today."
   },
   {
@@ -73,7 +73,7 @@ export default function WhyBixeltek() {
           >
             <Sparkles className="w-3.5 h-3.5 text-[#670EF7]" />
             <span className="text-xs md:text-sm font-semibold tracking-wider uppercase text-[#670EF7]">
-              The Bixeltek Philosophy
+              HOW WE WORK
             </span>
           </div>
 
@@ -81,8 +81,7 @@ export default function WhyBixeltek() {
             className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#08080C] leading-[1.05] mb-8"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            You Don&apos;t Need Another Agency.<br className='hidden md:inline'/>
-              You Need Commercial Engineers.
+            How We Work With You
           </h2>
 
           <p 
@@ -90,8 +89,8 @@ export default function WhyBixeltek() {
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
             Digital work should do more than solve today&apos;s problem. We look at your
-            business as a whole your customers, technology, digital presence, and
-            opportunities then build a foundation that can keep improving as your
+            business as a whole, including your customers, technology, digital presence and
+            opportunities, then build a foundation that can keep improving as your
             business grows.
           </p>
         </div>

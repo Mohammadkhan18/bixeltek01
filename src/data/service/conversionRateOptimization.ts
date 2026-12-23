@@ -57,9 +57,9 @@ export interface CROWhyChooseData {
 
 export const conversionRateOptimizationMetadata: CROMetadata = {
   title:
-    "Conversion Rate Optimization Services | CRO Services | Bixeltek",
+    "Conversion Rate Optimization (CRO) Services | Bixeltek",
   description:
-    "Turn more of your existing website traffic into leads, enquiries and sales with data-led conversion rate optimization, UX improvements, funnel analysis and testing.",
+    "CRO services that find where visitors drop off and fix it, so more of your existing traffic becomes leads, bookings and sales. Landing pages, forms, checkout and tracking.",
   keywords: [
     "conversion rate optimization services",
     "CRO services",
@@ -148,13 +148,13 @@ export const conversionRateOptimizationJumpLinks: JumpLinkItem[] = [
 export const conversionRateOptimizationHero = {
   eyebrow: "CONVERSION RATE OPTIMIZATION · CRO SERVICES",
 
-  h1: "Turn More of Your Existing Traffic Into Meaningful Business",
+  h1: "Conversion Rate Optimization Services That Turn More Visitors Into Customers",
 
   p1: "Getting visitors to your website is only part of the job. If people are reaching your pages but not becoming leads, bookings, enquiries or customers, the problem may be somewhere in the conversion journey.",
 
   p2: "We use analytics, user behaviour, UX analysis and structured optimization to identify where visitors hesitate or drop off, then prioritize practical improvements that make the path to conversion clearer, easier and more effective.",
 
-  primaryButtonText: "Talk to an Expert",
+  primaryButtonText: "Get a Free Conversion Review",
 
   primaryButtonHref: "#contact-us",
 
@@ -175,33 +175,24 @@ export const conversionRateOptimizationHero = {
 
 export const conversionRateOptimizationProblems: ProblemCard[] = [
   {
-    title: "Traffic Is Growing, But Leads or Sales Aren’t",
+    title: "Your Website Gets Traffic but No Leads",
     description:
-      "More visitors do not automatically create more business. If users reach important pages but hesitate, leave or fail to complete the next step, the problem may sit inside the conversion journey rather than at the traffic source.",
+      "Visitors arrive and leave without calling or filling in the form. We find which pages lose them and why.",
   },
-
   {
-    title: "Paid Traffic Is Becoming Expensive",
+    title: "People Abandon the Cart or Checkout",
     description:
-      "When every additional lead or sale requires more advertising spend, improving the percentage of existing visitors who convert can become an important part of the growth equation.",
+      "Surprise shipping costs, forced sign-up or missing payment options stop orders. We fix the step where they drop.",
   },
-
   {
-    title: "You Know Something Is Wrong, But Not What",
+    title: "Your Ad Landing Pages Don't Convert",
     description:
-      "High bounce rates, abandoned forms or weak sales can point to many different causes. CRO starts by finding where the journey breaks instead of immediately redesigning pages based on opinion.",
+      "Clicks are paid for but the page doesn't match the ad. We rewrite and rebuild the page around the search or ad that brought them.",
   },
-
   {
-    title: "Website Changes Are Based on Guesswork",
+    title: "Your Contact Form Rarely Gets Submitted",
     description:
-      "A redesign can make a website look better without solving the reason customers are not converting. Conversion optimization gives teams a way to prioritize changes around evidence, business value and measurable behaviour.",
-  },
-
-  {
-    title: "Important Conversion Paths Have Too Much Friction",
-    description:
-      "Unclear messaging, weak calls to action, unnecessary form fields, poor mobile experiences, missing trust signals or complicated checkout steps can all make the next action harder than it needs to be.",
+      "Too many fields, unclear next steps or no reason to trust you. We cut the form to what you need and add proof beside it.",
   },
 ];
 
@@ -210,10 +201,10 @@ export const conversionRateOptimizationProblems: ProblemCard[] = [
 // ============================================================
 
 export const conversionRateOptimizationOverview = {
-  eyebrow: "WHAT CRO ACTUALLY MEANS",
+  eyebrow: "WHAT IS CRO?",
 
   h2:
-    "Conversion Rate Optimization Is About Improving the Journey, Not Just the Button",
+    "What Is Conversion Rate Optimization?",
 
   intro:
     "Conversion rate optimization is the systematic process of improving the percentage of visitors who complete a meaningful action on a website, store or landing page. That action might be an enquiry, phone call, booking, demo request, signup, purchase or another business-defined conversion.",
@@ -331,6 +322,8 @@ export const conversionRateOptimizationScope: ScopeCard[] = [
     title: "Ecommerce Conversion Optimization",
     description:
       "For stores, we examine product discovery, product information, cart behaviour and checkout friction to identify where purchase intent may be lost.",
+    href: "/services/ecommerce-development",
+    linkText: "Explore Ecommerce Development",
   },
 
   {
@@ -343,6 +336,8 @@ export const conversionRateOptimizationScope: ScopeCard[] = [
     title: "Analytics & Conversion Tracking Review",
     description:
       "Before relying on conversion numbers, we verify that important actions are being measured consistently enough to support confident optimization decisions.",
+    href: "/services/analytics-tracking",
+    linkText: "Explore Analytics & Tracking",
   },
 ];
 
@@ -416,7 +411,7 @@ export const whatWeOptimize = {
   eyebrow: "WHAT WE OPTIMIZE",
 
   h2:
-    "We Look at the Parts of the Experience That Influence the Decision",
+    "What We Optimize on Your Website",
 
   intro:
     "Conversion problems rarely come from one isolated button. Depending on the business and funnel, the opportunity may sit in the message, page structure, trust, interaction, form, product experience or the transition between stages.",
@@ -641,11 +636,27 @@ export const conversionRateOptimizationRelatedServices:
     },
 
     {
+      title: "Meta Ads Management",
+      description:
+        "Match Facebook and Instagram ads to landing pages built to convert the people they reach.",
+      linkText: "Explore Meta Ads",
+        destination: "/services/meta-ads",
+    },
+
+    {
       title: "SEO Services",
       description:
         "Organic traffic only becomes commercially useful when visitors can find relevant information and move toward a meaningful action.",
       linkText: "Explore SEO Services",
         destination: "/services/seo-services",
+    },
+
+    {
+      title: "Analytics & Tracking",
+      description:
+        "Reliable tracking of calls, forms and sales, so every CRO decision rests on real data.",
+      linkText: "Explore Analytics & Tracking",
+        destination: "/services/analytics-tracking",
     },
 
     {
@@ -666,6 +677,11 @@ export const conversionRateOptimizationFaqs: FAQItem[] = [
     question: "What is conversion rate optimization?",
     answer:
       "Conversion rate optimization, or CRO, is the process of improving a website, store or landing page so a greater proportion of visitors complete a meaningful action such as an enquiry, booking, signup or purchase. It combines analytics, user behaviour, UX analysis, prioritization and testing where appropriate.",
+  },
+  {
+    question: "What is a good conversion rate?",
+    answer:
+      "It depends on your industry, traffic source and the action you are measuring. We benchmark against your own historical baseline first, then target steady improvements in qualified enquiries, bookings or checkout completion.",
   },
 
   {
@@ -763,14 +779,14 @@ import schoolImg from "@/assets/school.jpg";
 
 export const conversionRateOptimizationBusinessMarkets = {
   eyebrow: "INDUSTRY-SPECIFIC FUNNEL OPTIMIZATION",
-  h2: "Tailored CRO Strategies for Distinct Conversion Journeys",
+  h2: "CRO for Your Industry",
   intro:
-    "Conversion optimization is never one-size-fits-all. A dental clinic needs reassurance and easy booking; an ecommerce brand needs checkout velocity; a B2B firm needs qualification and executive trust. We engineer hypotheses around how your actual customers evaluate and decide.",
+    "Conversion optimization is never one-size-fits-all. A dental clinic needs reassurance and easy booking; an ecommerce brand needs checkout velocity; a B2B firm needs qualification and executive trust. We base each change on how your customers compare and decide.",
   cards: [
     {
       title: "Dental & Healthcare Clinics",
       description:
-        "Prospective patients evaluate practitioner credentials, hygiene standards, and accepted insurance before committing to an appointment. We eliminate multi-step booking friction, clarify treatment guidance, and streamline mobile consultation forms to convert high-intent healthcare searchers.",
+        "Prospective patients evaluate practitioner credentials, hygiene standards, and accepted insurance before committing to an appointment. We remove multi-step booking friction, clarify treatment guidance, and streamline mobile consultation forms to convert high-intent healthcare searchers.",
       visitorQuestion: "Why are website visitors reading our treatment pages but leaving without booking an appointment?",
       focus: [
         "Frictionless mobile appointment and consult request flows",
@@ -779,13 +795,13 @@ export const conversionRateOptimizationBusinessMarkets = {
       ],
       image: dentalImg,
       imageAlt: "Healthcare and dental clinic conversion rate optimization",
-      link: "#contact-us",
-      linkText: "Dental CRO Strategy →",
+      link: "/industries/dental-marketing-agency",
+      linkText: "Dental marketing →",
     },
     {
-      title: "Roofing & Home Contracting Services",
+      title: "Plumbing, HVAC and Home Services",
       description:
-        "Property owners dealing with storm damage or urgent repairs need immediate proof of licensing, insurance, and rapid response times. We replace generic contact forms with targeted quote calculators, verified past project galleries, and emergency click-to-call pathways that maximize qualified estimate bookings.",
+        "Property owners dealing with urgent repairs need immediate proof of licensing, insurance, and rapid response times. We replace generic contact forms with targeted quote tools, verified past project galleries, and emergency click-to-call pathways that maximize qualified estimate bookings.",
       visitorQuestion: "How do we convert ad traffic into booked on-site estimates instead of price shoppers who bounce?",
       focus: [
         "Multi-step estimate calculators and territory qualification",
@@ -793,9 +809,9 @@ export const conversionRateOptimizationBusinessMarkets = {
         "Verified licensing, warranty, and insurance trust signals",
       ],
       image: roofingImg,
-      imageAlt: "Roofing contractor and home service conversion optimization",
-      link: "#contact-us",
-      linkText: "Roofing CRO Strategy →",
+      imageAlt: "Plumbing and HVAC home service conversion optimization",
+      link: "/industries/plumbing",
+      linkText: "Home services marketing →",
     },
     {
       title: "Ecommerce & Direct-to-Consumer Brands",
@@ -809,8 +825,8 @@ export const conversionRateOptimizationBusinessMarkets = {
       ],
       image: ecommerceImg,
       imageAlt: "Ecommerce and online retail conversion rate optimization",
-      link: "#contact-us",
-      linkText: "Ecommerce CRO Strategy →",
+      link: "/industries/retail",
+      linkText: "Ecommerce for retail brands →",
     },
     {
       title: "Real Estate & Property Development",
@@ -824,8 +840,8 @@ export const conversionRateOptimizationBusinessMarkets = {
       ],
       image: realEstateImg,
       imageAlt: "Real estate and property development conversion optimization",
-      link: "#contact-us",
-      linkText: "Real Estate CRO Strategy →",
+      link: "/industries/real-estate",
+      linkText: "Real estate marketing →",
     },
     {
       title: "Local & Multi-Location Field Services",
@@ -839,8 +855,8 @@ export const conversionRateOptimizationBusinessMarkets = {
       ],
       image: localImg,
       imageAlt: "Local and multi-location field service conversion rate optimization",
-      link: "#contact-us",
-      linkText: "Local Services CRO Strategy →",
+      link: "/industries",
+      linkText: "All industries →",
     },
     {
       title: "Corporate, Legal & Professional Services",
@@ -854,8 +870,8 @@ export const conversionRateOptimizationBusinessMarkets = {
       ],
       image: corporateLegalImg,
       imageAlt: "Legal and corporate professional services conversion optimization",
-      link: "#contact-us",
-      linkText: "Corporate CRO Strategy →",
+      link: "/industries/legal",
+      linkText: "Law firm marketing →",
     },
     {
       title: "Technology & Cloud SaaS Platforms",
@@ -869,8 +885,8 @@ export const conversionRateOptimizationBusinessMarkets = {
       ],
       image: b2bImg,
       imageAlt: "Technology and SaaS platform conversion rate optimization",
-      link: "#contact-us",
-      linkText: "SaaS CRO Strategy →",
+      link: "/industries/technology-saas",
+      linkText: "SaaS marketing →",
     },
     {
       title: "Automotive Dealerships & Service Centers",
@@ -884,23 +900,8 @@ export const conversionRateOptimizationBusinessMarkets = {
       ],
       image: carImg,
       imageAlt: "Automotive dealership and service center conversion optimization",
-      link: "#contact-us",
-      linkText: "Automotive CRO Strategy →",
-    },
-    {
-      title: "Education, Academies & Private Institutions",
-      description:
-        "Prospective students and parents evaluate academic curriculum, campus life, and career outcomes over long consideration cycles. We optimize syllabus download funnels, streamline campus tour reservations, and craft frictionless enrollment application steps for desktop and mobile.",
-      visitorQuestion: "How do we turn program page views into submitted application packets and campus visits?",
-      focus: [
-        "Course syllabus and prospectus download capture workflows",
-        "Open-day and campus tour reservation calendar integrations",
-        "Multi-stage digital student application forms with progress indicators",
-      ],
-      image: schoolImg,
-      imageAlt: "Education and academic institution conversion rate optimization",
-      link: "#contact-us",
-      linkText: "Education CRO Strategy →",
+      link: "/industries/automotive",
+      linkText: "Automotive marketing →",
     },
   ],
 };
