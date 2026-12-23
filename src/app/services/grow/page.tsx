@@ -9,6 +9,7 @@ import {
   growCapabilities,
   growSelectedWork,
   growJourney,
+  growChannelMixAndPricingData,
   growProcess,
   growEngagementOptions,
   growWhyChoose,
@@ -23,6 +24,7 @@ import {
   PillarOverview,
   PillarCapabilities,
   PillarConnected,
+  GrowChannelMixAndPricing,
   PillarProcess,
   PillarEngagement,
   PillarWhy,
@@ -31,11 +33,10 @@ import {
   PillarModalProvider,
 } from "@/components/pillar";
 
-import { ServiceFAQ, ServiceSelectedWork } from "@/components/services/common";
+import { ServiceFAQ, ServiceSelectedWork, ServiceRelatedServices } from "@/components/services/common";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 import { Header } from "@/components/navbar/Header";
-import ProofPointsBar from "@/components/Home2/ProofPointsBar";
 
 import growHeroImg from "@/assets/grow-hero.jpg";
 import overviewImg from '@/assets/bixeltek-team-3.jpeg'
@@ -112,7 +113,7 @@ export default function GrowPillarPage() {
 
   return (
     <PillarModalProvider>
-      <main className="min-h-screen bg-white">
+      <main className="min-h-screen bg-white w-full overflow-x-clip">
         <Header />
 
         {/* 01. Hero */}
@@ -131,34 +132,94 @@ export default function GrowPillarPage() {
           image={overviewImg}
         />
 
-        <ProofPointsBar />
+        {/* 02b. Results (replaces generic stats block) */}
+        <ServiceSelectedWork
+          id="selected-work"
+          eyebrow="RESULTS"
+          h2="Digital Marketing Results for Our Clients"
+          intro="Verified outcomes from Google Ads, local SEO, and landing page rebuilds across local services and clinics."
+          cards={selectedWorkCards}
+        />
 
-        {/* 03. Growth Capabilities */}
+        {/* 03. Our Digital Marketing Services */}
         <PillarCapabilities
           id="capabilities"
-          eyebrow="GROWTH CAPABILITIES"
-          h2="Six Connected Channels & Disciplines Working Together"
-          intro="Explore each growth area to understand how we structure campaigns, visibility and conversion around your business goals."
+          eyebrow="OUR DIGITAL MARKETING SERVICES"
+          h2="Google Ads, SEO, Meta Ads, CRO and Analytics: How Each One Helps"
+          intro="See what each service covers and when it's the right place to start."
           capabilities={capabilities}
         />
 
-        {/* 05. The Growth Journey */}
-        <PillarConnected
-          id="growth-system"
-          eyebrow={growJourney.eyebrow}
-          h2={growJourney.h2}
-          intro={growJourney.intro}
-          points={growJourney.points}
-          centerLabel="Growth Journey"
-          centerSub="Demand to Revenue"
+        {/* 04. Digital Marketing Problems We Fix */}
+        <ServiceRelatedServices
+          id="problems-we-fix"
+          eyebrow="PROBLEMS WE FIX"
+          h2="Digital Marketing Problems We Fix"
+          intro="Each problem maps directly to the service that resolves it—from wasted ad spend and missing rankings to broken tracking."
+          cards={[
+            {
+              title: "Google Ads Spend Is Rising but Leads Aren't",
+              description:
+                "We cut search terms that waste budget, rebuild campaigns around high-intent searches and send each ad group to its own landing page.",
+              linkText: "Google Ads management",
+              destination: "/services/google-ads",
+            },
+            {
+              title: "Your Website Doesn't Show Up on Google",
+              description:
+                "We fix the technical issues and page content that keep you out of results, then build pages for the services and areas you want to win.",
+              linkText: "SEO services",
+              destination: "/services/seo-services",
+            },
+            {
+              title: "Facebook and Instagram Ads Bring Clicks but No Customers",
+              description:
+                "We test offers and creatives, tighten audiences and connect lead forms to your CRM so every lead gets a fast reply.",
+              linkText: "Meta Ads management",
+              destination: "/services/meta-ads",
+            },
+            {
+              title: "You Get Traffic but Few Enquiries",
+              description:
+                "We find where visitors leave and fix the page, the offer and the form before you spend more on traffic.",
+              linkText: "Conversion rate optimization",
+              destination: "/services/conversion-rate-optimization",
+            },
+            {
+              title: "You Can't Tell Which Marketing Is Working",
+              description:
+                "We set up GA4, Google Tag Manager and call tracking so you can see the cost of each lead by channel.",
+              linkText: "Analytics and conversion tracking",
+              destination: "/services/analytics-tracking",
+            },
+          ]}
+          gridCols={3}
         />
 
-        {/* 06. How We Approach Growth */}
+        {/* 05. How We Connect the Customer Journey */}
+        <PillarConnected
+          id="growth-system"
+          eyebrow="FROM SEARCH TO SALE"
+          h2="How We Turn Searches and Clicks Into Customers"
+          intro={growJourney.intro}
+          points={growJourney.points}
+          centerLabel="Customer Journey"
+          centerSub="Search to Sale"
+        />
+
+        {/* 05b. Channel Mix, Pricing & Sample Monthly Report */}
+        <GrowChannelMixAndPricing
+          industries={growChannelMixAndPricingData.industries}
+          pricingCards={growChannelMixAndPricingData.pricingCards}
+          reportMetrics={growChannelMixAndPricingData.reportMetrics}
+        />
+
+        {/* 06. How We Work (all 6 steps) */}
         <PillarProcess
           id="process"
-          eyebrow="HOW WE APPROACH GROWTH"
-          h2="A Disciplined, Evidence-Led Path to Sustainable Performance"
-          intro="We combine channel diagnostics, strategic prioritization and continuous iteration rather than running isolated campaigns."
+          eyebrow="HOW WE WORK"
+          h2="How a Digital Marketing Engagement Works"
+          intro="Six steps, from the first call to the monthly plan, each with what you receive."
           stages={processStages}
         />
 
@@ -166,8 +227,8 @@ export default function GrowPillarPage() {
         <PillarEngagement
           id="engagement"
           eyebrow="WAYS TO WORK TOGETHER"
-          h2="Choose the Engagement Model That Fits Your Stage & Goals"
-          intro="From targeted project scopes to ongoing performance partnerships and comprehensive growth audits."
+          h2="Ways to Work With Us"
+          intro="A one-off project, a monthly retainer or an audit first."
           models={engagementModels}
         />
 
@@ -175,16 +236,16 @@ export default function GrowPillarPage() {
         <PillarWhy
           id="why-bixeltek"
           eyebrow="WHY BIXELTEK"
-          h2="What Makes Our Growth Approach Different"
-          intro="We connect demand generation with landing experiences, reliable analytics and the operational reality of your business."
+          h2="Why Businesses Choose Bixeltek for Digital Marketing"
+          intro="We connect your marketing with the landing pages, tracking and follow-up that decide whether it pays off."
           points={growWhyChoose}
         />
 
-        {/* 09. Related Build & Automate Services */}
+        {/* 09. Related Services */}
         <PillarRelated
           id="related"
-          eyebrow="THE WIDER ECOSYSTEM"
-          h2="Where Growth Connects to Build & Automate"
+          eyebrow="RELATED SERVICES"
+          h2="Services That Make Your Marketing Work Harder"
           items={growRelatedServices}
         />
 
@@ -192,7 +253,7 @@ export default function GrowPillarPage() {
         <ServiceFAQ
           id="faqs"
           eyebrow="FREQUENTLY ASKED QUESTIONS"
-          h2="Questions About Growth, Channels & Performance"
+          h2="Digital Marketing FAQs"
           faqs={growFAQs}
         />
 

@@ -83,7 +83,7 @@ export default function BuildPillarPage() {
 
   return (
     <PillarModalProvider>
-      <main className="min-h-screen bg-white">
+      <main className="min-h-screen bg-white w-full overflow-x-clip">
         <Header />
 
         {/* dark image hero, centered */}

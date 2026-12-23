@@ -73,25 +73,25 @@ const categories: Category[] = [
   {
     id: 'commerce',
     label: 'Ecommerce',
-    description: 'Shopify · WooCommerce · Medusa · Payment Integrations',
+    description: 'Shopify · WooCommerce · Medusa · Stripe',
     icon: ShoppingBag,
     technologies: [
       { id: 'shopify', name: 'Shopify', icon: shopifylogo, url: 'https://www.shopify.com/' },
       { id: 'woocommerce', name: 'WooCommerce', icon: woo, url: 'https://woocommerce.com/' },
       { id: 'medusa', name: 'Medusa', icon: medusa, url: 'https://medusajs.com/' },
-      { id: 'payments', name: 'Payment Integrations', icon: stripe, url: 'https://stripe.com/' },
+      { id: 'payments', name: 'Stripe', icon: stripe, url: 'https://stripe.com/' },
     ],
   },
   {
     id: 'application',
     label: 'Applications & Systems',
-    description: 'Web & Mobile Development · APIs · CRM Integrations · Automation',
+    description: 'Web & Mobile Dev · APIs · ERP & CRM · Zapier',
     icon: Code2,
     technologies: [
       { id: 'appdev', name: 'Web & Mobile Dev', badge: 'DEV', badgeColor: '#670EF7' },
       { id: 'apis', name: 'APIs', badge: 'API', badgeColor: '#4F46E5' },
-      { id: 'crm', name: 'CRM Integrations', badge: 'CRM', badgeColor: '#0EA5E9' },
-      { id: 'automation', name: 'Automation', icon: zapier, url: 'https://zapier.com/' },
+      { id: 'crm', name: 'Frappe / ERPNext', icon: frappe, url: 'https://frappeframework.com/' },
+      { id: 'automation', name: 'Zapier', icon: zapier, url: 'https://zapier.com/' },
     ],
   },
   {

@@ -81,12 +81,12 @@ import { Code2, Cpu, Database, Globe, Layers, ShieldCheck } from "lucide-react";
 // Web Design Technology Ecosystem Items
 const webDesignTechnologies: TechnologyItem[] = [
   {
-    name: "Next.js 15",
+    name: "Next.js",
     icon: <SiNextdotjs className="w-6 h-6" />,
     iconColor: "text-black",
   },
   {
-    name: "React 19",
+    name: "React",
     icon: <SiReact className="w-6 h-6" />,
     iconColor: "text-sky-500",
   },
@@ -199,7 +199,7 @@ export const dynamic = "force-dynamic";
 export default function WebDesignPreviewPage() {
   return (
     <BookingModalProvider>
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 02 Service Hero (Shared Common Component) */}
       <ServiceHero
         eyebrow={webDesignHeroData.eyebrow}
@@ -247,13 +247,6 @@ export default function WebDesignPreviewPage() {
         lgGridCols={3}
       />
 
-      {/* 07 Why Choose Bixeltek for Web Design */}
-      <ServiceWhyChooseUs
-        id="why-bixeltek"
-        data={webDesignWhyChooseData}
-        defaultImage={whyChooseImg}
-      />
-
       {/* 08 Scope / What's Included */}
       <WebDesignScopePreview />
 
@@ -279,8 +272,8 @@ export default function WebDesignPreviewPage() {
       {/* 13 Technology Ecosystem (Shared Common Component) */}
       <TechnologiesSection
         id="technology"
-        eyebrow="ENGINEERED WITH MODERN TECH"
-        h2="Platforms & Frameworks Built Around What Your Website Needs"
+        eyebrow="TECHNOLOGY"
+        h2="Technologies We Use to Build Websites"
         intro="From high-speed headless architectures and Next.js applications to flexible WordPress publishing and Shopify commerce, we build on proven technologies tailored to your business."
         technologies={webDesignTechnologies}
         ctaText="Need custom API integrations, legacy migrations, or headless architecture?"
@@ -322,7 +315,7 @@ export default function WebDesignPreviewPage() {
             description: "HTTPS certificate setup, clean code, security headers, and spam-protected forms included.",
           },
           {
-            title: "Image Gallery & Optimization",
+            title: "Fast-Loading Images and Media",
             description: "Responsive image galleries and compressed media tested on real mobile devices.",
           },
           {
@@ -334,7 +327,7 @@ export default function WebDesignPreviewPage() {
             description: "Your domain, business email, and code repository are registered in your name with full ownership.",
           },
         ]}
-        hostingNote="Hosting is billed as a separate cost, and is free for the first year on custom-coded lite sites. Ongoing managed hosting, domain renewals, and monthly updates can be added separately."
+        hostingNote="Hosting is billed separately, or via an optional monthly maintenance plan."
       />
 
       {/* 17 Investment */}
@@ -342,6 +335,13 @@ export default function WebDesignPreviewPage() {
 
       {/* 18 Business Markets */}
       <WebDesignBusinessMarketsPreview />
+
+      {/* 18b Why Bixeltek for Web Design */}
+      <ServiceWhyChooseUs
+        id="why-bixeltek"
+        data={webDesignWhyChooseData}
+        defaultImage={whyChooseImg}
+      />
 
       {/* 19 FAQs (Shared Common Component) */}
       <ServiceFAQ
@@ -356,8 +356,6 @@ export default function WebDesignPreviewPage() {
         eyebrow={webDesignFinalOfferData.eyebrow}
         h2={webDesignFinalOfferData.h2}
         intro={webDesignFinalOfferData.intro}
-        sectionSubtitle="Engineering & Architecture Stack"
-        tools={webDesignFinalCtaTools}
       />
 
     </main>

@@ -6,11 +6,14 @@ import {
   appDevelopmentMetadata,
   appDevelopmentHeroPreviewData,
   appDevelopmentOverview,
+  appDevelopmentSelectedWork,
+  appDevelopmentProblems,
   appDevelopmentScope,
   appDevelopmentUseCases,
   appDevelopmentSystems,
   mobileExperienceSection,
   appDevelopmentProcess,
+  appDevelopmentInvestmentFactors,
   appDevelopmentWhyChoose,
   appDevelopmentPostLaunch,
   appDevelopmentRelatedServices,
@@ -86,10 +89,13 @@ export default function MobileAppDevelopmentPage() {
     <MobileAppClientView
       hero={appDevelopmentHeroPreviewData}
       overview={appDevelopmentOverview}
+      selectedWork={appDevelopmentSelectedWork}
+      problems={appDevelopmentProblems}
       scope={appDevelopmentScope}
       relatedServices={appDevelopmentRelatedServices}
       systems={appDevelopmentSystems}
       useCases={appDevelopmentUseCases}
+      investmentFactors={appDevelopmentInvestmentFactors}
       experienceSection={mobileExperienceSection}
       process={appDevelopmentProcess}
       whyChoose={appDevelopmentWhyChoose}

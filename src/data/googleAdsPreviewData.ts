@@ -95,15 +95,15 @@ export interface FAQItem {
 }
 
 export const googleAdsPreviewMetadata: GoogleAdsMetadata = {
-  title: "Google Ads Management Services | Google Partner | Bixeltek",
+  title: "Google Ads Management Services | Google Partner Agency | Bixeltek",
   description:
-    "Turn Google Ads spend into qualified leads and sales. Bixeltek connects PPC management, landing pages and conversion tracking. Request a free account review.",
+    "Google Partner agency managing $1M+ a year in Google Ads across India, Canada, the US, the UAE and Saudi Arabia. Free account audit. You own your account.",
   url: "https://bixeltek.com/services/google-ads",
   canonical: "https://bixeltek.com/services/google-ads",
   openGraph: {
-    title: "Google Ads Management Built Around Customer Acquisition",
+    title: "Google Ads Management Services | Google Partner Agency | Bixeltek",
     description:
-      "Reach relevant demand, improve the journey from click to enquiry, and understand what your advertising delivers. Explore Google Ads management with Bixeltek.",
+      "Google Partner agency managing $1M+ a year in Google Ads across India, Canada, the US, the UAE and Saudi Arabia. Free account audit. You own your account.",
   },
 };
 
@@ -126,7 +126,7 @@ export const pageNavigationData = {
 export const heroPreviewData = {
   eyebrow: "GOOGLE PARTNER SINCE 2023 · $1M+ YEARLY AD SPEND MANAGED",
   h1: "Google Ads Management Services From a Google Partner Agency",
-  p1: "Bixeltek has been a certified Google Partner since 2023, managing over $1M+ in yearly ad spend across India, Canada, the USA, the UAE, and Saudi Arabia. We connect Search, Performance Max, Shopping, YouTube, Remarketing, and Local Services Ads (for US & Canada) with conversion-ready landing pages and server-side tracking.",
+  p1: "Bixeltek has been a certified Google Partner since 2023 and manages $1M+ in yearly ad spend across India, Canada, the USA, the UAE and Saudi Arabia. We run Search, Performance Max, Shopping, YouTube, remarketing and Local Services Ads (for US & Canada) backed by landing pages built to convert and server-side tracking.",
   p2: "Whether you are launching your first campaign or fixing an underperforming account, we structure budgets, bidding, and negative keywords around qualified leads and profitable sales—not vanity clicks.",
   primaryButtonText: "Get a Free Google Ads Audit",
   primaryButtonHref: "#google-ads-review",
@@ -177,30 +177,40 @@ export const selectedWorkPreviewData = {
 };
 
 export const businessProblemPreviewData = {
-  eyebrow: "WHERE PERFORMANCE BREAKS DOWN",
-  h2: "Your Advertising Should Make Customer Acquisition Clearer",
+  eyebrow: "GOOGLE ADS PROBLEMS WE FIX",
+  h2: "Google Ads Problems We Fix",
   intro:
-    "Advertising can generate activity while leaving the business with unanswered questions. Are the enquiries relevant? Which services attract customers? Is the landing page helping people act? We examine the journey from search to sale so the next decision is based on evidence.",
+    "Google Ads can spend money and still leave you with questions. Are the enquiries any good? Which services bring customers? Is the landing page helping people act? We look at the whole path from search to sale so every change is based on evidence.",
   cards: [
     {
-      title: "Spending Without Enough Relevant Enquiries",
+      title: "Google Ads Spend Is High but Leads Are Few",
       description:
-        "Broad targeting, irrelevant searches and unclear offers can consume a budget without creating useful opportunities. We examine where spending goes and align campaigns with the services, products and locations your business can serve.",
+        "Broad targeting, irrelevant searches and unclear offers can use up a budget without bringing useful enquiries. We find where the money goes and focus campaigns on the services, products and areas you actually serve.",
     },
     {
-      title: "Clicks That Do Not Become Customers",
+      title: "You Get Clicks but No Calls or Form Fills",
       description:
-        "The ad may be doing its job while the destination page creates doubt or makes contact difficult. We assess message consistency, mobile usability, trust and the steps needed to enquire or buy.",
+        "The ad may be working while the landing page puts people off or makes contact hard. We check that the page matches the ad, works on mobile, builds trust and makes it easy to call, book or buy.",
     },
     {
-      title: "Reports That Leave the Business Guessing",
+      title: "You Can't See Which Ads Bring Customers",
       description:
-        "An enquiry count cannot tell you how many opportunities became customers. We define meaningful conversions and identify the sales or booking feedback needed to assess acquisition performance.",
+        "A count of form fills doesn't tell you how many became customers. We set up tracking for calls, forms, bookings and sales, and connect your CRM, so you can see the cost of each real customer.",
     },
     {
-      title: "Unconnected Bidding & Commercial Margins",
+      title: "Smart Bidding Is Chasing Cheap, Low-Value Leads",
       description:
-        "Automated bidding without margin awareness can prioritize low-value volume over profitable revenue. We align campaign bids and targeting with the commercial value of each lead or transaction.",
+        "Automated bidding without the right signals can favour lots of cheap leads over profitable ones. We feed it the value of each lead or sale so it bids for the customers worth most to you.",
+    },
+    {
+      title: "Your Ads Were Disapproved or the Account Is Suspended",
+      description:
+        "We find the policy issue, fix the ads, landing pages or account details behind it and appeal with Google, as we did for Eazy Bike Repairs.",
+    },
+    {
+      title: "Your Cost per Click Keeps Rising",
+      description:
+        "We tighten match types and negative keywords, improve ad relevance and landing pages to lift Quality Score, and move budget to the hours and areas that convert.",
     },
   ],
 };
@@ -247,8 +257,8 @@ export const managementScopePreviewData = {
 };
 
 export const campaignSelectionPreviewData = {
-  eyebrow: "THE RIGHT CAMPAIGN FOR THE OBJECTIVE",
-  h2: "Google Ads Campaigns Matched to How Your Customers Buy",
+  eyebrow: "CAMPAIGN TYPES",
+  h2: "Google Ads Campaign Types We Manage",
   intro:
     "Campaign selection starts with the business objective and available evidence. We assess demand, budget, measurement and creative requirements before recommending where to advertise.",
   cards: [
@@ -258,6 +268,11 @@ export const campaignSelectionPreviewData = {
         "Reach people actively looking for your products or services. Search campaigns can support local enquiries, treatment searches, B2B demand and other journeys where the customer expresses a relevant need. We align keywords, ads and landing pages with that intent.",
       supportingText:
         "AI Max for Search can expand targeting and adapt assets. We assess its suitability and test it with appropriate measurement and controls.",
+    },
+    {
+      title: "Local Services Ads (US & Canada)",
+      description:
+        "Capture high-intent local calls and booked jobs at the very top of Google with Google Guaranteed / Screened listings for eligible home services, dental and legal businesses in the US and Canada.",
     },
     {
       title: "Shopping Ads",
@@ -284,7 +299,7 @@ export const campaignSelectionPreviewData = {
 
 export const conversionJourneyPreviewData = {
   eyebrow: "AFTER THE CLICK",
-  h2: "Give Every Relevant Click a Better Path to Conversion",
+  h2: "Landing Pages, Tracking and Follow-Up After the Click",
   intro:
     "Campaign performance depends on the experience that follows the ad. Our web development and measurement capabilities help address the gaps between attracting a visitor, receiving an enquiry and understanding its value.",
   panels: [
@@ -357,7 +372,7 @@ export const startingSituationsPreviewData = {
 
 export const onboardingTimelinePreviewData = {
   eyebrow: "HOW THE ENGAGEMENT WORKS",
-  h2: "A Clear Plan for Launch, Learning & Improvement",
+  h2: "How Google Ads Management Works: The First 90 Days",
   intro:
     "The first 90 days establish the foundations for informed campaign decisions. Timing depends on account access, tracking readiness, approvals and the buying cycle. We confirm delivery milestones during onboarding.",
   stages: [
@@ -391,8 +406,8 @@ export const onboardingTimelinePreviewData = {
 };
 
 export const budgetFeesPreviewData = {
-  eyebrow: "PLAN THE INVESTMENT",
-  h2: "Understand Your Google Ads Budget and Management Fees",
+  eyebrow: "COST",
+  h2: "How Much Does Google Ads Management Cost?",
   intro:
     "The right investment depends on your market, offer and acquisition economics. We separate media spending from management and implementation costs so you can assess the full commitment before work begins.",
   cards: [
@@ -404,12 +419,12 @@ export const budgetFeesPreviewData = {
     {
       title: "Management Fee",
       description:
-        "Covers strategy, weekly query pruning, bid optimization, and Looker Studio reporting. Structured as a flat monthly retainer or tiered spend fee based on account complexity and markets.",
+        "Covers strategy, weekly query pruning, bid optimization, and Looker Studio reporting. Management starts at ₹50,000 + GST a month in India, with custom monthly retainers for the US, Canada, UAE and Saudi Arabia.",
     },
     {
       title: "Setup & Supporting Work",
       description:
-        "New account architecture, dedicated landing pages, server-side GTM tracking, product-feed work, or CRM integrations are scoped separately upfront so ongoing management stays transparent.",
+        "New account architecture, dedicated landing pages, server-side GTM tracking, product-feed work, or CRM integrations are scoped separately upfront (from ₹50,000 + GST one-time setup in India) so ongoing management stays transparent.",
     },
   ],
   supportingParagraph:
@@ -419,8 +434,8 @@ export const budgetFeesPreviewData = {
 };
 
 export const businessMarketsPreviewData = {
-  eyebrow: "BUILT AROUND YOUR BUSINESS MODEL",
-  h2: "Acquisition Strategies for Different Buying Journeys",
+  eyebrow: "BY INDUSTRY",
+  h2: "Google Ads for Your Industry",
   intro:
     "Your customer's decision process shapes the campaign. We adapt the approach to what people search for, what they need to trust and how an enquiry or purchase progresses in your business.",
   cards: [
@@ -436,8 +451,8 @@ export const businessMarketsPreviewData = {
       ],
       image: dentalImg,
       imageAlt: "Dental & healthcare practice Google Ads campaign",
-      link: "/industries/dental-practices",
-      linkText: "Dental Industry Ads →",
+      link: "/industries/dental-marketing-agency",
+      linkText: "Google Ads for dentists →",
     },
     {
       title: "Local & Multi-Location Services",
@@ -451,8 +466,8 @@ export const businessMarketsPreviewData = {
       ],
       image: localImg,
       imageAlt: "Local service business advertising across target territories",
-      link: "/local-seo",
-      linkText: "Local Services Ads →",
+      link: "/industries/hvac",
+      linkText: "Google Ads for home services →",
     },
     {
       title: "Ecommerce & Consumer Brands",
@@ -466,8 +481,8 @@ export const businessMarketsPreviewData = {
       ],
       image: ecommerceImg,
       imageAlt: "Ecommerce Google Shopping and Performance Max campaign management",
-      link: "/services/ecommerce-development",
-      linkText: "Retail & Ecommerce Ads →",
+      link: "/industries/retail",
+      linkText: "Google Ads for retail brands →",
     },
     {
       title: "B2B & Professional Services",
@@ -482,22 +497,22 @@ export const businessMarketsPreviewData = {
       image: corporateLegalImg,
       imageAlt: "B2B lead generation and search intent capture",
       link: "/industries/legal",
-      linkText: "B2B & Legal Ads →",
+      linkText: "Google Ads for law firms →",
     },
     {
-      title: "Roofing & Home Contractors",
+      title: "Plumbing and HVAC",
       description:
         "High-ticket replacement and emergency repair campaigns engineered with strict geo-radius boundaries, negative query filtering, and real-time call tracking to eliminate wasted spend.",
-      visitorQuestion: "How do we win high-value roofing and restoration contracts in our primary service areas?",
+      visitorQuestion: "How do we win high-value plumbing and HVAC jobs in our primary service areas?",
       focus: [
         "Geo-fenced territory radius bidding",
         "Emergency click-to-call routing",
-        "High-ticket commercial contract funnels",
+        "High-ticket service call funnels",
       ],
       image: roofingImg,
-      imageAlt: "Roofing and contractor Google Ads acquisition campaigns",
-      link: "/industries/hvac",
-      linkText: "Contractor Industry Ads →",
+      imageAlt: "Plumbing and HVAC Google Ads acquisition campaigns",
+      link: "/industries/plumbing",
+      linkText: "Google Ads for plumbing & HVAC →",
     },
     {
       title: "Real Estate & Construction",
@@ -556,7 +571,7 @@ export const businessMarketsPreviewData = {
 };
 
 export const faqPreviewData = {
-  h2: "Questions About Google Ads Management",
+  h2: "Google Ads Management FAQs",
   faqs: [
     {
       question: "What does a Google Ads management agency do?",
@@ -618,6 +633,16 @@ export const faqPreviewData = {
       answer:
         "Google Ads management can be scoped as a standalone engagement. If the website, tracking or enquiry process needs work, we explain why and identify the options. Your proposal confirms which supporting services, if any, are included.",
     },
+    {
+      question: "How much does Google Ads management cost?",
+      answer:
+        "Management starts at ₹50,000 + GST a month in India (with custom retainers for the US, Canada, UAE and Saudi Arabia), separate from your ad spend paid directly to Google. Typical starting ad budgets are ₹40,000+/mo in India, $1,500+/mo in the US and Canada, and SAR 5,000+/mo in Saudi Arabia.",
+    },
+    {
+      question: "Do you run Google Ads for dental practices?",
+      answer:
+        "Yes. Dental and healthcare is our largest Google Ads client group across Canada, the US and India—pairing treatment-specific Search campaigns with call tracking and patient-ready landing pages.",
+    },
   ],
 };
 
@@ -662,23 +687,22 @@ export const finalOfferPreviewData = {
 };
 
 export const googleAdsOverviewData = {
-  eyebrow: "WHAT IS GOOGLE ADS?",
-  h2: "Capturing High-Intent Demand at the Exact Moment Customers Search",
+  eyebrow: "WHAT IS GOOGLE ADS MANAGEMENT?",
+  h2: "What Is Google Ads Management?",
   intro:
-    "Google Ads is Google's auction based advertising network that positions your business in front of prospects precisely when they have active intent to purchase or enquire. Rather than pushing disruptive messages to cold audiences, Google Ads lets you capture ready-to-buy demand across Google Search, Shopping, YouTube, Maps, and high authority display networks.",
+    "Google Ads is Google's advertising platform. Your ad appears when someone searches for what you sell, and you pay when they click. Google Ads management is the ongoing work of choosing keywords, writing ads, setting budgets and bids, and checking every week which searches turn into calls, bookings and sales.",
   body: [
-    "Every search query represents a customer problem seeking an immediate solution. By combining exact intent targeting, geo location regions, and conversion-engineered landing pages, Google Ads transforms advertising from a speculative expense into a dependable customer acquisition channel.",
-    "At Bixeltek, we bridge the critical gap between ad spend and business revenue. We don't just optimize for clicks or vanity impressions; we structure bid strategies, attribution tracking, and user journeys so your ad budget consistently converts into qualified phone calls, consultation bookings, and measurable commercial transactions."
+    "Because people only see your ad when they are already looking, Google Ads is usually the fastest way to win customers who are ready to buy. It can show your business on Google Search, Shopping, YouTube, Maps and partner websites.",
+    "We don't optimize for clicks or impressions. We set up bidding, conversion tracking and landing pages so your budget turns into qualified phone calls, booked consultations and sales you can measure."
   ],
-  closingCopy:
-    "Target active search intent, eliminate non-converting ad spend, and scale inbound pipeline with certified Google Partner precision.",
+  closingCopy: "",
 };
 
 export const googleAdsWhyChooseData = {
-  eyebrow: "WHY CHOOSE BIXELTEK",
-  h2: "Data-Driven Precision, Verified Expertise & Zero Wasted Ad Spend",
+  eyebrow: "WHY BIXELTEK",
+  h2: "Why Choose Bixeltek as Your Google Ads Agency",
   intro:
-    "We don't manage Google Ads in isolation. We operate as your dedicated commercial growth engine - connecting smart bidding, landing-page conversion architecture, and deep CRM revenue attribution into one cohesive system.",
+    "We don't manage Google Ads in isolation. The same team builds your landing pages, sets up your tracking and connects leads to your CRM, so we can see which searches turn into customers.",
   points: [
     { title: "Certified Official Google Partner Agency with verified track record" },
     { title: "Commercial-first approach: optimizing for revenue, not vanity clicks" },
@@ -691,8 +715,8 @@ export const googleAdsWhyChooseData = {
 };
 
 export const googleAdsRelatedServicesData = {
-  eyebrow: "CONNECTED GROWTH SOLUTIONS",
-  h2: "Our Expertise That Complements Your Google Ads Performance",
+  eyebrow: "RELATED SERVICES",
+  h2: "Services That Make Google Ads Work Better",
   intro:
     "Paid search thrives when backed by strong organic authority, Meta retargeting, server-side analytics, and conversion-focused landing pages. Explore our connected solutions.",
   cards: [
@@ -706,7 +730,7 @@ export const googleAdsRelatedServicesData = {
     {
       title: "SEO & Search Visibility",
       description:
-        "Dominate top organic rankings alongside your paid search campaigns. Build lasting authority and sustainable customer acquisition across Google.",
+        "Rank in organic results alongside your ads, so you keep getting found when you pause spend.",
       linkText: "Explore SEO Services",
       destination: "/services/seo-services",
     },
@@ -737,6 +761,13 @@ export const googleAdsRelatedServicesData = {
         "Custom Shopify, WooCommerce, and headless ecommerce platforms built for product discovery, checkout optimization, and Google Shopping synergy.",
       linkText: "Explore Ecommerce",
       destination: "/services/ecommerce-development",
+    },
+    {
+      title: "Digital Marketing Services",
+      description:
+        "See how Google Ads, SEO, Meta Ads, CRO and tracking work together as one connected acquisition plan.",
+      linkText: "Explore Digital Marketing Services",
+      destination: "/services/grow",
     },
   ],
 };
@@ -816,7 +847,7 @@ export interface GoogleAdsCertificateBadge {
 
 export const googleAdsCertificatesData = {
   eyebrow: "OFFICIAL GOOGLE CERTIFICATIONS",
-  h2: "Our Certificates",
+  h2: "Google Ads Certifications Our Team Holds",
   intro:
     "Our team holds verified Google certifications across search, shopping, display advertising, and web measurement.",
 };

@@ -117,10 +117,10 @@ export interface AutomateFinalCTAData {
 
 export const automateMetadata: AutomateMetadata = {
   title:
-    "Business Automation Services | CRM, Integrations & Workflow Automation | Bixeltek",
+    "Business Automation Services: CRM, WhatsApp & AI Workflows | Bixeltek",
 
   description:
-    "Connect CRM, WhatsApp, forms, marketing, ecommerce and business systems with practical workflow automation, integrations, reporting and AI-assisted processes.",
+    "We connect your CRM, ERP, WhatsApp, ads and online store so leads, orders and reports move by themselves. HubSpot, Zoho, ERPNext, n8n and more.",
 
   keywords: [
     "business automation services",
@@ -141,7 +141,7 @@ export const automateMetadata: AutomateMetadata = {
   ],
 
   canonical:
-    "https://bixeltek.com/services/automate",
+    "https://bixeltek.com/services/automation",
 };
 
 
@@ -202,7 +202,7 @@ export const automateJumpLinks: JumpLinkItem[] = [
 
 export const automateHero: AutomateHeroData = {
   eyebrow:
-    "AUTOMATE · CRM · INTEGRATIONS · WORKFLOWS · AI",
+    "AUTOMATION · CRM · INTEGRATIONS · WHATSAPP · AI",
 
   h1:
     "Business Automation Services: CRM, WhatsApp and AI Workflows",
@@ -214,7 +214,7 @@ export const automateHero: AutomateHeroData = {
     "We connect the systems behind your business and automate repeatable workflows - from lead routing and CRM updates to WhatsApp communication, reporting, ecommerce operations, API integrations and practical AI-assisted processes.",
 
   primaryButtonText:
-    "Talk to an Expert",
+    "Find What to Automate First",
 
   primaryButtonHref:
     "#automation-project",
@@ -239,7 +239,7 @@ export const automateOverview: AutomateOverviewData = {
     "WHAT BUSINESS AUTOMATION MEANS",
 
   h2:
-    "Automation Should Connect the Work, Not Just Add More Tools",
+    "What Business Automation Means: Connecting the Tools You Already Use",
 
   intro:
     "Most businesses do not need another disconnected piece of software. They need the systems they already use to communicate more reliably with each other.",
@@ -279,18 +279,13 @@ export const automateCapabilities: AutomateCapability[] = [
       "Sales notifications and follow-ups",
     ],
 
-    links: [
-      {
-        label: "CRM & Workflow Automation",
-        href: "/services/automation",
-      },
-    ],
+    links: [],
 
     ctaText:
-      "CRM & Workflow Automation",
+      "See Automation Problems We Fix",
 
     ctaHref:
-      "/services/automation",
+      "#problems-we-fix",
   },
 
   {
@@ -448,13 +443,18 @@ export const automateCapabilities: AutomateCapability[] = [
       "Cross-system data aggregation",
     ],
 
-    links: [],
+    links: [
+      {
+        label: "Analytics & Conversion Tracking",
+        href: "/services/analytics-tracking",
+      },
+    ],
 
     ctaText:
-      "Improve My Reporting",
+      "Explore Analytics & Tracking",
 
     ctaHref:
-      "#automation-project",
+      "/services/analytics-tracking",
   },
 
 ];
@@ -479,7 +479,7 @@ export const automateConnectedSystems = {
     "SYSTEMS WE CONNECT",
 
   h2:
-    "Systems We Connect",
+    "Systems We Connect: CRM, ERP, WhatsApp, Ads and Ecommerce",
 
   intro:
     "We connect the CRMs, ERPs, messaging APIs, ad platforms, and automation engines your business already relies on—without forcing you to replace working software.",
@@ -806,7 +806,7 @@ export const automateEngagementOptions: AutomateEngagementOption[] = [
 export const automateWhyChoose: AutomateWhyChoosePoint[] = [
   {
     title:
-      "100+ Businesses & Practices Scaled Since 2021",
+      "100+ Businesses & Practices Supported Since 2021",
 
     description:
       "Practical systems integration, API connectivity, and marketing operations streamlining mission-critical workflows for 100+ growing businesses and practices.",
@@ -861,16 +861,16 @@ export const automateWhyChoose: AutomateWhyChoosePoint[] = [
 export const automateRelatedServices: AutomateRelatedService[] = [
   {
     title:
-      "Build the Digital Systems Automation Runs Through",
+      "Web Applications and Portals",
 
     description:
       "Websites, ecommerce platforms, applications and custom systems provide the foundation where many automation workflows begin.",
 
     href:
-      "/services/build",
+      "/services/custom-app-development/web-applications",
 
     ctaText:
-      "Explore Build",
+      "Explore Web Applications",
   },
 
   {
@@ -884,7 +884,7 @@ export const automateRelatedServices: AutomateRelatedService[] = [
       "/services/grow",
 
     ctaText:
-      "Explore Grow",
+      "Explore Digital Marketing Services",
   },
 
   {
@@ -910,10 +910,10 @@ export const automateRelatedServices: AutomateRelatedService[] = [
 export const automateFAQs: FAQItem[] = [
   {
     question:
-      "What does Bixeltek mean by Automate?",
+      "What is business automation?",
 
     answer:
-      "Automate covers the systems, integrations and workflows that help businesses reduce repetitive manual work, move information between tools and handle customer or operational processes more consistently.",
+      "Business automation connects your website, CRM, ERP, WhatsApp and reporting tools so repeatable tasks—such as lead routing, order sync and follow-up messages—run automatically based on clear rules. It reduces manual data copying, speeds up response times and keeps customer records consistent across teams.",
   },
 
   {
@@ -1011,6 +1011,13 @@ export const automateFAQs: FAQItem[] = [
     answer:
       "A useful starting point is usually a repeatable process that happens frequently, involves multiple people or systems, creates delays or errors, and has a clear business outcome. We can map the workflow and prioritize opportunities before implementation.",
   },
+  {
+    question:
+      "How much does business automation cost?",
+
+    answer:
+      "Cost depends on the number of systems being connected, whether native APIs or custom webhooks are required, and whether ongoing monitoring is included. Simple single-workflow automations are scoped as fixed projects, while multi-system CRM and ERP integrations are quoted after a short discovery review.",
+  },
 ];
 
 
@@ -1029,7 +1036,7 @@ export const automateFinalCTA: AutomateFinalCTAData = {
     "You do not need to automate everything. Start by identifying where information gets stuck, where your team repeats the same work and where customers or leads are waiting for the next step.",
 
   primaryButtonText:
-    "Talk to an Expert",
+    "Book an Automation Review",
 
   primaryButtonHref:
     "#automation-project",

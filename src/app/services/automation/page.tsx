@@ -1,321 +1,284 @@
 import React from "react";
-import { Metadata } from "next";
+import type { Metadata } from "next";
 
-// Data Source of Truth for Automation
 import {
-  automationMetadata,
-  automationBreadcrumbs,
-  automationJumpLinks,
-  automationHeroPreviewData,
-  automationOverview,
-  automationProblems,
-  whenAutomationMakesSense,
-  automationScope,
-  automationUseCases,
-  automationSystems,
-  automationPrinciples,
-  automationMeasurement,
-  automationProcess,
-  automationWhyChoose,
-  automationCaseStudies,
-  automationInvestmentFactors,
-  automationPostLaunch,
-  automationRelatedServices,
-  automationFaqs,
-  automationFinalCta,
-} from "@/data/service/automation";
+  automateMetadata,
+  automateHero,
+  automateOverview,
+  automateCapabilities,
+  automateConnectedSystems,
+  automateExampleWorkflows,
+  automateProcess,
+  automateEngagementOptions,
+  automateWhyChoose,
+  automateRelatedServices,
+  automateFAQs,
+  automateFinalCTA,
+} from "@/data/service/pillars/automate";
 
-// Generic Reusable Service Components
 import {
-  ServicePageNav,
-  ServiceHero,
-  ServiceOverviewSection,
-  ServiceProblemSection,
-  ServiceSuitabilitySection,
-  ServiceScopeSection,
-  ServiceContentPanels,
-  ServiceProcess,
-  ServiceWhyChooseUs,
-  ServiceSelectedWork,
-  ServiceInvestment,
-  ServicePostLaunchSection,
-  ServiceRelatedServices,
-  ServiceFAQ,
-  ServiceFinalCTA,
-  ServiceUseCaseSection,
-} from "@/components/services/common";
+  PillarHero,
+  PillarOverview,
+  PillarCapabilities,
+  PillarConnected,
+  AutomateExampleWorkflows,
+  PillarProcess,
+  PillarEngagement,
+  PillarWhy,
+  PillarRelated,
+  PillarFinalCTA,
+  PillarModalProvider,
+} from "@/components/pillar";
 
-// Dedicated Supporting Components for Structured Content
-import AutomationSystemsSection from "@/components/services/automation/AutomationSystemsSection";
-
-// Global Layout & Trust Components
-import { Header } from "@/components/navbar/Header";
+import { ServiceFAQ, ServiceRelatedServices } from "@/components/services/common";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
+import { Header } from "@/components/navbar/Header";
+import ProofPointsBar from "@/components/Home2/ProofPointsBar";
 
-// Assets & Icons
-import techMockupImg from "@/assets/techmockup.png";
-import dashboardImg from "@/assets/dashboard-image.png";
-import heroImg from "@/assets/automation-hero.jpg";
+import automateHeroImg from "@/assets/automate-hero.png";
 import overviewImg from "@/assets/automation-overview.jpg";
-import postlauncImg from "@/assets/post-launch-automation.jpg";
-import {
-  GitBranch,
-  Database,
-  Megaphone,
-  MessageSquare,
-  BarChart3,
-  Code2,
-} from "lucide-react";
-import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
-
-// Tools / capabilities ledger for ServiceFinalCTA derived from automation scope & systems
-const automationFinalCtaTools: TechStackItem[] = [
-  {
-    name: "CRM & Pipelines",
-    category: "Lead Management",
-    description: "Configuring stages, routing, assignment, and ownership rules across your CRM.",
-    icon: <Database className="w-5 h-5" />,
-  },
-  {
-    name: "Marketing & Campaigns",
-    category: "Acquisition Flow",
-    description: "Connecting Google Ads, Meta campaigns, and form submissions into the CRM.",
-    icon: <Megaphone className="w-5 h-5" />,
-  },
-  {
-    name: "Customer Messaging",
-    category: "Communication",
-    description: "Automating transactional emails, notifications, and scheduled follow-ups.",
-    icon: <MessageSquare className="w-5 h-5" />,
-  },
-  {
-    name: "Operational Workflows",
-    category: "Business Logic",
-    description: "Automating internal handoffs, approvals, status updates, and tasks.",
-    icon: <GitBranch className="w-5 h-5" />,
-  },
-  {
-    name: "Reporting & Visibility",
-    category: "Analytics",
-    description: "Synchronizing data sources to eliminate repetitive manual report compilation.",
-    icon: <BarChart3 className="w-5 h-5" />,
-  },
-  {
-    name: "Custom APIs & Webhooks",
-    category: "Integrations",
-    description: "Connecting non-standard business tools and legacy databases reliably.",
-    icon: <Code2 className="w-5 h-5" />,
-  },
-];
 
 export const metadata: Metadata = {
-  title: automationMetadata.title,
-  description: automationMetadata.description,
-  keywords: automationMetadata.keywords,
-  alternates: {
-    canonical: automationMetadata.canonical,
-  },
+  title: automateMetadata.title,
+  description: automateMetadata.description,
+  keywords: automateMetadata.keywords,
+  alternates: { canonical: automateMetadata.canonical },
   openGraph: {
-    title: automationMetadata.title,
-    description: automationMetadata.description,
-    url: automationMetadata.canonical,
+    title: automateMetadata.title,
+    description: automateMetadata.description,
+    url: automateMetadata.canonical,
+    images: [
+      {
+        url: "https://bixeltek.com/BIXELTEKLOGO.png",
+        width: 1200,
+        height: 630,
+        alt: "Bixeltek - Business Automation Services",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: automateMetadata.title,
+    description: automateMetadata.description,
+    images: ["https://bixeltek.com/BIXELTEKLOGO.png"],
   },
 };
 
-export const dynamic = "force-dynamic";
+export default function AutomationServicesPage() {
+  const capabilities = automateCapabilities.map((c) => ({
+    number: c.number,
+    label: c.label,
+    title: c.title,
+    description: c.description,
+    items: c.items,
+    links: c.links,
+    ctaText: c.ctaText,
+    ctaHref: c.ctaHref,
+  }));
 
-export default function AutomationServicePage() {
+  const processStages = automateProcess.map((stage) => ({
+    number: stage.number,
+    title: stage.title,
+    description: stage.description,
+  }));
+
+  const engagementModels = automateEngagementOptions.map((opt) => ({
+    title: opt.title,
+    description: opt.description,
+    bestFor: opt.bestFor,
+    includes: opt.items,
+    ctaText: opt.ctaText,
+    ctaHref: opt.ctaHref,
+  }));
+
   return (
-    <main className="bg-[#08080C] min-h-screen">
-      <Header />
+    <PillarModalProvider>
+      <main className="min-h-screen bg-white w-full overflow-x-clip">
+        <Header />
 
-      {/* 03 Hero */}
-      <ServiceHero
-        eyebrow={automationHeroPreviewData.eyebrow}
-        h1={automationHeroPreviewData.h1}
-        p1={automationHeroPreviewData.p1}
-        p2={automationHeroPreviewData.p2}
-        primaryButtonText={automationHeroPreviewData.primaryButtonText}
-        primaryButtonHref={automationHeroPreviewData.primaryButtonHref}
-        microcopy={automationHeroPreviewData.microcopy}
-        visualTagSubtitle="Process Engineering"
-        visualTagTitle="CRM · Workflows · Integrations"
-        visualBadgeText="Production Ready"
-        visualImage={heroImg}
-      />
+        {/* 01. Hero */}
+        <PillarHero
+          {...automateHero}
+          backgroundImage={automateHeroImg}
+          layers={automateCapabilities.map((c) => ({ label: c.label, title: c.title }))}
+        />
 
-      {/* 04 Client Trust Marquee */}
-      <ClientTrustMarquee />
+        <ClientTrustMarquee />
 
-      {/* 05 What Business Automation Actually Means */}
-      <ServiceOverviewSection
-        id="what-automation-means"
-        eyebrow={automationOverview.eyebrow}
-        h2={automationOverview.h2}
-        intro={automationOverview.intro}
-        body={automationOverview.body}
-        closingCopy={automationOverview.closingCopy}
-        imageSrc={overviewImg}
-        imageAlt="Business automation, workflow design, and systems connection"
-        direction="left"
-      />
+        {/* 02. Overview: What Business Automation Means */}
+        <PillarOverview
+          id="overview"
+          {...automateOverview}
+          image={overviewImg}
+        />
 
-      {/* <ServiceProblemSection
-        id="where-opportunities-are-lost"
-        eyebrow="WHERE OPPORTUNITIES ARE LOST"
-        h2="The Operational Gaps That Make Growth Harder to Manage"
-        intro="When marketing, enquiries, and operations sit in disconnected systems, important actions fall through the cracks between the steps."
-        cards={automationProblems}
-      />
+        {/* 02b. Track Record */}
+        <ProofPointsBar
+          eyebrow="AUTOMATION TRACK RECORD"
+          heading={
+            <>
+              Automation Results <br /> Since 2021
+            </>
+          }
+          description="Connecting CRMs, ERPs, WhatsApp, and AI workflows for 100+ businesses and running our own SalesGrid stack internally."
+          items={[
+            {
+              iconName: "target",
+              num: "a1",
+              value: "2021",
+              label: "Since 2021",
+              badgeText: "ESTABLISHED • WORKFLOW SYSTEMS • ",
+              detail: "Building CRM, API, and workflow automations since 2021.",
+              phase: "SINCE",
+              accent: false,
+            },
+            {
+              iconName: "award",
+              num: "a2",
+              value: "100+",
+              label: "Businesses Supported",
+              badgeText: "VERIFIED • CLIENT SYSTEMS • ",
+              detail: "100+ businesses and practices supported across 5+ markets.",
+              phase: "CLIENTS",
+              accent: true,
+            },
+            {
+              iconName: "layers",
+              num: "a3",
+              value: "SalesGrid",
+              label: "Internal Stack",
+              badgeText: "WE RUN WHAT WE BUILD • ",
+              detail: "Our own SalesGrid CRM & lead-routing workflow runs daily.",
+              phase: "INTERNAL",
+              accent: false,
+            },
+            {
+              iconName: "trending",
+              num: "a4",
+              value: "<60s",
+              label: "Lead Routing",
+              badgeText: "INSTANT • WHATSAPP & CRM • ",
+              detail: "Automated ad-to-CRM and WhatsApp response in under a minute.",
+              phase: "RESPONSE",
+              accent: false,
+            },
+          ]}
+        />
 
-      <ServiceSuitabilitySection
-        id="when-automation-makes-sense"
-        eyebrow={whenAutomationMakesSense.eyebrow}
-        h2={whenAutomationMakesSense.h2}
-        intro={whenAutomationMakesSense.intro}
-        points={whenAutomationMakesSense.points}
-        advisory={whenAutomationMakesSense.notAlwaysNeeded}
-      /> */}
+        {/* 02c. Automation Problems We Fix */}
+        <ServiceRelatedServices
+          id="problems-we-fix"
+          eyebrow="PROBLEMS WE FIX"
+          h2="Automation Problems We Fix"
+          intro="Connect the tools you already use so leads, orders and reports move automatically without manual copying."
+          cards={[
+            {
+              title: "Leads Wait Hours for a Reply",
+              description:
+                "Every form, ad lead and WhatsApp message gets an instant reply and lands in your CRM with an owner assigned.",
+              linkText: "WhatsApp automation",
+              destination: "/services/automation/whatsapp-marketing",
+            },
+            {
+              title: "Your Team Copies Orders Into the ERP by Hand",
+              description:
+                "Paid orders create the invoice, update stock and send the customer a dispatch message on their own.",
+              linkText: "ERP and CRM integrations",
+              destination: "/services/erp-crm-integrations",
+            },
+            {
+              title: "Reports Take a Day to Put Together",
+              description:
+                "Ad spend, leads, pipeline and revenue land in one dashboard that updates itself.",
+              linkText: "Analytics and conversion tracking",
+              destination: "/services/analytics-tracking",
+            },
+            {
+              title: "Nobody Knows Who Owns Each Lead",
+              description:
+                "Rules assign every enquiry to a person, set a follow-up task and alert a manager if it isn't picked up.",
+              linkText: "Explore CRM & Workflow Automation",
+              destination: "#capabilities",
+            },
+          ]}
+          gridCols={2}
+        />
 
-      {/* 08 What We Automate (Service Scope) */}
-      <ServiceScopeSection
-        id="what-we-automate"
-        eyebrow="WHAT OUR AUTOMATION WORK COVERS"
-        h2="End-to-End Workflow Engineering from Process Mapping to Connected Systems"
-        intro="We structure automation around your actual operations, connecting customer touchpoints, lead handoffs, internal workflows, and reporting."
-        cards={automationScope}
-        scopeNote="Every engagement begins by mapping your existing business workflows, identifying friction, and establishing clear process rules before technical implementation."
-      />
+        {/* 03. Capabilities: Our Automation Services */}
+        <PillarCapabilities
+          id="capabilities"
+          eyebrow="OUR AUTOMATION SERVICES"
+          h2="Our Automation Services"
+          intro="Explore each automation area to see the systems we connect, how we eliminate manual handoffs, and where each workflow links."
+          capabilities={capabilities}
+        />
 
-       <ServiceRelatedServices
-        id="related-services"
-        eyebrow="CONNECTED CAPABILITIES"
-        h2="Digital Capabilities That Connect with Your Business Automation"
-        intro="Automation does not operate in isolation. It coordinates with your website, ad campaigns, search visibility, online store, CRO, and mobile applications."
-        cards={automationRelatedServices}
-      />
+        {/* 04. Connected Systems: Systems We Connect */}
+        <PillarConnected
+          id="connected-systems"
+          eyebrow={automateConnectedSystems.eyebrow}
+          h2={automateConnectedSystems.h2}
+          intro={automateConnectedSystems.intro}
+          points={automateConnectedSystems.points}
+          centerLabel="Your Business"
+          centerSub="Connected Systems"
+        />
 
-         <AutomationSystemsSection
-        id="crm-integrations"
-        eyebrow="CRM & INTEGRATIONS"
-        h2="Connecting the Core Systems Behind Your Business Operations"
-        intro="Automation depends on clean data movement between platforms. We integrate CRM records, website forms, ad channels, messaging platforms, operations and custom APIs so your tools work as a single coordinated system."
-        cards={automationSystems}
-        supportingNote="Automation should connect the tools your team already uses rather than creating another isolated system. We focus on reliable data flow and clear boundaries between platforms."
-      />
+        {/* 04b. Example Workflows, Security & Pricing */}
+        <AutomateExampleWorkflows
+          workflows={automateExampleWorkflows.workflows}
+          reliability={automateExampleWorkflows.reliability}
+        />
 
-      {/* 09 Automation Use Cases */}
-      <ServiceUseCaseSection
-        id="workflows"
-        eyebrow="AUTOMATION USE CASES"
-        h2="Practical Automation Across Distinct Business Functions"
-        intro="From enquiry routing and pipeline updates to customer communication and recurring reporting, we structure automation around where repetitive manual work creates friction."
-        cards={automationUseCases}
-        badgeLabel="Workflow"
-        examplesTitle="Workflow Elements"
-      />
+        {/* 05. Process: How We Build an Automation */}
+        <PillarProcess
+          id="process"
+          eyebrow="HOW WE BUILD AUTOMATION"
+          h2="How We Build an Automation"
+          intro="We document current operations and identify exception cases before connecting systems, ensuring every workflow remains dependable in production."
+          stages={processStages}
+        />
 
-      {/* 10 CRM & Integrations */}
-     
+        {/* 07. Ways to Work Together */}
+        <PillarEngagement
+          id="engagement"
+          eyebrow="WAYS TO WORK WITH US"
+          h2="Ways to Work With Us"
+          intro="From fixing a single broken workflow to orchestrating cross-platform integrations and designing full operational roadmaps."
+          models={engagementModels}
+        />
 
-      {/* 11 Automation Principles (How We Design Automation) */}
-      <ServiceContentPanels
-        id="principles"
-        eyebrow="HOW WE DESIGN AUTOMATION"
-        h2="Workflows Built for Dependability and Human Reality"
-        intro="Automation should make work clearer, not more complicated. We build around business processes, clear ownership, and exception paths rather than automating blindly."
-        panels={automationPrinciples}
-        image={dashboardImg}
-        imageAlt="Automation architecture, workflow design, and operational visibility"
-        direction="right"
-        supportingNote="Engineered for real operational resilience: clear ownership, exception handling, data integrity, and measurable business impact."
-      />
+        {/* 08. Why Bixeltek */}
+        <PillarWhy
+          id="why-bixeltek"
+          eyebrow="WHY BIXELTEK"
+          h2="Why Businesses Trust Us to Connect Their Systems"
+          intro="We approach automation from business reality, ensuring workflows are maintainable, customer-friendly, and built for edge cases."
+          points={automateWhyChoose}
+        />
 
-      {/* 13 Our Process (How We Work) */}
-      <ServiceProcess
-        id="automation-process"
-        eyebrow="OUR AUTOMATION PROCESS"
-        h2="A Methodical Lifecycle from Process Mapping to Continuous Optimization"
-        intro="We move from understanding the current process through workflow design, integration, and comprehensive journey testing to post-launch refinement."
-        stages={automationProcess.map((stage) => ({
-          stageNumber: stage.number,
-          title: stage.title,
-          description: stage.description,
-        }))}
-        supportingParagraph="Effective automation requires continuous alignment between operational rules, team ownership, and data reliability."
-      />
+        {/* 09. Related Services */}
+        <PillarRelated
+          id="related"
+          eyebrow="RELATED SERVICES"
+          h2="Services That Work With Automation"
+          items={automateRelatedServices}
+        />
 
-      {/* 14 Why Bixeltek */}
-      <ServiceWhyChooseUs
-        id="why-bixeltek"
-        data={automationWhyChoose as any}
-      />
+        {/* 10. FAQs */}
+        <ServiceFAQ
+          id="faqs"
+          eyebrow="FREQUENTLY ASKED QUESTIONS"
+          h2="Business Automation FAQs"
+          faqs={automateFAQs}
+        />
 
-      {/* 15 Selected Work (Graceful Empty State with Consultation CTA) */}
-      {/* <ServiceSelectedWork
-        id="selected-work"
-        eyebrow="SELECTED WORK"
-        h2="Practical Business Automation Systems Built for Measurable Value"
-        intro="We build workflows and integrations that eliminate manual bottlenecks, protect customer data, and improve operational visibility."
-        cards={automationCaseStudies}
-        supportingNote="We maintain strict client confidentiality. Verified case studies with attributable workflow outcomes are added as engagements become publicly shareable."
-        emptyStateCtaText="Review My Business Workflow"
-        emptyStateCtaHref="#plan-project"
-      /> */}
+        {/* 11. Final CTA */}
+        <PillarFinalCTA id="automation-project" {...automateFinalCTA} />
 
-      {/* 16 Investment Factors */}
-      {/* <ServiceInvestment
-        id="investment"
-        eyebrow="INVESTMENT & SCOPE"
-        h2="How Business Automation Investment Is Determined"
-        intro="There is no single package for business automation. Project investment reflects workflow complexity, system integration requirements, data quality, and ongoing optimization needs."
-        cards={automationInvestmentFactors}
-        closingCopy="We map your workflows and technical dependencies before proposing an engagement scope, ensuring the investment matches actual operational value."
-        buttonText="Review My Business Workflow"
-        buttonHref="#plan-project"
-      /> */}
-
-      {/* 17 Post Launch (Beyond the First Workflow) */}
-      <ServicePostLaunchSection
-        id="post-launch"
-        eyebrow={automationPostLaunch.eyebrow}
-        h2={automationPostLaunch.h2}
-        intro={automationPostLaunch.intro}
-        items={automationPostLaunch.points}
-        image={postlauncImg}
-        ctaText="Review My Business Workflow"
-        ctaHref="#plan-project"
-        browserUrl="ops.bixeltek.com/workflow-monitoring"
-        statusText="Active Telemetry"
-        badgeSubtitle="Continuous Workflow Evolution"
-        badgeTitle="Exception Handling & Auditing Active"
-      />
-
-      {/* 18 Related Services */}
-
-
-      {/* 19 FAQs */}
-      <ServiceFAQ
-        id="faqs"
-        eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Frequently Asked Questions About Business Automation"
-        faqs={automationFaqs}
-      />
-
-      {/* 20 Final CTA & Contact Form */}
-      <ServiceFinalCTA
-        id="plan-project"
-        eyebrow={automationFinalCta.eyebrow}
-        h2={automationFinalCta.h2}
-        intro={automationFinalCta.description}
-        sectionSubtitle="Workflow & Integration Capabilities"
-        tools={automationFinalCtaTools}
-      />
-
-      {/* 21 Global Footer */}
-      <Footer />
-    </main>
+        <Footer />
+      </main>
+    </PillarModalProvider>
   );
 }
-

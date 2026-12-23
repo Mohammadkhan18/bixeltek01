@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Bixeltek Analytics & Tracking - service-page content draft
  *
  * Content-first draft for a service page focused on measurement planning,
@@ -21,9 +21,9 @@
  */
 
 export const analyticsTrackingMetadata = {
-  title: "Analytics & Tracking Services | GA4, GTM & Conversion Tracking - Bixeltek",
+  title: "Analytics & Conversion Tracking Services | GA4 & GTM | Bixeltek",
   description:
-    "Set up and validate GA4, Google Tag Manager and conversion tracking around the actions that matter to your business. Make website, campaign and ecommerce data easier to trust and act on.",
+    "GA4, Google Tag Manager, Meta CAPI and Google Ads conversion tracking set up properly. Stop guessing which campaigns bring leads and sales.",
   keywords: [
     "analytics and tracking services",
     "GA4 setup services",
@@ -39,14 +39,13 @@ export const analyticsTrackingMetadata = {
     "marketing analytics and reporting",
     "conversion tracking audit",
   ],
-  // Existing Bixeltek references use this route; confirm the canonical URL in the app.
-  canonicalPath: "/analytics-and-cro-services",
+  canonicalPath: "/services/analytics-tracking",
 };
 
 export const analyticsTrackingBreadcrumbs = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
-  { label: "Analytics & Tracking", href: "/analytics-and-cro-services" },
+  { label: "Analytics & Tracking", href: "/services/analytics-tracking" },
 ];
 
 export const analyticsTrackingJumpLinks = [
@@ -58,11 +57,11 @@ export const analyticsTrackingJumpLinks = [
 ];
 
 export const analyticsTrackingHero = {
-  eyebrow: "ANALYTICS · EVENT TRACKING · CONVERSION MEASUREMENT",
-  h1: "Know Which Digital Actions Are Moving Your Business Forward",
+  eyebrow: "GA4 · TAG MANAGER · CONVERSION TRACKING",
+  h1: "Analytics and Conversion Tracking You Can Actually Trust",
   description:
-    "Website traffic is easy to count. Understanding which campaigns, pages and customer actions contribute to meaningful enquiries or sales takes a more deliberate measurement setup. Bixeltek helps define what to track, implement the right events, validate the data and turn reports into clearer next steps.",
-  primaryCta: { label: "Talk to an Expert", href: "#analytics-tracking-contact" },
+    "Website traffic is easy to count. Knowing which Google Ads, Meta campaigns, or pages actually bring leads and sales takes a proper tracking setup. Bixeltek sets up GA4, Google Tag Manager and server-side conversion tracking so your numbers match your real business results.",
+  primaryCta: { label: "Get a Free Tracking Check", href: "#analytics-tracking-contact" },
   secondaryCta: { label: "Explore Our Services", href: "/services" },
   supportingText:
     "For businesses that need clearer website, lead-generation, paid-media or ecommerce measurement.",
@@ -70,8 +69,8 @@ export const analyticsTrackingHero = {
 };
 
 export const analyticsTrackingOverview = {
-  eyebrow: "MORE THAN INSTALLING AN ANALYTICS TAG",
-  h2: "A Measurement Setup Should Answer Business Questions",
+  eyebrow: "WHY TRACKING MATTERS",
+  h2: "Your Analytics Should Tell You Which Campaigns Make Money",
   intro:
     "Analytics tools can show visits, sessions and on-site activity, but those numbers are useful only when the data is collected consistently and connected to a question the business needs to answer. We begin with the decisions you want to make, then work backwards to the events, campaign details and reports required to support them.",
   body:
@@ -99,38 +98,38 @@ export const analyticsTrackingOverview = {
 
 export const analyticsTrackingProblems = {
   id: "analytics-tracking-problems",
-  eyebrow: "WHEN THE NUMBERS ARE HARD TO TRUST",
-  h2: "You Cannot Improve What Your Setup Cannot Reliably Measure",
+  eyebrow: "COMMON TRACKING PROBLEMS",
+  h2: "Common Tracking Problems That Cost You Ad Budget",
   intro:
     "Tracking issues are not always obvious. A dashboard may look complete while important events are missing, duplicated or defined differently across tools. We inspect the implementation and the real customer journey before recommending what needs to change.",
   cards: [
     {
-      title: "Enquiries Are Happening, but Tracking Is Missing Them",
+      title: "Leads Come In, but Analytics Misses Them",
       description:
         "Forms, phone links, WhatsApp links, bookings or other contact actions may not be captured - or the configured event may fire before a form has actually succeeded. We check how the action works and what confirmation is available.",
     },
     {
-      title: "GA4 and Ad Platforms Show Different Totals",
+      title: "GA4 and Ad Platforms Show Different Numbers",
       description:
         "Different attribution models, reporting windows, consent states, event definitions and duplicate firing can produce different counts. We investigate the most likely causes and document what is and is not comparable rather than promising identical totals.",
     },
     {
-      title: "Campaigns Have No Dependable Conversion Signal",
+      title: "Ad Campaigns Have No Reliable Conversion Signal",
       description:
         "Ad platforms may be optimizing toward incomplete, duplicated or low-value actions. We check which events are sent, how they are defined and whether the event is suitable for the campaign objective.",
     },
     {
-      title: "Ecommerce Reports Do Not Explain the Funnel",
+      title: "Ecommerce Reports Don't Show Where Buyers Drop Off",
       description:
         "If product views, cart activity, checkout steps or purchases are missing or inconsistently parameterized, it becomes harder to see where shoppers drop off. Ecommerce tracking should reflect the store's actual implementation and order flow.",
     },
     {
-      title: "Reports Show Activity but Not Useful Outcomes",
+      title: "Reports Show Traffic, Not Business Results",
       description:
         "Visits, impressions and engagement can describe activity without showing which source produces relevant leads or sales. We align reporting with the business indicators that are available and meaningful.",
     },
     {
-      title: "Nobody Knows How the Tracking Was Built",
+      title: "Nobody Knows How the Tracking Was Set Up",
       description:
         "Unclear tag names, overlapping tools and undocumented triggers make future changes risky. A maintainable setup needs sensible naming, testing notes and a handover that explains how the key events work.",
     },
@@ -171,7 +170,7 @@ export const analyticsTrackingStartingSituations = {
 export const analyticsTrackingScope = {
   id: "analytics-tracking-scope",
   eyebrow: "WHAT WE CAN SET UP",
-  h2: "Tracking Built Around Your Website, Campaigns and Sales Journey",
+  h2: "GA4, Tag Manager and Conversion Tracking Services",
   intro:
     "The scope should fit your current stack and the questions you need answered. Depending on access and technical requirements, work may involve an audit, a new implementation, repairs to existing tags or a reporting layer on top of reliable data.",
   items: [
@@ -217,7 +216,7 @@ export const analyticsTrackingScope = {
     },
   ],
   scopeNote:
-    "Confirm the exact deliverables before publishing this as a fixed package. Server-side tagging, custom data-layer development, CRM integrations, offline conversion imports, consent-management-platform implementation, advanced ecommerce tracking and dashboard connectors may require separate technical discovery and scoping.",
+    "What's quoted separately: Server-side tagging, custom data layers, CRM and offline conversion imports, consent platforms, and Looker Studio dashboards are scoped based on your stack.",
 };
 
 export const analyticsTrackingEventFramework = {
@@ -310,7 +309,7 @@ export const analyticsTrackingEventFramework = {
 
 export const analyticsTrackingAudit = {
   eyebrow: "WHAT A TRACKING REVIEW SHOULD CHECK",
-  h2: "Find the Data Problems Before Building More Reports",
+  h2: "Find What Is Broken Before Spending More on Ads",
   intro:
     "A tracking audit should look at how data is produced, not just whether an analytics tag is present. These checks help separate configuration issues from differences that are expected between reporting systems.",
   checks: [
@@ -352,7 +351,7 @@ export const analyticsTrackingAudit = {
     },
   ],
   closingCopy:
-    "The output should be a prioritized issue list: what is broken, what is missing, what is simply measured differently, which items matter commercially and what work is required to address them.",
+    "What you get: A clear list of what is firing, what is broken, and what to fix first — written in plain language so your team or ours can act on it.",
 };
 
 export const analyticsTrackingMeasurementModel = {
@@ -399,7 +398,7 @@ export const analyticsTrackingMeasurementModel = {
 export const analyticsTrackingProcess = {
   id: "analytics-tracking-process",
   eyebrow: "HOW WE WORK",
-  h2: "Define, Implement, Test and Hand Over a Measurement Setup",
+  h2: "How We Set Up and Test Your Tracking",
   intro:
     "Tracking is not finished when a tag is added. The important events need clear definitions, a tested implementation and documentation that makes future changes safer and easier to understand.",
   steps: [
@@ -419,7 +418,7 @@ export const analyticsTrackingProcess = {
       number: "03",
       title: "Create the Measurement Plan",
       description:
-        "Document the events, parameters, triggers, key events, campaign conventions and expected reporting treatment. Separate confirmed outcomes from proxy signals and diagnostic events.",
+        "Document the events, parameters, triggers, key events, campaign conventions and expected reporting treatment. For example, for a clinic we separate a click on a phone or booking button (proxy signal) from a confirmed booking page (verified conversion).",
     },
     {
       number: "04",
@@ -444,7 +443,7 @@ export const analyticsTrackingProcess = {
 
 export const analyticsTrackingBusinessFit = {
   eyebrow: "MEASUREMENT FOR DIFFERENT BUSINESS MODELS",
-  h2: "The Right Tracking Plan Depends on How Customers Convert",
+  h2: "Conversion Tracking for Your Business Model",
   intro:
     "Different businesses need different evidence. A local service business may need to understand relevant calls and enquiries, while an ecommerce team needs order and checkout data. These are starting points for discovery, not fixed templates.",
   cards: [
@@ -556,7 +555,7 @@ export const analyticsTrackingReporting = {
 
 export const analyticsTrackingWhyBixeltek = {
   eyebrow: "WHY BIXELTEK",
-  h2: "Measurement Considered Alongside Your Website and Growth Channels",
+  h2: "Tracking Built Alongside Your Ads and Website",
   intro:
     "Tracking sits between the website, campaigns and the systems that record business outcomes. Bixeltek works across web development and digital marketing, which provides a practical context for diagnosing whether a measurement problem sits in the tag setup, the page interaction, the campaign configuration or the next step in the customer journey.",
   points: [
@@ -595,8 +594,8 @@ export const analyticsTrackingWhyBixeltek = {
 
 
 export const analyticsTrackingInvestment = {
-  eyebrow: "SCOPE & INVESTMENT",
-  h2: "What Determines the Cost of Analytics & Tracking Work?",
+  eyebrow: "COST",
+  h2: "How Much Does Conversion Tracking Setup Cost?",
   intro:
     "Pricing depends on the complexity of the current setup and the evidence the business needs. A small repair to a few existing events is different from a multi-domain ecommerce implementation with ad-platform integrations and CRM feedback.",
   factors: [
@@ -627,7 +626,7 @@ export const analyticsTrackingInvestment = {
     },
   ],
   note:
-    "Avoid publishing fixed prices or completion timelines until the delivery scope is defined. Platform access, development dependencies, consent requirements and third-party systems can materially affect the work.",
+    "We confirm the exact scope, access needs and timeline after a quick review of your current setup, before any work begins.",
 };
 
 export const analyticsTrackingRelatedServices = [
@@ -659,7 +658,13 @@ export const analyticsTrackingRelatedServices = [
     title: "Ecommerce Development",
     description:
       "Build a shopping journey where product, checkout and purchase events can be planned alongside the store implementation.",
-    href: "/ecommerce-websites",
+    href: "/services/ecommerce-development",
+  },
+  {
+    title: "Conversion Rate Optimization",
+    description:
+      "Turn accurate funnel and event data into higher enquiry and checkout conversion rates across your landing pages.",
+    href: "/services/conversion-rate-optimization",
   },
   {
     title: "Web Application Development",
@@ -729,6 +734,11 @@ export const analyticsTrackingFaqs = [
     question: "How long does a tracking setup take?",
     answer:
       "Timing depends on the number of events, current tag quality, access, development work, ecommerce or booking complexity, consent requirements and third-party integrations. A simple configuration may be much quicker than a multi-domain or server-side project. We should confirm a timeline after reviewing the actual requirements rather than promise one timeframe for every setup.",
+  },
+  {
+    question: "How much does GA4 and conversion tracking setup cost?",
+    answer:
+      "Pricing depends on your site platform, number of conversion actions, whether ecommerce data layers or server-side tagging (such as Meta CAPI or Google Ads Enhanced Conversions) are required, and whether CRM or Looker Studio reporting is included. We confirm a clear scope and quote after a quick review of your current accounts.",
   },
 ];
 

@@ -118,15 +118,15 @@ export interface RelatedServiceCard {
    ========================================================= */
 
 export const webDesignMetadata: WebDesignMetadata = {
-  title: "Web Design & Development Services | Bixeltek",
+  title: "Web Design & Development Services for Businesses | Bixeltek",
   description:
-    "Build a website that is easier to find, trust and use. Bixeltek designs and develops conversion-focused websites, ecommerce stores and custom digital experiences.",
+    "Business websites designed and built to bring enquiries: WordPress, Strapi or custom-coded. 230+ websites since 2021, 5-page sites in 14 days.",
   url: "https://bixeltek.com/services/web-design",
   canonical: "https://bixeltek.com/services/web-design",
   openGraph: {
-    title: "Web Design & Development Built Around Your Business",
+    title: "Web Design & Development Services for Businesses | Bixeltek",
     description:
-      "Strategy, UX, design and development brought together to build websites that support how your business is discovered, evaluated and chosen.",
+      "Business websites designed and built to bring enquiries: WordPress, Strapi or custom-coded. 230+ websites since 2021, 5-page sites in 14 days.",
   },
 };
 
@@ -161,7 +161,7 @@ export const webDesignNavigationData = {
    ========================================================= */
 
 export const webDesignHeroData = {
-  eyebrow: "WEB DESIGN · DEVELOPMENT · DIGITAL GROWTH",
+  eyebrow: "WEB DESIGN · DEVELOPMENT · REDESIGN",
 
   h1: "Web Design and Development Services for Growing Businesses",
 
@@ -170,7 +170,7 @@ export const webDesignHeroData = {
 
   p2:
     "We combine strategy, UX, visual design, and modern development around the way your business actually works—delivering five-page custom-coded sites in 14 days, WordPress sites in 21+ days, and full ecommerce builds in 45 days.",
-        primaryButtonText: "Talk to An Expert",
+        primaryButtonText: "Get a Website Quote",
         primaryButtonHref: "#website-project",
 
         secondaryLinkText: "Explore Our Work",
@@ -256,7 +256,7 @@ export const showcaseContent = {
 
 export const websiteProblemData = {
 eyebrow: "COMMON WEBSITE PROBLEMS",
-h2: "A Website Can Look Good and Still Fail to Drive Business",
+h2: "Common Website Problems We Fix",
 
   intro:
     "A polished interface is only one part of a successful website. If visitors cannot quickly understand the offer, find the right information, trust the business or know what to do next, the website can create friction instead of removing it.",
@@ -615,7 +615,7 @@ export const webTechnologyData = {
 export const webStartingSituationsData = {
   eyebrow: "START FROM WHERE YOU ARE",
 
-  h2: "You Do Not Always Need to Start From Zero",
+  h2: "New Website, Redesign or Improvements: Where to Start",
 
   intro:
     "The right answer depends on what is already working. We can assess an existing website before recommending whether to improve, restructure or rebuild it.",
@@ -636,10 +636,10 @@ export const webStartingSituationsData = {
     },
 
     {
-      title: "Getting Traffic but Few Enquiries?",
+      title: "Need an Arabic and English Website?",
 
       description:
-        "We look beyond the homepage. The issue may be positioning, service pages, content, trust, mobile experience, calls to action or the path between landing and enquiry. The assessment helps identify where the journey is losing people.",
+        "For Saudi and UAE audiences we build bilingual sites with right-to-left (RTL) layouts, translated page structures and search settings for each language.",
     },
 
     {
@@ -747,9 +747,9 @@ export const webProcessData = {
    ========================================================= */
 
 export const webInvestmentData = {
-  eyebrow: "PLAN THE PROJECT",
+  eyebrow: "WEBSITE COST",
 
-  h2: "Understand What Shapes the Cost of a Website",
+  h2: "How Much Does a Website Cost? What Shapes the Price",
 
   intro:
     "There is no useful universal price for a website because two projects with the same number of pages can require completely different levels of strategy, design, development and integration.",
@@ -801,7 +801,7 @@ export const webInvestmentData = {
   supportingParagraph:
     "Your proposal separates the agreed website scope from optional or future work so you can understand what is being built and what can be added later.",
 
-  buttonText: "Talk to an Expert",
+  buttonText: "Get a Website Quote",
   buttonHref: "#website-project",
 };
 
@@ -850,9 +850,9 @@ export const croLandingPageData = {
 
 
 export const webBusinessMarketsData = {
-  eyebrow: "BUILT AROUND DIFFERENT BUSINESS MODELS",
+  eyebrow: "BY INDUSTRY",
 
-  h2: "Different Businesses Need Different Website Experiences",
+  h2: "Website Design for Your Industry",
 
   intro:
     "The structure of a good website changes depending on what the visitor is trying to decide. We adapt the content hierarchy, conversion paths and functionality to the business model behind the website.",
@@ -870,11 +870,11 @@ export const webBusinessMarketsData = {
       ],
       image: dentalImg,
       imageAlt: "Dental practice website shown on a laptop",
-      link: "/industries/dental-practices",
-      linkText: "Healthcare Web Design →",
+      link: "/industries/dental-marketing-agency",
+      linkText: "Dental and healthcare websites →",
     },
     {
-      title: "Roofing & Home Contracting Services",
+      title: "HVAC, Plumbing and Home Services",
       description:
         "High-ticket contracting websites need rapid estimate calculators, before-and-after project galleries, clear service radius maps, and prominent emergency call triggers that capture homeowners right away.",
       visitorQuestion: "Can this contractor deliver reliable, insured work for my home or commercial property?",
@@ -886,7 +886,7 @@ export const webBusinessMarketsData = {
       image: roofingImg,
       imageAlt: "Roofing and home contractor website design",
       link: "/industries/hvac",
-      linkText: "Contractor Web Design →",
+      linkText: "Home service websites →",
     },
     {
       title: "Local & Multi-Location Businesses",
@@ -901,7 +901,7 @@ export const webBusinessMarketsData = {
       image: localImg,
       imageAlt: "Local business website with service area pages",
       link: "/local-seo",
-      linkText: "Local Services Web Design →",
+      linkText: "Local SEO for multi-location businesses →",
     },
     {
       title: "Real Estate & Construction Developers",
@@ -934,7 +934,7 @@ export const webBusinessMarketsData = {
       linkText: "Ecommerce Web Design →",
     },
     {
-      title: "B2B & Professional Legal Services",
+      title: "B2B and Legal Services",
       description:
         "B2B buyers may evaluate capabilities, expertise, industries, case studies and delivery processes before making contact. The website needs enough depth to support that research without turning every page into a corporate brochure.",
       visitorQuestion: "Do they have the expertise for our problem?",
@@ -946,7 +946,7 @@ export const webBusinessMarketsData = {
       image: corporateLegalImg,
       imageAlt: "Professional services team reviewing a case study",
       link: "/industries/legal",
-      linkText: "Corporate & Legal Web Design →",
+      linkText: "Law firm websites →",
     },
     {
       title: "Growing Technology Companies",
@@ -1060,7 +1060,7 @@ export const webGrowthConnectionData = {
    ========================================================= */
 
 export const webDesignFaqData = {
-  h2: "Questions About Web Design & Development",
+  h2: "Web Design and Development FAQs",
 
   faqs: [
     {
@@ -1181,50 +1181,32 @@ export const webDesignFaqData = {
       answer:
         "No. Web design and development can be scoped as a standalone project. If the website would benefit from SEO, advertising, analytics or other supporting work, we explain why and give you the option to include it rather than making unrelated services a requirement.",
     },
+    {
+      question: "Will a redesign hurt our Google rankings?",
+
+      answer:
+        "Not if it's planned properly. Before launch we map every old URL to its new page, set up redirects, keep the content that ranks, and check search performance after launch, so you keep the rankings you've earned.",
+    },
   ],
 };
 
 
 export const relatedWebServicesData = {
-  eyebrow: "EXPLORE WEBSITE PLATFORMS & SERVICES",
+  eyebrow: "PLATFORMS",
 
-  h2: "Choose the Website Approach That Fits Your Business",
+  h2: "WordPress, Strapi or Custom-Coded: Choose the Right Platform",
 
   intro:
-    "Not every business needs the same website setup. Whether you need a flexible CMS, a commerce platform or a more customized content system, explore the approach that fits how your business needs to operate.",
+    "Not every business needs the same website setup. Whether you need a flexible CMS, custom code or a web application, explore the approach that fits how your business operates.",
 
   cards: [
-        {
+    {
       title: "Custom-Coded Websites",
       description:
         "Build a website around your exact performance, functionality, content and integration requirements when an off-the-shelf platform is not the right fit.",
       linkText: "Explore Custom Web Development",
-      destination: "/custom-coded-websites",
+      destination: "/services/web-design/custom-coded-websites",
     },
-
-
-    {
-      title: "Ecommerce Development",
-      description:
-        "Build an ecommerce experience around product discovery, collections, checkout, payments, integrations and the way your customers actually shop.",
-      linkText: "Explore Ecommerce Development",
-      destination: "/services/ecommerce-development",
-    },
-       {
-      title: "Payment Integration",
-      description:
-        "Connect your website or ecommerce experience with the payment systems and business workflows required to accept and process transactions.",
-      linkText: "Explore Payment Integration",
-      destination: "/payment-gateway-integrations",
-    },
-    {
-      title: "Shopify Development",
-      description:
-        "Build and customize a Shopify store around your products, customer journey, operations and growth goals without forcing your business into a generic storefront.",
-      linkText: "Explore Shopify Development",
-      destination: "/services/ecommerce-development/shopify",
-    },
-
     {
       title: "WordPress Development",
       description:
@@ -1232,13 +1214,33 @@ export const relatedWebServicesData = {
       linkText: "Explore WordPress Development",
       destination: "/services/web-design/wordpress",
     },
-
     {
       title: "Strapi Development",
       description:
         "Use Strapi as a flexible headless CMS for structured content, custom frontends and digital experiences that need more control than a traditional CMS can provide.",
       linkText: "Explore Strapi Development",
       destination: "/services/web-design/strapi",
+    },
+    {
+      title: "Web Applications",
+      description:
+        "Build browser-based portals, internal tools, dashboards and API-connected workflows when your team or customers need more than a marketing website.",
+      linkText: "Explore Web Applications",
+      destination: "/services/custom-app-development/web-applications",
+    },
+    {
+      title: "Ecommerce Development",
+      description:
+        "Build an ecommerce experience around product discovery, collections, checkout, payments, integrations and the way your customers actually shop.",
+      linkText: "Explore Ecommerce Development",
+      destination: "/services/ecommerce-development",
+    },
+    {
+      title: "Digital Marketing Services",
+      description:
+        "Connect your new or redesigned website with Google Ads, SEO and CRO so visitors convert into qualified enquiries.",
+      linkText: "Explore Digital Marketing Services",
+      destination: "/services/grow",
     },
   ],
 };
@@ -1312,15 +1314,14 @@ export const webDesignFinalOfferData = {
 
 export const webDesignOverviewData = {
   eyebrow: "WHAT IS WEB DESIGN & DEVELOPMENT?",
-  h2: "Engineering High-Performance Digital Experiences That Turn Visitors Into Pipeline",
+  h2: "What Web Design and Development Includes",
   intro:
-    "A commercial website is not an online business card or a cosmetic brochure. It is an active conversion engine designed to articulate your positioning, rank for high-intent search queries, and guide prospective clients seamlessly toward booking or purchasing.",
+    "Web design and development is the planning, design and build of a website: what pages it has, what they say, how they look and how they work on every device. For a business, the website's job is to explain what you do, show why people can trust you and make it easy to call, book or buy.",
   body: [
-    "Most business websites lose customers not because of bad visual style, but because of structural friction: confusing page navigation, generic copy that fails to address customer pain points, slow page load speeds, and poorly placed conversion mechanisms.",
-    "At Bixeltek, our web design and development discipline bridges creative interface design with rigorous software engineering. We combine lightning-fast frontend frameworks like Next.js, headless CMS architectures, and conversion-centered design principles to build websites that command market authority and deliver measurable commercial ROI."
+    "Most business websites don't lose customers because of the colours or fonts. They lose them because of confusing navigation, general copy that doesn't speak to the customer's problem, slow pages and contact options that are hard to find.",
+    "We design the structure and the message first, then build on the platform that fits the business: WordPress, Strapi with Next.js, or fully custom code. Every site is built to load fast, rank in search and send enquiries to the right person."
   ],
-  closingCopy:
-    "Design for clarity, engineer for lightning speed, and turn organic and paid traffic into qualified sales inquiries.",
+  closingCopy: "",
 };
 
 /* =========================================================
@@ -1328,17 +1329,17 @@ export const webDesignOverviewData = {
    ========================================================= */
 
 export const webDesignWhyChooseData = {
-  eyebrow: "WHY CHOOSE BIXELTEK",
-  h2: "Technical Excellence, Commercial Clarity & Zero Template Bloat",
+  eyebrow: "WHY BIXELTEK",
+  h2: "Why Businesses Choose Bixeltek for Web Design",
   intro:
-    "We don't use bloated WordPress page builders or generic SaaS templates. Every line of code, layout decision, and user journey is engineered around your commercial acquisition goals.",
+    "We don't start from generic templates. Every page, layout and user journey is planned around how your customers decide to contact or buy from you.",
   points: [
-    { title: "Custom engineering with modern stacks (Next.js, React, Tailwind CSS)" },
+    { title: "Custom engineering with modern stacks (Next.js, React, WordPress, Strapi)" },
     { title: "Conversion-first UX architecture designed to maximize form fills and sales" },
-    { title: "Sub-second load times optimized for Google Core Web Vitals" },
+    { title: "Fast load times, tested against Google's Core Web Vitals" },
     { title: "Built-in technical SEO foundations, semantic markup & structured schemas" },
-    { title: "Headless CMS and flexible content management tailored to your team" },
-    { title: "100% full code and asset ownership with zero proprietary platform lock-in" },
+    { title: "Tested on real mobile devices before launch" },
+    { title: "You own 100% of the code, designs and content, with no lock-in" },
   ],
   closingCopy:
     "Collaborate directly with senior digital engineers and UX strategists focused on building your company's strongest growth asset."

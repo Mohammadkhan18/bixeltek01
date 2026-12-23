@@ -157,11 +157,6 @@ const analyticsTechnologies: TechnologyItem[] = [
     iconColor: "text-purple-600",
   },
   {
-    name: "BigCommerce Web Analytics",
-    icon: <SiBigcommerce className="w-6 h-6" />,
-    iconColor: "text-slate-700",
-  },
-  {
     name: "HubSpot & CRM Attribution Sync",
     icon: <SiHubspot className="w-6 h-6" />,
     iconColor: "text-orange-600",
@@ -226,7 +221,7 @@ const analyticsFinalCtaTools: TechStackItem[] = [
 export default function AnalyticsTrackingPage() {
   return (
     <BookingModalProvider>
-      <main className="bg-[#08080C] min-h-screen">
+      <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -240,9 +235,7 @@ export default function AnalyticsTrackingPage() {
         primaryButtonHref="#analytics-tracking-contact"
         microcopy="GA4 Setup · Google Tag Manager · Enhanced Conversions · CAPI · Looker Studio"
         visualImage={analyticsHeroImg}
-        visualTagSubtitle="Measurement Architecture"
-        visualTagTitle="GA4 · GTM · CAPI Telemetry"
-        visualBadgeText="Verified Data"
+        visualTagTitle="GA4 · GTM · Meta CAPI"
       />
 
       {/* 03 Client Trust Marquee */}
@@ -274,27 +267,7 @@ export default function AnalyticsTrackingPage() {
       />
 
       {/* 07 Scope of Services */}
-      <AnalyticsScopeSection ctaText="Book a 1-on-1 Consultation" />
-
-      {/* 08 Measurement Model / Control Panels */}
-      <ServiceContentPanels
-        id="measurement-model"
-        eyebrow={analyticsTrackingMeasurementModel.eyebrow}
-        h2={analyticsTrackingMeasurementModel.h2}
-        intro={analyticsTrackingMeasurementModel.intro}
-        panels={analyticsTrackingMeasurementModel.layers.map((layer) => ({
-          title: layer.title,
-          description: layer.description,
-        }))}
-        image={analyticsControlpanelImg}
-        imageAlt="Clear digital measurement and reporting architecture model"
-        direction="right"
-        supportingNote={`${analyticsTrackingMeasurementModel.example.title}: ${analyticsTrackingMeasurementModel.example.lesson}`}
-        supportingLink={{
-          text: "Explore Our Google Ads Management Services",
-          destination: "/services/google-ads",
-        }}
-      />
+      <AnalyticsScopeSection ctaText="Get a Free Tracking Check" />
 
       {/* 09 Tracking Audit Checklist (System Cards) */}
       <ServiceSystemCards
@@ -320,15 +293,15 @@ export default function AnalyticsTrackingPage() {
           title: s.title,
           description: s.description,
         }))}
-        supportingParagraph="We validate tag triggers, data-layer events and live reporting streams before finalizing handover documentation."
+        supportingParagraph="What we need from you: Admin access to GA4, Tag Manager and your ad accounts, and someone who can submit test forms and orders."
       />
 
       {/* 11 Technologies Ecosystem (Honeycomb Cluster) */}
       <ServiceTechnologySection
         id="analytics-technologies"
-        eyebrow="ANALYTICS & MEASUREMENT ECOSYSTEM"
-        h2="Enterprise Tagging, Attribution & Reporting Tools"
-        intro="From GA4 properties and Google Tag Manager containers to server-side CAPI integrations, Looker Studio dashboards and consent governance, we deploy verified tools that deliver dependable data."
+        eyebrow="TOOLS"
+        h2="Analytics and Tracking Tools We Use"
+        intro="The tools we set up, connect and test."
         technologies={analyticsTechnologies}
         ctaText="Need server-side GTM, custom data layer implementation or Looker Studio reporting?"
         ctaButtonText="Audit Your Tracking Setup"
@@ -345,16 +318,6 @@ export default function AnalyticsTrackingPage() {
           title: card.title,
           description: card.description,
         }))}
-      />
-
-      {/* 14 Privacy, Governance & Consent Principles */}
-      <ServiceSystemCards
-        id="privacy-governance"
-        eyebrow={analyticsTrackingPrivacyAndGovernance.eyebrow}
-        h2={analyticsTrackingPrivacyAndGovernance.h2}
-        intro={analyticsTrackingPrivacyAndGovernance.intro}
-        cards={analyticsTrackingPrivacyAndGovernance.principles}
-        supportingNote={analyticsTrackingPrivacyAndGovernance.note}
       />
 
       {/* 15 Why Bixeltek */}
@@ -374,11 +337,23 @@ export default function AnalyticsTrackingPage() {
         direction="left"
       />
 
+      {/* 16 Cost & Investment Factors */}
+      <ServiceInvestment
+        id="tracking-cost"
+        eyebrow={analyticsTrackingInvestment.eyebrow}
+        h2={analyticsTrackingInvestment.h2}
+        intro={analyticsTrackingInvestment.intro}
+        cards={analyticsTrackingInvestment.factors}
+        closingCopy={analyticsTrackingInvestment.note}
+        buttonText="Get a Tracking Quote"
+        buttonHref="#analytics-tracking-contact"
+      />
+
       {/* 17 Related Services */}
       <ServiceRelatedServices
         id="related-services"
         eyebrow="RELATED SERVICES"
-        h2="Connected Capabilities That Depend on Dependable Data"
+        h2="Services That Rely on Good Tracking"
         intro="Explore connected services across paid search, paid social, SEO visibility, custom web engineering and ecommerce."
         cards={analyticsTrackingRelatedServices.map((s) => ({
           title: s.title,
@@ -389,21 +364,11 @@ export default function AnalyticsTrackingPage() {
         gridCols={3}
       />
 
-
-      {/* 17 Business Markets & Industry Telemetry Carousel */}
-      <ServiceIndustryCarousel
-        id="business-markets"
-        eyebrow={analyticsTrackingBusinessMarkets.eyebrow}
-        h2={analyticsTrackingBusinessMarkets.h2}
-        intro={analyticsTrackingBusinessMarkets.intro}
-        cards={analyticsTrackingBusinessMarkets.cards}
-      />
-
       {/* 18 Frequently Asked Questions */}
       <ServiceFAQ
         id={analyticsTrackingFaqs[0]?.question ? "analytics-tracking-faqs" : "faqs"}
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Everything You Need to Know About Analytics & Tracking"
+        h2="Conversion Tracking FAQs"
         faqs={analyticsTrackingFaqs}
       />
 
@@ -414,8 +379,6 @@ export default function AnalyticsTrackingPage() {
         h2={analyticsTrackingFinalCta.h2}
         intro={analyticsTrackingFinalCta.description}
         supportingCopy={analyticsTrackingFinalCta.supportingCopy}
-        sectionSubtitle="Analytics & Attribution Stack"
-        tools={analyticsFinalCtaTools}
       />
 
       {/* 20 Global Footer */}

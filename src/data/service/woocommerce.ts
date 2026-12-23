@@ -1,4 +1,4 @@
-﻿
+
 import {
   Layers,
   Code2,
@@ -96,9 +96,9 @@ export interface WooCommerceTechnologyItem {
    ========================================================= */
 
 export const woocommerceMetadata: EcommerceMetadata = {
-  title: "WooCommerce Development Services | Bixeltek",
+  title: "WooCommerce Development Services: Stores, B2B & Speed Fixes | Bixeltek",
   description:
-    "Build a WooCommerce store around your products, content and business workflows. Bixeltek develops and customizes WordPress ecommerce websites, integrations and store experiences.",
+    "WooCommerce store development, customization, integrations and speed fixes. Add a shop to WordPress, build B2B and multi-currency stores, or fix a slow store.",
   url: "https://bixeltek.com/services/ecommerce-development/woocommerce",
   canonical: "https://bixeltek.com/services/ecommerce-development/woocommerce",
   openGraph: {
@@ -189,12 +189,12 @@ export const woocommerceJumpLinks: JumpLinkItem[] = [
 
 export const woocommerceHero = {
   eyebrow: "WOOCOMMERCE DEVELOPMENT & WORDPRESS STORES",
-  h1: "WooCommerce Stores Built Around Your Products, Content and Operations",
+  h1: "WooCommerce Development for Stores Built Around Your Products and Content",
   p1:
     "Your online store needs to bring product discovery, content, checkout and order management together. WooCommerce gives businesses a flexible commerce foundation within WordPress, but the implementation still needs to fit how the business works.",
   p2:
     "Bixeltek develops and improves WooCommerce stores through storefront customization, product and catalogue setup, plugin configuration, integrations and tailored WordPress development.",
-  primaryButtonText: "Talk to a WooCommerce Expert",
+  primaryButtonText: "Plan My WooCommerce Store",
   primaryButtonHref: "#contact",
   secondaryLinkText: "Explore Ecommerce Development",
   secondaryLinkHref: "/services/ecommerce-development",
@@ -208,7 +208,7 @@ export const woocommerceHero = {
 
 export const woocommerceOverview = {
   eyebrow: "A FLEXIBLE WORDPRESS COMMERCE FOUNDATION",
-  h2: "Make WordPress and WooCommerce Work as One Store Experience",
+  h2: "What WooCommerce Development Includes",
   intro:
     "WooCommerce brings ecommerce functionality into WordPress, making it useful for businesses that need product management alongside content, landing pages and a flexible website experience.",
   body:
@@ -228,17 +228,17 @@ export const woocommerceProblems: ProblemCard[] = [
       "Plugins can add useful functionality, but overlapping features and incompatible extensions can make the store harder to maintain. Each addition should have a clear purpose, a compatible implementation and an ownership plan.",
   },
   {
-    title: "Product and Content Structures Are Difficult to Manage",
+    title: "Your Catalogue Is Hard to Manage",
     description:
       "Products, variations, categories, attributes and editorial content need a consistent structure. Without it, customers may struggle to find products and the internal team may spend unnecessary time maintaining the catalogue.",
   },
   {
-    title: "Store Performance Changes as the Site Grows",
+    title: "Your WooCommerce Store Is Slow",
     description:
       "Hosting, theme code, database queries, images, caching and plugin behavior all influence performance. Slow pages should be investigated at the implementation level rather than addressed with another plugin by default.",
   },
   {
-    title: "Updates Introduce Compatibility Risks",
+    title: "Updates Keep Breaking the Cart or Checkout",
     description:
       "WordPress core, WooCommerce, themes, extensions and custom code need to work together. Updates should be tested against important store journeys so that changes do not unexpectedly affect product pages, cart behavior or checkout.",
   },
@@ -432,7 +432,7 @@ export const woocommerceImplementationDecisions: WooCommerceDecisionItem[] =
       context:
         "Dynamic carts and checkouts bypass normal page caching and strain servers.",
       consideration:
-        "We implement Redis object caching and database query optimization to keep high-traffic checkout sub-second.",
+        "We implement Redis object caching and database query optimization to keep checkout fast under load.",
     },
     {
       title: "Catalogue Architecture & System Sync",
@@ -481,7 +481,7 @@ export const woocommerceSystems: ConnectedSystemCard[] = [
 
 export const woocommercePlatformComparison: WooCommerceComparisonData = {
   eyebrow: "CHOOSING YOUR COMMERCE ARCHITECTURE",
-  h2: "WooCommerce or Custom-Coded Ecommerce: Which Fits Your Business?",
+  h2: "WooCommerce vs Custom Ecommerce: Which Fits Your Business?",
   intro:
     "WooCommerce combines WordPress with an extensible commerce system. Custom-coded ecommerce provides more direct control over application architecture, but also brings greater responsibility for engineering and long-term maintenance. The right choice depends on the requirements and the team that will operate the store.",
   woocommerceLabel: "WooCommerce",
@@ -623,7 +623,7 @@ export const woocommerceTechnologies: WooCommerceTechnologyItem[] = [
 
 export const woocommerceProcess = {
   eyebrow: "HOW WE WORK",
-  h2: "Plan the Store Before Adding More Moving Parts",
+  h2: "How We Build Your WooCommerce Store",
   stages: [
     {
       stageNumber: "01",
@@ -669,8 +669,8 @@ export const woocommerceProcess = {
    ========================================================= */
 
 export const woocommerceInvestment = {
-  eyebrow: "PROJECT SCOPE & COST",
-  h2: "What Determines the Cost of WooCommerce Development?",
+  eyebrow: "PRICING",
+  h2: "How Much Does a WooCommerce Store Cost?",
   intro:
     "The cost depends on the store's functionality, existing setup and ongoing operating requirements - not just the number of pages.",
   cards: [
@@ -715,7 +715,7 @@ export const woocommerceInvestment = {
 
 export const woocommerceWhyChoose = {
   eyebrow: "WHY BIXELTEK",
-  h2: "WooCommerce Development That Considers the Whole Store",
+  h2: "Why Choose Bixeltek for WooCommerce Development",
   intro:
     "A successful WooCommerce implementation needs to balance the storefront, WordPress content, commerce workflows and the technical setup behind them.",
   points: [
@@ -751,8 +751,35 @@ export const woocommerceWhyChoose = {
     },
   ] as WooCommerceWhyChoosePoint[],
   closingCopy:
-    "Build a stable, high-converting WooCommerce storefront tailored to your business model with zero plugin bloat.",
+    "Build a stable WooCommerce store with only the plugins it needs.",
 };
+
+export const woocommerceSelectedWork = [
+  {
+    title: "Content-Led WordPress & WooCommerce Store",
+    description:
+      "Retail & lifestyle · Custom WooCommerce templates integrated with WordPress editorial guides, category filters and local payments.",
+    periodLabel: "New Build · WordPress + Woo",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Shop Added to Existing WordPress Site",
+    description:
+      "Service & product business · Added WooCommerce catalogue, checkout and CRM order sync without rebuilding the main marketing site.",
+    periodLabel: "Shop Add-On · CRM Sync",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Slow WooCommerce Store Speed & Checkout Fix",
+    description:
+      "Multi-SKU catalogue · Removed overlapping plugins, added object caching and database tuning, and tested checkout on staging.",
+    periodLabel: "Speed Fix · Checkout QA",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+];
 
 /* =========================================================
    17. POST-LAUNCH
@@ -760,7 +787,7 @@ export const woocommerceWhyChoose = {
 
 export const woocommercePostLaunch: WooCommercePostLaunchData = {
   eyebrow: "AFTER YOUR STORE GOES LIVE",
-  h2: "Keep Your WooCommerce Store Secure, Compatible and Manageable",
+  h2: "WooCommerce Maintenance and Support",
   intro:
     "A WooCommerce store depends on WordPress, WooCommerce, its theme, extensions, hosting and custom code working together. Ongoing maintenance helps keep those parts aligned as the store evolves.",
   points: [
@@ -804,39 +831,46 @@ export const woocommercePostLaunch: WooCommercePostLaunchData = {
 
 export const woocommerceRelatedServices: RelatedServiceCard[] = [
   {
-    title: "Ecommerce Website Development",
+    title: "WordPress Development",
     description:
-      "Explore the broader ecommerce development approach, platform options and business requirements before choosing an implementation.",
-    linkText: "Explore Ecommerce Development",
-    destination: "/services/ecommerce-development",
+      "The WordPress site your store runs on, designed and built so your team can edit it.",
+    linkText: "Explore WordPress Development",
+    destination: "/services/web-design/wordpress",
   },
   {
     title: "Shopify Development",
     description:
-      "Explore Shopify store development when a hosted commerce platform may better fit your operational needs.",
+      "Prefer a hosted platform? Compare Shopify before choosing.",
     linkText: "Explore Shopify Development",
     destination: "/services/ecommerce-development/shopify",
   },
   {
-    title: "Web Design and Development",
+    title: "Payment Gateway Integration",
     description:
-      "Improve the wider website experience, page structure and content presentation supporting your store.",
-    linkText: "Explore Web Development",
-    destination: "/services/web-design",
+      "Razorpay, Stripe, mada, Tabby and other local payment methods set up and tested.",
+    linkText: "Explore Payment Gateway Integration",
+    destination: "/services/ecommerce-development/payment-gateway-integration",
+  },
+  {
+    title: "Ecommerce Development",
+    description:
+      "All our ecommerce services, including B2B and custom stores.",
+    linkText: "Explore Ecommerce Development",
+    destination: "/services/ecommerce-development",
   },
   {
     title: "SEO Services",
     description:
-      "Address broader organic search visibility, technical SEO and ongoing search growth beyond store implementation.",
+      "Grow organic traffic to your product and category pages.",
     linkText: "Explore SEO Services",
     destination: "/services/seo-services",
   },
   {
-    title: "Conversion Rate Optimization",
+    title: "Google Ads Management",
     description:
-      "Investigate shopping friction, landing pages and customer journeys to identify opportunities for improvement.",
-    linkText: "Explore Conversion Optimization",
-    destination: "/services/conversion-rate-optimization",
+      "Shopping and Performance Max campaigns that sell from your WooCommerce product feed.",
+    linkText: "Explore Google Ads",
+    destination: "/services/google-ads",
   },
 ];
 
@@ -894,6 +928,16 @@ export const woocommerceFAQs: FAQItem[] = [
     question: "How long does WooCommerce development take?",
     answer:
       "Timelines depend on the design scope, catalogue, custom functionality, integrations, migration needs and content readiness. A straightforward store and a store with specialized workflows require different levels of planning and testing.",
+  },
+  {
+    question: "How much does a WooCommerce store cost?",
+    answer:
+      "Pricing depends on whether you are building a new WooCommerce store, adding a shop to an existing WordPress site, or fixing speed and checkout issues, plus custom templates, paid extensions, integrations and hosting. We confirm a fixed quote after reviewing your store requirements.",
+  },
+  {
+    question: "WooCommerce or Shopify: which is better for my store?",
+    answer:
+      "Choose WooCommerce if you want full control inside WordPress alongside content and custom product rules. Choose Shopify if you prefer a hosted platform with faster setup and less server/plugin maintenance. Compare both on our Shopify Development (/services/ecommerce-development/shopify) and Ecommerce Development (/services/ecommerce-development) pages.",
   },
 ];
 

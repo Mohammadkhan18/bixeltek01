@@ -22,6 +22,46 @@ const nextConfig = {
         statusCode: 301,
       },
       {
+        source: '/services/build',
+        destination: '/services',
+        statusCode: 301,
+      },
+      {
+        source: '/services/build/',
+        destination: '/services',
+        statusCode: 301,
+      },
+      {
+        source: '/services/automate',
+        destination: '/services/automation',
+        statusCode: 301,
+      },
+      {
+        source: '/services/automate/',
+        destination: '/services/automation',
+        statusCode: 301,
+      },
+      {
+        source: '/services/ecommerce-development/whatsapp-marketing',
+        destination: '/services/automation/whatsapp-marketing',
+        statusCode: 301,
+      },
+      {
+        source: '/services/ecommerce-development/whatsapp-marketing/',
+        destination: '/services/automation/whatsapp-marketing',
+        statusCode: 301,
+      },
+      {
+        source: '/analytics-and-cro-services',
+        destination: '/services/conversion-rate-optimization',
+        statusCode: 301,
+      },
+      {
+        source: '/analytics-and-cro-services/',
+        destination: '/services/conversion-rate-optimization',
+        statusCode: 301,
+      },
+      {
         source: '/ecommerce-websites',
         destination: '/services/ecommerce-development',
         statusCode: 301,
@@ -39,6 +79,16 @@ const nextConfig = {
       {
         source: '/web-design-services/',
         destination: '/services/web-design',
+        statusCode: 301,
+      },
+      {
+        source: '/custom-coded-websites',
+        destination: '/services/web-design/custom-coded-websites',
+        statusCode: 301,
+      },
+      {
+        source: '/custom-coded-websites/',
+        destination: '/services/web-design/custom-coded-websites',
         statusCode: 301,
       },
       {
@@ -158,6 +208,16 @@ const nextConfig = {
       },
       {
         source: '/payment-gateway-integration/',
+        destination: '/services/ecommerce-development/payment-gateway-integration',
+        permanent: true
+      },
+      {
+        source: '/payment-gateway-integrations',
+        destination: '/services/ecommerce-development/payment-gateway-integration',
+        permanent: true
+      },
+      {
+        source: '/payment-gateway-integrations/',
         destination: '/services/ecommerce-development/payment-gateway-integration',
         permanent: true
       },

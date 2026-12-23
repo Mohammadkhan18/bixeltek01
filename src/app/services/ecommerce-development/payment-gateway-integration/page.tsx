@@ -7,6 +7,8 @@ import {
   paymentIntegrationHero,
   paymentIntegrationOverview,
   paymentIntegrationProblems,
+  paymentGatewayRegions,
+  paymentIntegrationSelectedWork,
   whenYouNeedPaymentIntegration,
   paymentIntegrationScope,
   paymentIntegrationDecisions,
@@ -23,10 +25,12 @@ import {
 // Generic Reusable Service Components
 import {
   ServiceHero,
+  ServiceSelectedWork,
   ServiceOverviewSection,
   ServiceProblemSection,
   ServiceSuitabilitySection,
   ServiceScopeSection,
+  ServiceSystemCards,
   ServiceContentPanels,
   ServiceUseCaseSection,
   ServiceProcess,
@@ -176,7 +180,7 @@ const paymentStackTools: TechStackItem[] = [
 
 export default function PaymentGatewayIntegrationPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -188,10 +192,10 @@ export default function PaymentGatewayIntegrationPage() {
         p2={paymentIntegrationHero.p2}
         primaryButtonText={paymentIntegrationHero.primaryButtonText}
         primaryButtonHref={paymentIntegrationHero.primaryButtonHref}
+        secondaryLinkText={paymentIntegrationHero.secondaryLinkText}
+        secondaryLinkHref={paymentIntegrationHero.secondaryLinkHref}
         microcopy={paymentIntegrationHero.microcopy}
-        visualTagSubtitle="Ecommerce Checkout & Gateway"
-        visualTagTitle="Stripe · Razorpay · PayPal"
-        visualBadgeText="Verified Payments"
+        visualTagTitle="Razorpay · Stripe · mada · Tabby · Tamara"
         visualImage={heroImg}
       />
 
@@ -212,14 +216,47 @@ export default function PaymentGatewayIntegrationPage() {
         direction="left"
       />
 
-      {/* 05 Common Payment Challenges */}
+      {/* 05 Payment Problems We Fix */}
       <ServiceProblemSection
         id="payment-integration-problems"
-        eyebrow="COMMON PAYMENT CHALLENGES"
-        h2="Where Checkout & Payment Flows Break Down in Practice"
-        intro="A payment gateway is only one part of an online order. Broken callbacks, duplicate charges, unhandled retries, and mismatched refund records can disrupt sales and operations."
+        eyebrow="PROBLEMS WE FIX"
+        h2="Payment Problems We Fix"
+        intro="When a payment fails or a customer can't pay the way they want, they usually don't come back. These are the problems we're asked to fix most."
         cards={paymentIntegrationProblems}
-        gridCols={3}
+        gridCols={2}
+      />
+
+      {/* 05b Gateways by Region */}
+      <ServiceSystemCards
+        id="payment-gateways-by-region"
+        eyebrow="INDIA · SAUDI ARABIA & GCC · WORLDWIDE"
+        h2="Payment Gateways by Region: Razorpay, mada, Tabby, Tamara & Stripe"
+        intro="We set up the gateways and local payment methods your customers expect in each market."
+        cards={paymentGatewayRegions}
+        supportingNote="Every integration uses card tokenization and encryption, and is built to the gateway's security and PCI requirements."
+      />
+
+      {/* 05c Payment Integrations We've Built */}
+      <ServiceSelectedWork
+        id="payment-integrations-built"
+        eyebrow="OUR WORK"
+        h2="Payment Integrations We've Built"
+        intro="Live payment setups across India, Saudi Arabia and international storefronts."
+        cards={paymentIntegrationSelectedWork}
+        emptyStateCtaText="See All Case Studies"
+        emptyStateCtaHref="/case-studies"
+      />
+
+      {/* 05d How Much Does Payment Gateway Integration Cost? */}
+      <ServiceInvestment
+        id="investment"
+        eyebrow="PRICING"
+        h2="How Much Does Payment Gateway Integration Cost?"
+        intro="Adding a gateway to Shopify or WooCommerce vs building a custom API integration in a website or app is scoped around your platform and payment methods. Gateway transaction fees are charged by the provider and aren't included."
+        cards={paymentIntegrationInvestmentFactors}
+        closingCopy="We confirm a fixed quote and timeline after reviewing your platform and gateway requirements."
+        buttonText="Get a Fixed Quote"
+        buttonHref="#final-cta"
       />
 
 
@@ -271,17 +308,16 @@ export default function PaymentGatewayIntegrationPage() {
       {/* 09 Delivery Process */}
       <ServiceProcess
         id="payment-integration-process"
-        eyebrow="OUR DELIVERY PROCESS"
-        h2="A Methodical, Verification-First Approach to Payment Integration"
-        intro="From checkout discovery and payment state definition to signature verification, sandbox scenario testing, and go-live handover."
+        eyebrow="HOW WE WORK"
+        h2="How We Integrate Your Payment Gateway"
+        intro="Every integration is planned and tested so customers can pay easily and your records stay accurate."
         stages={paymentIntegrationProcess.map((p) => ({
           stageNumber: p.number,
           title: p.title,
           description: p.description,
         }))}
-        supportingParagraph="We validate complete transaction scenarios including success, decline, cancel, retry, and asynchronous webhook delivery before store launch."
+        supportingParagraph="We test webhooks, callbacks and error handling in the gateway's sandbox before live keys go in."
       />
-
 
       {/* 11 Why Bixeltek */}
       <ServiceWhyChooseUs
@@ -301,8 +337,8 @@ export default function PaymentGatewayIntegrationPage() {
       <ServiceRelatedServices
         id="related-services"
         eyebrow="RELATED SERVICES"
-        h2="Connected Ecommerce & Engineering Capabilities"
-        intro="Payment integration works hand-in-hand with store development, platform specialization, search marketing, and conversion tracking."
+        h2="Services Related to Payment Integration"
+        intro="Explore connected services across ecommerce stores, custom apps and analytics tracking."
         cards={paymentIntegrationRelatedServices}
         gridCols={3}
       />
@@ -310,8 +346,8 @@ export default function PaymentGatewayIntegrationPage() {
       {/* 14 Frequently Asked Questions */}
       <ServiceFAQ
         id="faqs"
-        eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Common Questions About Payment Gateway Integration"
+        eyebrow="FAQS"
+        h2="Payment Gateway Integration FAQs"
         faqs={paymentIntegrationFaqs}
       />
 
@@ -322,7 +358,7 @@ export default function PaymentGatewayIntegrationPage() {
         h2={paymentIntegrationFinalCta.h2}
         intro={paymentIntegrationFinalCta.description}
         supportingCopy={paymentIntegrationFinalCta.supportingCopy}
-        sectionSubtitle="Ecommerce Engineering & Payment Gateway Stack"
+        sectionSubtitle="What Your Free Review Includes"
         tools={paymentStackTools}
       />
 

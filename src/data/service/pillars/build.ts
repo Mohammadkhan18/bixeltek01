@@ -282,7 +282,7 @@ export const buildCapabilities: BuildCapability[] = [
     links: [
       {
         label: "Custom-Coded Websites",
-        href: "/custom-coded-websites",
+        href: "/services/web-design/custom-coded-websites",
       },
       {
         label: "Web Design & Development",
@@ -291,7 +291,7 @@ export const buildCapabilities: BuildCapability[] = [
     ],
 
     ctaText: "Explore Custom Development",
-    ctaHref: "/custom-coded-websites",
+    ctaHref: "/services/web-design/custom-coded-websites",
   },
 
   {

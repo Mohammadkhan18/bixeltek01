@@ -56,10 +56,10 @@ const proofPoints: ProofPoint[] = [
   {
     icon: TrendingUp,
     num: '03',
-    value: '5+',
-    label: '5+ Countries',
+    value: '6',
+    label: '6 Countries',
     badgeText: 'GLOBAL • MULTI-MARKET DELIVERY • ',
-    detail: 'Serving organizations across Saudi Arabia, Germany, the USA, the UAE, Canada, and India.',
+    detail: 'Serving organizations across India, Saudi Arabia, Canada, the USA, the UAE, and Germany.',
     phase: 'COUNTRIES',
     accent: false,
   },
@@ -76,13 +76,13 @@ const proofPoints: ProofPoint[] = [
 ];
 
 export default function ProofPointsBar({
-  eyebrow = 'VERIFIED POSITIONING',
+  eyebrow = 'WHY BIXELTEK',
   heading = (
     <>
-      Built for <br /> global delivery
+      Why Businesses <br /> Choose Bixeltek
     </>
   ),
-  description = 'End-to-end digital transformation, ERP/CRM integrations, security, and growth since 2021.',
+  description = 'One team for the website, the systems behind it and the marketing in front of it, since 2021.',
   items = proofPoints,
 }: ProofPointsBarProps) {
   return (

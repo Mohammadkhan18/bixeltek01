@@ -17,6 +17,11 @@ import {
   businessMarketsPreviewData,
   startingSituationsPreviewData,
   conversionJourneyPreviewData,
+  seoPlanningData,
+  seoMonthlyDeliverablesData,
+  seoResultsData,
+  seoPricingData,
+  seoServicesInvestmentFactors,
 } from "@/data/service/seo";
 
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
@@ -190,11 +195,16 @@ export default function SeoServicesPage() {
       problems={seoServicesProblems}
       whyChoose={seoServicesWhyChoose}
       scope={seoServicesScope}
+      planningData={seoPlanningData}
       technologies={seoTechnologies}
       useCases={seoServicesUseCases}
       conversionJourneyData={conversionJourneyPreviewData}
+      monthlyDeliverablesData={seoMonthlyDeliverablesData}
+      resultsData={seoResultsData}
       process={seoServicesProcess}
       startingSituationsData={startingSituationsPreviewData}
+      pricingData={seoPricingData}
+      investmentFactors={seoServicesInvestmentFactors}
       businessMarketsData={businessMarketsPreviewData}
       relatedServices={seoServicesRelatedServices}
       faqs={seoServicesFaqs}

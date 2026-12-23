@@ -1,4 +1,4 @@
-﻿import type {
+import type {
   BreadcrumbItem,
   JumpLinkItem,
   ProblemCard,
@@ -72,7 +72,7 @@ export interface WordPressFinalCtaData {
 export const wordpressMetadata: WordPressMetadata = {
   title: "WordPress Development Services | Custom WordPress Websites | Bixeltek",
   description:
-    "Build a WordPress website around your business, content and workflows with custom development, theme customization, integrations, migration planning and ongoing improvement.",
+    "WordPress development for business websites: custom themes and blocks, redesigns, speed fixes, integrations and migrations, built so your team can edit pages without a developer.",
   keywords: [
     "WordPress development services",
     "WordPress website development",
@@ -119,12 +119,12 @@ export const wordpressJumpLinks: JumpLinkItem[] = [
 
 export const wordpressHero = {
   eyebrow: "WORDPRESS WEBSITE DEVELOPMENT & CUSTOMIZATION",
-  h1: "WordPress Development Built Around Your Business",
+  h1: "WordPress Development Services for Business Websites",
   p1:
     "Your website should make it easier for people to understand what you offer, find the right information and take the next step. It should also give your team a practical way to keep content accurate as the business changes.",
   p2:
     "Bixeltek develops and improves WordPress websites around your content, customer journey and operational needs - from tailored theme work and integrations to redesigns and carefully planned migrations.",
-  primaryButtonText: "Talk to an Expert",
+  primaryButtonText: "Plan My WordPress Website",
   primaryButtonHref: "#final-cta",
   secondaryLinkText: "Explore Web Design & Development",
   secondaryLinkHref: "/services/web-design",
@@ -138,12 +138,12 @@ export const wordpressHero = {
 
 export const wordpressProblems: ProblemCard[] = [
   {
-    title: "Your Website Is Difficult to Update",
+    title: "Your Team Can't Edit the Site Without a Developer",
     description:
       "If every content change requires a developer, the editing experience may not fit the way your team works. Page structures, reusable blocks, content fields and user permissions should be planned around the updates your team actually makes.",
   },
   {
-    title: "The Theme or Plugin Stack Has Become Hard to Maintain",
+    title: "Too Many Plugins, and Updates Keep Breaking Things",
     description:
       "A site assembled from unrelated themes, builders and plugins can accumulate overlapping features and dependencies. Before adding another plugin or rebuilding the site, it is worth identifying what is essential, what is duplicated and what can be simplified safely.",
   },
@@ -153,7 +153,7 @@ export const wordpressProblems: ProblemCard[] = [
       "As services, audiences and positioning change, the original page structure may stop explaining the offer clearly. A redesign should address content hierarchy, navigation and customer journeys - not just replace colours and imagery.",
   },
   {
-    title: "Performance Problems Are Difficult to Diagnose",
+    title: "Your WordPress Site Is Slow",
     description:
       "Slow pages can be caused by several factors, including hosting, theme code, plugins, images, scripts and third-party services. Measuring the actual bottlenecks first helps avoid spending money on optimizations that do not address the cause.",
   },
@@ -163,9 +163,14 @@ export const wordpressProblems: ProblemCard[] = [
       "Lead forms, booking tools, CRM platforms, analytics and internal workflows may need to share information. The right solution depends on available integrations, data ownership, access permissions and how the business will handle errors or changes.",
   },
   {
-    title: "A Migration or Rebuild Feels Risky",
+    title: "You Need to Move to WordPress Without Losing Rankings",
     description:
       "Changing a CMS or restructuring a mature website can affect content, URLs, redirects, tracking and existing functionality. A migration needs an inventory and validation plan so important pages and business workflows are not overlooked during launch.",
+  },
+  {
+    title: "Your Site Was Hacked or Shows Errors",
+    description:
+      "We clean the site, remove what caused the problem, update WordPress core, the theme and plugins, and set up backups and monitoring so it doesn't happen again.",
   },
 ];
 
@@ -174,8 +179,8 @@ export const wordpressProblems: ProblemCard[] = [
 // ============================================================
 
 export const wordpressOverview = {
-  eyebrow: "WORDPRESS DEVELOPMENT",
-  h2: "A Website Your Team Can Use and Your Business Can Build On",
+  eyebrow: "WHAT IS WORDPRESS DEVELOPMENT?",
+  h2: "What WordPress Development Includes and When It's the Right Choice",
   intro:
     "WordPress can support a wide range of business websites, from service-led sites and publishing platforms to more structured content experiences. The outcome depends on how the theme, editing experience, plugins and integrations are chosen and implemented.",
   body:
@@ -436,46 +441,73 @@ export const wordpressProcess: WordPressProcessStage[] = [
 
 export const wordpressWhyChoose: WordPressWhyChooseData = {
   eyebrow: "WHY BIXELTEK",
-  h2: "WordPress Development That Considers the Whole Website",
+  h2: "Why Choose Bixeltek for WordPress Development",
   intro:
     "A WordPress website is more than a theme and a set of pages. Its content model, editing experience, plugin dependencies, integrations and maintenance approach all affect how useful it remains after launch.",
   points: [
     {
       title: "We Start With the Job the Website Must Do",
       description:
-        "We clarify what visitors need to understand or do, what the business needs to manage and where the current experience is falling short before choosing the build approach.",
+        "We plan the site around the enquiries, bookings or sales it needs to bring in, not around a theme demo.",
     },
     {
-      title: "We Keep the Editing Experience Practical",
+      title: "We Keep Editing Simple",
       description:
-        "The backend should make common updates understandable for the people responsible for them, using suitable fields, blocks or templates rather than unnecessary complexity.",
+        "Your team edits pages with blocks and fields we set up for your content, not a page builder.",
     },
     {
-      title: "We Choose Dependencies Deliberately",
+      title: "We Choose Plugins Carefully",
       description:
-        "Themes and plugins should have a clear purpose. We consider suitability, compatibility and ongoing maintenance instead of adding tools simply because they are available.",
+        "Every plugin is a dependency to update and secure, so we add only those that earn their place.",
     },
     {
-      title: "We Consider Performance as an Engineering Problem",
+      title: "We Treat Speed as a Build Problem",
       description:
-        "Performance work should begin with diagnosis across the theme, scripts, media, plugins and hosting, so effort is directed at the factors that actually affect the experience.",
+        "We measure what slows the site down and fix the cause, instead of piling on caching plugins.",
     },
     {
-      title: "We Plan for Content and Search Continuity",
+      title: "We Protect Your Content and Rankings",
       description:
-        "When redesigning or migrating a site, we consider page structure, important URLs, redirects and measurement as part of the delivery - not as an afterthought.",
+        "On redesigns and migrations we map every important URL, set redirects and check rankings and tracking after launch.",
     },
     {
-      title: "We Connect the Website With Business Workflows",
+      title: "We Connect the Website to Your Business Tools",
       description:
-        "Where the scope requires it, forms, CRM, analytics and other systems can be considered alongside the public-facing site so information can move through the intended journey.",
+        "Forms, bookings and leads go straight to your CRM, email or WhatsApp, so nothing is copied by hand.",
     },
   ],
   closingCopy:
     "The right WordPress solution is the one your team can use, your customers can navigate and your business can maintain without avoidable technical complexity.",
-  ctaText: "Talk to an Expert",
+  ctaText: "Plan My WordPress Website",
   ctaHref: "#final-cta",
 };
+
+export const wordpressSelectedWork = [
+  {
+    title: "Service Business Websites — Custom Themes & Block Editing",
+    description:
+      "Multi-location & B2B service businesses · Custom WordPress block themes built so marketing teams can launch landing pages without a developer.",
+    periodLabel: "New Build · Custom Blocks",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "WordPress Redesigns & Speed Remediation",
+    description:
+      "Healthcare & professional services · Replaced bloated page-builder stacks with lean templates, reducing script weight and protecting organic URLs.",
+    periodLabel: "Redesign · Speed Fix",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+  {
+    title: "Platform Migrations With Redirect Continuity",
+    description:
+      "Content & lead-generation sites · Full URL mapping, 301 redirect verification and GA4/GTM event tracking handover.",
+    periodLabel: "Migration · Technical SEO",
+    linkText: "See All Case Studies",
+    destination: "/case-studies",
+  },
+];
 
 // ============================================================
 // INVESTMENT FACTORS
@@ -542,7 +574,7 @@ export const wordpressRelatedServices: RelatedServiceCard[] = [
     description:
       "If your requirements call for a more tailored application or frontend beyond a conventional WordPress setup, explore custom-coded website development.",
     linkText: "Explore Custom-Coded Websites",
-    destination: "/custom-coded-websites",
+    destination: "/services/web-design/custom-coded-websites",
   },
   {
     title: "Strapi CMS Development",
@@ -552,11 +584,11 @@ export const wordpressRelatedServices: RelatedServiceCard[] = [
     destination: "/services/web-design/strapi",
   },
   {
-    title: "Ecommerce Development",
+    title: "WooCommerce Development",
     description:
-      "If selling online is central to the project, explore the broader ecommerce development approach and assess the platform and operational requirements first.",
-    linkText: "Explore Ecommerce Development",
-    destination: "/services/ecommerce-development",
+      "Sell online from your WordPress site with a store built around your products, checkout and payment gateways.",
+    linkText: "Explore WooCommerce Development",
+    destination: "/services/ecommerce-development/woocommerce",
   },
   {
     title: "SEO Services",
@@ -630,9 +662,9 @@ export const wordpressFaqs: FAQItem[] = [
       "The timeline depends on the number of page templates, content readiness, design requirements, custom functionality, integrations and migration work. A focused update is different from a new site or a complex rebuild, so timing should be estimated after the requirements are reviewed.",
   },
   {
-    question: "What affects the cost of a WordPress website?",
+    question: "How much does a WordPress website cost?",
     answer:
-      "Important factors include the number and variety of page templates, theme approach, content migration, custom functionality, integrations, performance remediation, SEO and analytics requirements, testing and handover. A clear scope helps distinguish what is needed for launch from later improvements.",
+      "The cost depends on the number and variety of page templates, whether you need custom blocks or a custom theme, content migration, CRM/booking integrations, and ongoing maintenance. We confirm a clear quote and timeline after reviewing your requirements.",
   },
   {
     question: "Does WordPress need ongoing maintenance?",
@@ -642,7 +674,7 @@ export const wordpressFaqs: FAQItem[] = [
   {
     question: "Is WordPress suitable for ecommerce?",
     answer:
-      "WordPress can support ecommerce through WooCommerce, but the right choice depends on catalogue structure, checkout and payment needs, fulfilment, integrations and ongoing operations. For a project focused on selling online, review Bixeltek's broader ecommerce development service before deciding on the implementation.",
+      "Yes, with WooCommerce. It suits stores that want full control and close ties to their content. Very large catalogues may suit Shopify better. Explore our WooCommerce Development service (/services/ecommerce-development/woocommerce) to see how we build WordPress stores.",
   },
   {
     question: "Do you guarantee specific search rankings or performance scores?",

@@ -85,9 +85,9 @@ export default function FinalCTA({ onOpenAudit }: FinalCTAProps) {
               className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight text-white leading-[1.06] mb-8"
               style={{ fontFamily: "'Inter', sans-serif" }}
             >
-              Tell us where your business is headed.{" "}
+              Tell Us What You Need, and{" "}
               <span className="bg-gradient-to-r from-white via-[#D8C5FF] to-[#8B45FF] bg-clip-text text-transparent">
-                We’ll help you build the way forward.
+                We’ll Recommend the Next Step
               </span>
             </h2>
             
@@ -108,7 +108,7 @@ export default function FinalCTA({ onOpenAudit }: FinalCTAProps) {
                 style={{ fontFamily: "'Poppins', sans-serif" }}
               >
                 <span className="shrink-0">
-                 Contact Us Now
+                 Get a Proposal
                 </span>
 
                 <div className="w-8 h-8 rounded-full bg-[#08080C] flex items-center justify-center shrink-0 transform group-hover:translate-x-1 transition-transform">
@@ -151,13 +151,14 @@ export default function FinalCTA({ onOpenAudit }: FinalCTAProps) {
 
             <div className="space-y-2.5 w-full">
               {[
-                { step: '01', scope: 'Launch a New Business' },
-                { step: '02', scope: 'Build or Redesign a Website' },
-                { step: '03', scope: 'Grow Through Google Ads & SEO' },
-                { step: '04', scope: 'Develop an App or Connected System' },
+                { step: '01', scope: 'Launch a New Business', href: '/services' },
+                { step: '02', scope: 'Build or Redesign a Website', href: '/services/web-design' },
+                { step: '03', scope: 'Grow Through Google Ads & SEO', href: '/services/grow' },
+                { step: '04', scope: 'Develop an App or Connected System', href: '/services/custom-app-development' },
               ].map((stage) => (
-                <div 
+                <Link
                   key={stage.step}
+                  href={stage.href}
                   className="w-full flex items-center justify-between p-4 rounded-xl border border-white/10 bg-black/40 hover:border-[#670EF7]/40 transition-colors"
                 >
                   <div className="flex items-center gap-3">
@@ -172,7 +173,8 @@ export default function FinalCTA({ onOpenAudit }: FinalCTAProps) {
                       {stage.scope}
                     </div>
                   </div>
-                </div>
+                  <ArrowRight className="w-4 h-4 text-[#8C45FF] shrink-0" />
+                </Link>
               ))}
             </div>
 

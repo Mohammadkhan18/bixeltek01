@@ -115,7 +115,7 @@ export const dynamic = "force-dynamic";
 
 export default function ConversionRateOptimizationPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -128,9 +128,7 @@ export default function ConversionRateOptimizationPage() {
         primaryButtonText={conversionRateOptimizationHero.primaryButtonText}
         primaryButtonHref={conversionRateOptimizationHero.primaryButtonHref}
         microcopy={conversionRateOptimizationHero.microcopy}
-        visualTagSubtitle="Conversion Engineering"
         visualTagTitle="Analytics · UX · Optimization"
-        visualBadgeText="Evidence Led"
         visualImage={conversionRateOptimizationHero.image}
       />
 
@@ -152,22 +150,43 @@ export default function ConversionRateOptimizationPage() {
       />)}
 
 
+      {/* 06 Conversion Problems We Fix */}
+      <ServiceProblemSection
+        id="the-problem"
+        eyebrow="PROBLEMS WE FIX"
+        h2="Conversion Problems We Fix"
+        intro="If visitors arrive on your site but rarely enquire, book or buy, we find the exact step where they drop off and fix it."
+        cards={conversionRateOptimizationProblems}
+        gridCols={2}
+      />
+
       {/* 07 What Our CRO Work Covers */}
       <ServiceScopeSection
         id="cro-scope"
         eyebrow="WHAT OUR CRO WORK COVERS"
-        h2="A Methodical Scope of Work Across Funnels, Behaviour & Testing"
-        intro="We examine the entire conversion surface, from analytics foundation and visitor behaviour to UX clarity and controlled experimentation."
+        h2="What Our CRO Services Cover"
+        intro="We look at the whole path from the first visit to the enquiry or sale."
         cards={conversionRateOptimizationScope}
-        scopeNote="Every engagement is structured around your specific funnel requirements, tracking capabilities and business conversion goals."
+      />
+
+      {/* 08 How Much CRO Services Cost */}
+      <ServiceInvestment
+        id="cro-cost"
+        eyebrow="COST"
+        h2="How Much Do CRO Services Cost?"
+        intro="A one-time conversion audit and ongoing CRO programme are scoped around your traffic volume, funnel complexity and whether design or development changes are included."
+        cards={conversionRateOptimizationInvestmentFactors}
+        buttonText="Get a Free Conversion Review"
+        buttonHref="#contact-us"
       />
 
        <ServiceRelatedServices
         id="related-services"
         eyebrow="RELATED SERVICES"
-        h2="Connected Capabilities That Support Conversion Growth"
-        intro="CRO does not operate in a vacuum. Often, optimization insights highlight opportunities across web development, search visibility, paid media and analytics."
+        h2="Services That Work Alongside CRO"
+        intro="CRO often uncovers opportunities in web development, search, paid ads and analytics."
         cards={conversionRateOptimizationRelatedServices}
+        gridCols={3}
       />
       {/* 09 What We Optimize (Customer Journey Areas) */}
       <ServicePostLaunchSection
@@ -177,22 +196,22 @@ export default function ConversionRateOptimizationPage() {
         intro={whatWeOptimize.intro}
         items={whatWeOptimize.points}
         image={whatWeOptimize.image}
-        ctaText="Review My Conversion Journey"
-        ctaHref="#final-cta"
+        ctaText="Get a Free Conversion Review"
+        ctaHref="#contact-us"
       />
 
       {/* 10 Our CRO Process (Diagnose → Prioritize → Hypothesize → Test → Measure) */}
       <ServiceProcess
         id="cro-process"
         eyebrow="OUR CRO PROCESS"
-        h2="A Disciplined, Evidence-Led Cycle of Continuous Improvement"
-        intro="We move from data diagnosis through prioritized hypotheses to measured implementation, ensuring every change is backed by evidence."
+        h2="How Our CRO Process Works"
+        intro="We go from diagnosing the data to agreed ideas to measured changes, so every change is backed by evidence."
         stages={conversionRateOptimizationProcess.map((stage) => ({
           stageNumber: stage.number || stage.stageNumber || "01",
           title: stage.title,
           description: stage.description,
         }))}
-        supportingParagraph="Effective optimization requires clear communication, rapid iteration and honest measurement of what moves the needle."
+        supportingParagraph="What we need from you: access to your analytics and website, and someone who can approve changes each week."
       />
 
       {/* 11 Why Bixeltek */}
@@ -218,7 +237,7 @@ export default function ConversionRateOptimizationPage() {
       <ServiceFAQ
         id="faqs"
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Frequently Asked Questions About Conversion Rate Optimization"
+        h2="CRO FAQs"
         faqs={conversionRateOptimizationFaqs}
       />
 

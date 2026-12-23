@@ -42,6 +42,21 @@ const faqs: FAQItem[] = [
     question: "How is a project priced?",
     answer:
       "Pricing depends on the scope of work, technical requirements and level of ongoing support required. Website and application projects are typically scoped and priced by milestone. Google Ads management and SEO are typically structured as ongoing monthly engagements. After an initial discussion about your requirements, we provide a clear proposal explaining the scope, timeline and investment."
+  },
+  {
+    question: "How long does a website or app project take?",
+    answer:
+      "A standard business website typically takes 3–5 weeks, an ecommerce store launches in around 45 days, and custom web or mobile apps range from 6–16+ weeks depending on integrations and user roles. We confirm the exact timeline in the proposal before work starts."
+  },
+  {
+    question: "Which industries do you work with most?",
+    answer:
+      "Dental and healthcare clinics, home and local service businesses, ecommerce brands, and B2B and industrial companies. Explore our Industries We Serve page to see how we tailor campaigns and platforms for each sector."
+  },
+  {
+    question: "Can you connect our ERP or CRM to our website?",
+    answer:
+      "Yes. We integrate ERP and CRM systems with websites, online stores and apps so leads, orders and stock update without retyping. Learn more on our ERP and CRM integrations page."
   }
 ];
 
@@ -74,7 +89,7 @@ export default function FAQAccordion() {
             className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#08080C] tracking-tight leading-[1.08]"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            What you may want to know before we talk.
+            Frequently Asked Questions About Working With Bixeltek
           </h2>
         </div>
 

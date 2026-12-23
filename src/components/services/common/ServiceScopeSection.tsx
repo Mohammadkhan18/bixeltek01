@@ -19,6 +19,8 @@ export type ServiceHeaderLayout = "default" | "split" | "split-reversed";
 export interface ScopeCardItem {
   title: string;
   description: string;
+  href?: string;
+  linkText?: string;
 }
 
 export interface ServiceScopeCTA {
@@ -336,18 +338,27 @@ function LedgerScope(p: ServiceScopeSectionProps) {
                   return (
                     <div
                       key={n}
-                      className="p-8 sm:p-10 hover:bg-gray-50/80 transition-colors flex items-start gap-6 group"
+                      className="p-5 sm:p-8 lg:p-10 hover:bg-gray-50/80 transition-colors flex items-start gap-4 sm:gap-6 group"
                     >
                       <span className="font-poppins text-xs font-bold px-2.5 py-1 rounded bg-blue-50 border border-blue-200 text-blue-700 flex-shrink-0 mt-1">
                         {num(n)}
                       </span>
-                      <div className="space-y-2">
+                      <div className="space-y-2 min-w-0">
                         <h3 className="text-lg sm:text-xl font-bold font-inter text-[#08080C] group-hover:text-blue-600 transition-colors">
                           {item.title}
                         </h3>
                         <p className="text-sm sm:text-base text-gray-600 font-poppins leading-relaxed">
                           {item.description}
                         </p>
+                        {item.href && (
+                          <Link
+                            href={item.href}
+                            className="inline-flex items-center gap-1.5 text-sm font-semibold font-poppins text-blue-600 hover:text-blue-700 pt-1 transition-colors"
+                          >
+                            <span>{item.linkText || "Learn more"}</span>
+                            <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                        )}
                       </div>
                     </div>
                   );

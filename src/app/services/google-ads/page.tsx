@@ -193,7 +193,7 @@ export const dynamic = "force-dynamic";
 export default function GoogleAdsPreviewPage() {
   return (
     <BookingModalProvider>
-      <main className="bg-[#08080C] min-h-screen">
+      <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 02 Service Hero (Shared Common Component) */}
       <ServiceHero
         eyebrow={heroPreviewData.eyebrow}
@@ -205,7 +205,6 @@ export default function GoogleAdsPreviewPage() {
         trustStrip={heroPreviewData.trustStrip}
         visualTagSubtitle="Google Partner Agency"
         visualTagTitle="Search · Performance Max · Shopping"
-        visualBadgeText="Verified Management"
         visualImage={heroImg}
       />
 
@@ -231,10 +230,10 @@ export default function GoogleAdsPreviewPage() {
           eyebrow="RESULTS FROM ACCOUNTS WE MANAGE"
           heading={
             <>
-              Verified Google Ads <br /> client results
+              Google Ads Results <br /> From Accounts We Manage
             </>
           }
-          description="Permitted client snapshots across healthcare, local services, and ecommerce—alongside our Google Partner tenure since 2023."
+          description="Results our clients have allowed us to share, from dental, local service and ecommerce accounts."
           items={[
             {
               iconName: "award",
@@ -324,9 +323,9 @@ export default function GoogleAdsPreviewPage() {
       {/* 12 Technologies Ecosystem (Shared Common Component) */}
       <TechnologiesSection
         id="technologies"
-        eyebrow="ADVERTISING & ATTRIBUTION ECOSYSTEM"
-        h2="Platforms & Tools Engineered for Measurement & Scale"
-        intro="From high-intent search bidding to server-side attribution and live ROAS dashboards, we deploy enterprise marketing technologies to optimize every click."
+        eyebrow="TOOLS"
+        h2="Google Ads Tools We Use"
+        intro="The tools we use to run campaigns, track conversions and report results."
         technologies={googleAdsTechnologies}
         ctaTitle="Facing Complex Conversion or Measurement Challenges?"
         ctaText="We evaluate your advertising around revenue outcomes, lead quality, and business goals aligning tracking, campaigns, and conversion paths to solve real growth bottlenecks."
@@ -360,8 +359,6 @@ export default function GoogleAdsPreviewPage() {
         eyebrow={finalOfferPreviewData.eyebrow}
         h2={finalOfferPreviewData.h2}
         intro={finalOfferPreviewData.intro}
-        sectionSubtitle="Measurement & Attribution Stack"
-        tools={googleAdsFinalCtaTools}
       />
 
       </main>

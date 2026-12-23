@@ -16,16 +16,23 @@ import {
   applicationDevelopmentRelatedServices,
   applicationDevelopmentFaqs,
   applicationDevelopmentFinalCta,
+  mobileFrameworksData,
+  appTimelineAndCostData,
+  appSecurityHostingData,
 } from "@/data/service/web-mobile-app-development";
 
 // Generic Reusable Service Components
 import {
   ServiceHero,
   ServiceOverviewSection,
+  ServiceProblemSection,
   ServicePlatformSection,
   ServiceContentPanels,
   ServiceSuitabilitySection,
   ServiceScopeSection,
+  ServiceSelectedWork,
+  ServiceInvestment,
+  ServiceSystemCards,
   ServiceProcess,
   ServiceTechnologySection,
   ServiceWhyChooseUs,
@@ -238,7 +245,7 @@ const webMobileAppStackTools: TechStackItem[] = [
 
 export default function WebMobileAppDevelopmentPillarPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -254,7 +261,6 @@ export default function WebMobileAppDevelopmentPillarPage() {
         visualImage={heroVisualImg}
         visualTagSubtitle="Application Engineering"
         visualTagTitle="Web · Mobile · Cloud Systems"
-        visualBadgeText="Workflow-First Architecture"
       />
 
       {/* 03 Client Trust Marquee */}
@@ -273,6 +279,37 @@ export default function WebMobileAppDevelopmentPillarPage() {
         direction="left"
       />
 
+
+      {/* 05 Problems a Custom App Solves */}
+      <ServiceProblemSection
+        id="when-custom-app"
+        eyebrow="WHEN IT MAKES SENSE"
+        h2="When a Custom App Makes Sense"
+        intro="Custom app development makes sense when off-the-shelf tools or spreadsheets slow your team down and users need dedicated workflows."
+        cards={[
+          {
+            title: "Off-the-Shelf Software Doesn't Fit How You Work",
+            description:
+              "You pay for tools that cover half the job and work around the rest. A custom app is built around your steps, roles and approvals.",
+          },
+          {
+            title: "Your Team Runs the Business on Spreadsheets",
+            description:
+              "Copying data between sheets, chats and email causes errors and delays. We put records, requests and status in one place, with the right access for each role.",
+          },
+          {
+            title: "Customers Keep Calling for Updates",
+            description:
+              "A customer portal lets clients check orders, bookings, documents or invoices themselves, so your team spends less time answering the same questions.",
+          },
+          {
+            title: "You Have an App Idea but No Technical Team",
+            description:
+              "We help you decide what the first version needs, build it, and support it after launch.",
+          },
+        ]}
+        gridCols={2}
+      />
 
       {/* 06 Architecture & Approach Decisions (Editorial Split) */}
       <ServiceContentPanels
@@ -294,14 +331,89 @@ export default function WebMobileAppDevelopmentPillarPage() {
         }}
       />
 
-      {/* 08 Application Capabilities (Scope) */}
+      {/* 08 Application Capabilities (Apps We Build) */}
       <ServiceScopeSection
         id="application-capabilities"
-        eyebrow="APPLICATION CAPABILITIES"
-        h2="From Internal Operations to Customer-Facing Products"
-        intro="We engineer custom web and mobile applications across the entire product lifecycle—ensuring robust architecture, intuitive interfaces, and dependable integrations."
+        eyebrow="WHAT WE BUILD"
+        h2="Custom Apps We Build: Internal Tools, Portals and Mobile Apps"
+        intro="Web and mobile apps for your team, your customers and your partners."
         cards={applicationDevelopmentScope}
-        scopeNote="Every application project is planned around your users' actual workflows, security requirements, and operational data—delivering immediate utility with room for future iteration."
+      />
+
+      {/* 08B Mobile App Development: Flutter, React Native or Native */}
+      <ServiceContentPanels
+        id="mobile-frameworks"
+        eyebrow={mobileFrameworksData.eyebrow}
+        h2={mobileFrameworksData.h2}
+        intro={mobileFrameworksData.intro}
+        panels={mobileFrameworksData.panels}
+        image={mobileAppImg}
+        imageAlt="Flutter, React Native and native iOS/Android mobile app development"
+        direction="left"
+        supportingLink={mobileFrameworksData.supportingLink}
+      />
+
+      {/* 08C Apps We Have Built */}
+      <ServiceSelectedWork
+        id="apps-built"
+        eyebrow="OUR WORK"
+        h2="Apps We've Built"
+        intro="From our own production SalesGrid CRM on Frappe to client portals, learning platforms and mobile apps—explore real systems engineered for daily operations."
+        cards={[
+          {
+            title: "SalesGrid CRM & Frappe Operations Setup",
+            periodLabel: "Frappe & ERPNext",
+            metricHighlight: "<60s Lead Routing",
+            description:
+              "Bixeltek's internal CRM and lead-routing system used by our sales team every day—routing every lead in under 60 seconds.",
+            linkText: "Explore Our Case Studies",
+            destination: "/case-studies",
+            image: webAppImg,
+          },
+          {
+            title: "Customer & Learning Portals",
+            periodLabel: "Web Application",
+            metricHighlight: "Self-Service Portal",
+            description:
+              "Role-based web portals giving users secure login, course or account tracking, document access and payment integrations in one browser workspace.",
+            linkText: "Explore Web Applications",
+            destination: "/services/custom-app-development/web-applications",
+            image: connectedImg,
+          },
+          {
+            title: "Cross-Platform Mobile Apps (Flutter & React Native)",
+            periodLabel: "iOS & Android",
+            metricHighlight: "Mobile Apps",
+            description:
+              "Mobile-first applications engineered for field teams and customers with push notifications, offline-friendly sync and API-backed workflows.",
+            linkText: "Explore Mobile Development",
+            destination: "/services/custom-app-development/mobile-app-development",
+            image: mobileAppImg,
+          },
+        ]}
+        supportingNote="Need to see a workflow relevant to your industry? Book a call and we will walk through live architecture examples."
+      />
+
+      {/* 08D How Long an App Takes and What It Costs */}
+      <ServiceInvestment
+        id="app-timeline-cost"
+        eyebrow={appTimelineAndCostData.eyebrow}
+        h2={appTimelineAndCostData.h2}
+        intro={appTimelineAndCostData.intro}
+        cards={appTimelineAndCostData.factors}
+        closingCopy={appTimelineAndCostData.closingCopy}
+        buttonText={appTimelineAndCostData.buttonText}
+        buttonHref={appTimelineAndCostData.buttonHref}
+      />
+
+      {/* 08E Security, Hosting and Maintenance */}
+      <ServiceSystemCards
+        id="security-hosting"
+        eyebrow={appSecurityHostingData.eyebrow}
+        h2={appSecurityHostingData.h2}
+        intro={appSecurityHostingData.intro}
+        cards={appSecurityHostingData.cards}
+        supportingNote={appSecurityHostingData.supportingNote}
       />
 
       {/* 09 Delivery Process (How We Work) */}
@@ -321,9 +433,9 @@ export default function WebMobileAppDevelopmentPillarPage() {
       {/* 10 Technology Ecosystem (Shared Honeycomb Cluster) */}
       <ServiceTechnologySection
         id="application-technologies"
-        eyebrow="ENGINEERING ECOSYSTEM"
-        h2="Modern Frameworks & Cloud Architecture Built to Scale"
-        intro="We select technologies suited to your operational requirements—deploying type-safe web stacks, high-performance mobile frameworks, and scalable cloud services."
+        eyebrow="TECHNOLOGIES"
+        h2="App Development Technologies We Use"
+        intro="We pick the stack for your app's users, devices and maintenance needs."
         technologies={applicationTechnologies}
         ctaText="Need tailored architecture advice, API integration, or multi-platform planning?"
         ctaButtonText="Get In Touch"
@@ -348,8 +460,8 @@ export default function WebMobileAppDevelopmentPillarPage() {
       <ServiceRelatedServices
         id="service-paths"
         eyebrow="DETAILED SERVICE PATHS"
-        h2="Explore Dedicated Web, Mobile & Digital Capabilities"
-        intro="Dive deeper into our specialist service pages for dedicated browser applications, native iOS/Android mobile development, website engineering, and commerce."
+        h2="App Development Services by Type"
+        intro="Explore our dedicated pages for web apps, mobile apps, Flutter, React Native and the services that work alongside them."
         cards={applicationDevelopmentRelatedServices}
         gridCols={4}
       />
@@ -358,7 +470,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
       <ServiceFAQ
         id="faqs"
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Everything You Need to Know About Application Development"
+        h2="Custom App Development FAQs"
         faqs={applicationDevelopmentFaqs}
       />
 
@@ -369,8 +481,6 @@ export default function WebMobileAppDevelopmentPillarPage() {
         h2={applicationDevelopmentFinalCta.h2}
         intro={applicationDevelopmentFinalCta.description}
         supportingCopy={applicationDevelopmentFinalCta.supportingCopy}
-        sectionSubtitle="Application Stack & Engineering Standards"
-        tools={webMobileAppStackTools}
       />
 
       {/* 15 Global Footer */}

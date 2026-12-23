@@ -15,6 +15,7 @@ import {
   wordpressTechnologies,
   wordpressProcess,
   wordpressWhyChoose,
+  wordpressSelectedWork,
   wordpressInvestmentFactors,
   wordpressRelatedServices,
   wordpressFaqs,
@@ -25,6 +26,7 @@ import {
 import {
   ServiceHero,
   ServicePageNav,
+  ServiceSelectedWork,
   ServiceProblemSection,
   ServiceOverviewSection,
   ServiceSuitabilitySection,
@@ -187,7 +189,7 @@ const wordpressCtaTools: TechStackItem[] = [
 
 export default function WordPressDevelopmentPage() {
   return (
-   <main className="bg-[#08080C] min-h-screen"> 
+   <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip"> 
       {/* 02 Hero Section */}
       <ServiceHero
         eyebrow={wordpressHero.eyebrow}
@@ -198,9 +200,7 @@ export default function WordPressDevelopmentPage() {
         primaryButtonHref={wordpressHero.primaryButtonHref}
         microcopy={wordpressHero.microcopy}
         visualImage={wpDashboardImg}
-        visualTagSubtitle="WordPress Platform Delivery"
-        visualTagTitle="Custom Themes · Block Architecture · Integrations"
-        visualBadgeText="Production Tested"
+        visualTagTitle="Custom Themes · Blocks · Integrations"
       />
 
       {/* 03 Client Trust Marquee */}
@@ -219,22 +219,23 @@ export default function WordPressDevelopmentPage() {
         direction="left"
       />
 
-      {/* 14 Related Services */}
-      <ServiceRelatedServices
-        id="related-services"
-        eyebrow="RELATED SERVICES"
-        h2="Connected Digital Services That Complement Your WordPress Site"
-        intro="Explore related services across web design, custom-coded web applications, ecommerce development, SEO, and conversion optimization."
-        cards={wordpressRelatedServices}
-        gridCols={3}
+      {/* 05b WordPress Sites We've Built */}
+      <ServiceSelectedWork
+        id="wordpress-work"
+        eyebrow="OUR WORK"
+        h2="WordPress Websites We've Built"
+        intro="WordPress builds, redesigns and migrations engineered for editing clarity, speed and conversion."
+        cards={wordpressSelectedWork}
+        emptyStateCtaText="See All Case Studies"
+        emptyStateCtaHref="/case-studies"
       />
 
       {/* 06 Common Challenges */}
       <ServiceProblemSection
         id="wordpress-challenges"
-        eyebrow="COMMON WORDPRESS CHALLENGES"
-        h2="Why WordPress Sites Require Thoughtful Engineering"
-        intro="A site assembled without clear architecture can accumulate overlapping plugins, brittle dependencies, slow page loads, and fragile editing workflows."
+        eyebrow="WORDPRESS PROBLEMS WE FIX"
+        h2="WordPress Problems We Fix"
+        intro="A site put together without a clear plan collects overlapping plugins, fragile add-ons, slow pages and awkward editing. These are the problems we're asked to fix most."
         cards={wordpressProblems}
         gridCols={3}
       />
@@ -242,18 +243,29 @@ export default function WordPressDevelopmentPage() {
       <ServiceScopeSection
         id="wordpress-capabilities"
         eyebrow="WORDPRESS DEVELOPMENT SCOPE"
-        h2="Technical Scope Across Development, Customization & Integrations"
-        intro="We engineer clean WordPress architectures, tailored templates, structured editorial workflows, and reliable system connections."
+        h2="WordPress Development Services We Offer"
+        intro="New builds, theme work, redesigns, integrations, migrations, speed fixes and maintenance."
         cards={wordpressScope}
-        scopeNote="Every project is planned around your content hierarchy, editorial workflow, and business requirements—avoiding unnecessary plugins and bespoke code where native configuration suffices."
+      />
+
+      {/* 08b How Much Does a WordPress Website Cost? */}
+      <ServiceInvestment
+        id="investment"
+        eyebrow="PRICING"
+        h2="How Much Does a WordPress Website Cost?"
+        intro="A WordPress business website, redesign or maintenance plan is scoped around your templates, custom blocks, integrations and content migration. We confirm a fixed quote and timeline before work begins."
+        cards={wordpressInvestmentFactors}
+        closingCopy="The price depends on the number of templates, custom blocks, integrations and how much content we move."
+        buttonText="Get a Fixed Quote"
+        buttonHref="#final-cta"
       />
 
       {/* 09 Implementation Decisions & Trade-Offs (Editorial Split) */}
       <ServiceContentPanels
         id="wordpress-decisions"
-        eyebrow="ARCHITECTURAL TRADE-OFFS"
-        h2="Key Implementation Decisions Behind a Maintainable WordPress Site"
-        intro="We evaluate theme capabilities, block editor suitability, plugin dependencies, performance diagnostics, and migration risks before writing code."
+        eyebrow="BEFORE WE BUILD"
+        h2="Four Decisions to Make Before Building a WordPress Site"
+        intro="We look at what your theme can do, whether the block editor suits your team, which plugins you depend on, what's slowing the site and the risks of moving it, before writing any code."
         panels={wordpressImplementationDecisions.map((d) => ({
           title: d.title,
           description: `${d.context} ${d.consideration}`,
@@ -262,20 +274,37 @@ export default function WordPressDevelopmentPage() {
         imageAlt="WordPress implementation decision architecture"
         direction="right"
         supportingLink={{
-          text: "Explore Web Design & Development",
-          destination: "/services/web-design",
+          text: "Explore Custom-Coded & Headless Options",
+          destination: "/services/web-design/custom-coded-websites",
         }}
         supportingNote="We choose practical, maintainable solutions that keep your WordPress website fast, secure, and straightforward for your team to manage."
       />
 
-                   <ServiceWhyChooseUs
+      {/* 11 Structured Delivery Process */}
+      <ServiceProcess
+        id="wordpress-process"
+        eyebrow="OUR DELIVERY PROCESS"
+        h2="How We Build Your WordPress Website"
+        intro="From understanding your needs to planning, building, testing and launch, each step keeps the project on track."
+        stages={wordpressProcess.map((p) => ({
+          stageNumber: p.number,
+          title: p.title,
+          description: p.description,
+        }))}
+        supportingParagraph="What We Test Before Launch: We test templates on every screen size, form submissions, redirects, analytics events and editing in a staging copy before the site goes live."
+      />
+
+      <ServiceWhyChooseUs
         id="why-bixeltek"
         data={{
           eyebrow: wordpressWhyChoose.eyebrow,
           h2: wordpressWhyChoose.h2,
           intro: wordpressWhyChoose.intro,
           image: whyChooseWpImg,
-          points: wordpressWhyChoose.points.map((pt) => ({ title: pt.title })),
+          points: wordpressWhyChoose.points.map((pt) => ({
+            title: pt.title,
+            description: pt.description,
+          })),
           closingCopy: wordpressWhyChoose.closingCopy,
           ctaText: wordpressWhyChoose.ctaText,
           ctaHref: wordpressWhyChoose.ctaHref,
@@ -283,26 +312,21 @@ export default function WordPressDevelopmentPage() {
         defaultImage={whyChooseWpImg}
       />
 
-
-      {/* 11 Structured Delivery Process */}
-      <ServiceProcess
-        id="wordpress-process"
-        eyebrow="OUR DELIVERY PROCESS"
-        h2="A Methodical, Step-by-Step WordPress Development Workflow"
-        intro="From requirement analysis through architecture, development, QA testing, and launch handover, our process ensures stable delivery."
-        stages={wordpressProcess.map((p) => ({
-          stageNumber: p.number,
-          title: p.title,
-          description: p.description,
-        }))}
-        supportingParagraph="We test template responsiveness, form submissions, redirects, analytics events, and editing workflows in staging before launch."
+      {/* 14 Related Services (Moved below Why Bixeltek) */}
+      <ServiceRelatedServices
+        id="related-services"
+        eyebrow="RELATED SERVICES"
+        h2="Services Related to WordPress Development"
+        intro="Explore related services across web design, custom-coded websites, Strapi CMS, WooCommerce, SEO, and conversion optimization."
+        cards={wordpressRelatedServices}
+        gridCols={3}
       />
 
       {/* 15 FAQs */}
       <ServiceFAQ
         id="faqs"
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Everything You Need to Know About WordPress Development With Bixeltek"
+        h2="WordPress Development FAQs"
         faqs={wordpressFaqs}
       />
 
@@ -312,7 +336,7 @@ export default function WordPressDevelopmentPage() {
         eyebrow={wordpressFinalCta.eyebrow}
         h2={wordpressFinalCta.h2}
         intro={wordpressFinalCta.description}
-        sectionSubtitle="WordPress Engineering & Quality Architecture"
+        sectionSubtitle="What Every WordPress Build Includes"
         tools={wordpressCtaTools}
       />
 

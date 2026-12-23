@@ -14,6 +14,8 @@ import {
   webApplicationsControlPanels,
   webApplicationsProcess,
   webApplicationsWhyChoose,
+  webApplicationsSelectedWork,
+  webApplicationsInvestmentFactors,
   webApplicationsRelatedServices,
   webApplicationsFaqs,
   webApplicationsFinalCta,
@@ -23,12 +25,14 @@ import {
 import {
   ServiceHero,
   ServicePageNav,
+  ServiceSelectedWork,
   ServiceOverviewSection,
   ServiceSuitabilitySection,
   ServiceScopeSection,
   ServiceUseCaseSection,
   ServiceContentPanels,
   ServiceProcess,
+  ServiceInvestment,
   ServiceWhyChooseUs,
   ServiceRelatedServices,
   ServiceFAQ,
@@ -130,7 +134,7 @@ const webAppStackTools: TechStackItem[] = [
 
 export default function WebApplicationsPage() {
   return (
-    <main className="bg-[#08080C] min-h-screen">
+    <main className="bg-[#08080C] min-h-screen w-full overflow-x-clip">
       {/* 01 Global Header */}
       <Header />
 
@@ -144,9 +148,7 @@ export default function WebApplicationsPage() {
         primaryButtonHref={webApplicationsHero.primaryButtonHref}
         microcopy={webApplicationsHero.microcopy}
         visualImage={webAppHeroImg}
-        visualTagSubtitle="Custom Web Engineering"
         visualTagTitle="Portals · Dashboards · APIs"
-        visualBadgeText="Workflow-First"
       />
 
       {/* 02 Client Trust Marquee */}
@@ -165,31 +167,41 @@ export default function WebApplicationsPage() {
         direction="left"
       />
 
-      {/* 05 Application Types / Scope */}
+      {/* 04 Web Apps We've Built */}
+      <ServiceSelectedWork
+        id="web-app-work"
+        eyebrow="OUR WORK"
+        h2="Web Applications We've Built"
+        intro="Portals, internal tools and operational dashboards built around real business workflows."
+        cards={webApplicationsSelectedWork}
+        emptyStateCtaText="See All Case Studies"
+        emptyStateCtaHref="/case-studies"
+      />
+
+      {/* 05 Problems a Web App Solves */}
+      <ServiceUseCaseSection
+        id="web-app-use-cases"
+        eyebrow="PROBLEMS WE SOLVE"
+        h2="Problems a Custom Web Application Solves"
+        intro="These are the everyday problems that usually lead a business to build its own tool."
+        cards={webApplicationsUseCases}
+      />
+
+      {/* 06 Application Types / Scope */}
       <ServiceScopeSection
         id="web-app-scope"
         eyebrow="APPLICATION TYPES & SCOPE"
-        h2="Focused Web Applications Shaped Around Defined Business Needs"
-        intro="We build purposeful web applications that connect your team, clients, and operational systems—delivering reliable functionality without unnecessary architectural bloat."
+        h2="Types of Web Applications We Build"
+        intro="Portals, internal tools, workflow systems and dashboards."
         cards={webApplicationsScope}
-        scopeNote="Every application scope is shaped around your users' actual workflows, security constraints, and operational data—delivering immediate utility with room for future iteration."
-      />
-
-      {/* 06 Practical Web Application Use Cases */}
-      <ServiceUseCaseSection
-        id="web-app-use-cases"
-        eyebrow="PRACTICAL APPLICATION USE CASES"
-        h2="Where Custom Web Applications Deliver Real Operational Value"
-        intro="From replacing spreadsheet-driven operations to customer self-service workspaces and connected system integrations, here is how custom web applications support daily workflows."
-        cards={webApplicationsUseCases}
       />
 
       {/* 07 Control Panels & Operational Interfaces */}
       <ServiceContentPanels
         id="web-app-control-panels"
         eyebrow="CONTROL PANELS & OPERATIONAL INTERFACES"
-        h2="Give Your Team Clear Control Over Daily Operations"
-        intro="A useful control panel does more than display data. It gives the right people a clear view of activity, the ability to take appropriate actions and a reliable way to understand what needs attention."
+        h2="Admin Panels and Dashboards Your Team Can Run the Business From"
+        intro="A good admin panel does more than show data. It gives the right people a clear view of what's happening, lets them act on it and shows what needs attention."
         panels={webApplicationsControlPanels.map((panel) => ({
           title: panel.title,
           description: `${panel.context} ${panel.consideration}`,
@@ -198,24 +210,36 @@ export default function WebApplicationsPage() {
         imageAlt="Business web application control panel showing operational data, workflow status and management actions"
         direction="right"
         supportingLink={{
-          text: "Explore Our Web Design & Development Services",
-          destination: "/services/web-design",
+          text: "Discuss My Web App",
+          destination: "#final-cta",
         }}
-        supportingNote="We design operational interfaces around real tasks, appropriate permissions and the information each user needs."
+        supportingNote="We design admin screens around real tasks, the right permissions and the information each user needs."
+      />
+
+      {/* 07b How Much Does a Web Application Cost? */}
+      <ServiceInvestment
+        id="investment"
+        eyebrow="PRICING"
+        h2="How Much Does a Web Application Cost?"
+        intro="A focused internal tool or portal is scoped around a lean first version. Larger platforms are priced after a discovery phase based on user roles, screens, integrations and reporting."
+        cards={webApplicationsInvestmentFactors}
+        closingCopy="We confirm a fixed quote and timeline for the first useful version before development begins."
+        buttonText="Get a Fixed Quote"
+        buttonHref="#final-cta"
       />
 
       {/* 08 How We Work / Process */}
       <ServiceProcess
         id="web-app-process"
         eyebrow="OUR DELIVERY PROCESS"
-        h2="A Methodical, Workflow-First Approach to Application Development"
-        intro="From initial workflow mapping and scope definition to interface design, API integration, and user validation, our process focuses on delivering a reliable tool."
+        h2="How We Build Your Web Application"
+        intro="We start with how the work really happens, then design, build and test a tool that fits it."
         stages={webApplicationsProcess.map((p) => ({
           stageNumber: p.number,
           title: p.title,
           description: p.description,
         }))}
-        supportingParagraph="We validate user journeys, role permissions, API data flows, and edge-case handling before launch, ensuring your team has a dependable system."
+        supportingParagraph="We validate user journeys, role permissions, API data flows, and failure states in staging before launch."
       />
 
       {/* 09 Why Bixeltek */}
@@ -236,8 +260,8 @@ export default function WebApplicationsPage() {
       <ServiceRelatedServices
         id="related-services"
         eyebrow="RELATED SERVICES"
-        h2="Connected Digital Capabilities Across Web Engineering"
-        intro="Explore related website solutions depending on whether your primary objective is marketing communication, tailored frontends, or structured content publishing."
+        h2="Related Development Services"
+        intro="Explore related services across custom apps, business websites, headless CMS and workflow automation."
         cards={webApplicationsRelatedServices}
         gridCols={3}
       />
@@ -246,7 +270,7 @@ export default function WebApplicationsPage() {
       <ServiceFAQ
         id="faqs"
         eyebrow="FREQUENTLY ASKED QUESTIONS"
-        h2="Common Questions About Custom Web Application Development"
+        h2="Web Application Development FAQs"
         faqs={webApplicationsFaqs}
       />
 
@@ -257,7 +281,7 @@ export default function WebApplicationsPage() {
         h2={webApplicationsFinalCta.h2}
         intro={webApplicationsFinalCta.description}
         supportingCopy={webApplicationsFinalCta.supportingCopy}
-        sectionSubtitle="Application Stack & Engineering Standards"
+        sectionSubtitle="Application Stack and Standards"
         tools={webAppStackTools}
       />
 
