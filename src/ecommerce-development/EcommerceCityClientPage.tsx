@@ -11,7 +11,8 @@ import ScopeBlueprint from "./sections/ScopeBlueprint";
 import IndiaCheckoutSim from "./sections/IndiaCheckoutSim";
 import LocalCollections from "./sections/LocalCollections";
 import PersonaBoard from "@/country-page/sections/PersonaBoard";
-import ProcessPath from "./sections/ProcessPath";
+import ProcessTrack from "@/country-page/sections/ProcessTrack";
+import CountryStyles from "@/country-page/sections/CountryStyles";
 import MeasureDashboard from "./sections/MeasureDashboard";
 import WhyRoof from "./sections/WhyRoof";
 import ProofCaseStudy from "./sections/ProofCaseStudy";
@@ -37,6 +38,13 @@ interface EcommerceCityClientPageProps {
 export default function EcommerceCityClientPage({ data }: EcommerceCityClientPageProps) {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
   const handleBook = (_source: string) => setIsBookingOpen(true);
+  const isSaudi = data.slug.startsWith("saudi-arabia/");
+  const isCanada = data.slug.startsWith("canada/");
+  const sectionTheme = isSaudi
+    ? { "data-sa-green": "true" }
+    : isCanada
+      ? { "data-ca-red": "true" }
+      : {};
 
   // Everything a human must verify before publishing (see data `flags`).
   useEffect(() => {
@@ -49,12 +57,16 @@ export default function EcommerceCityClientPage({ data }: EcommerceCityClientPag
 
   return (
     <>
-      <main className="bg-white font-poppins antialiased">
-        <HeroStoreGlow data={data.hero} breadcrumb={data.seo.breadcrumb} onBook={handleBook} />
+      <CountryStyles />
+      <main className="bx-city-page bg-white font-poppins antialiased">
+        <div {...sectionTheme}>
+          <HeroStoreGlow data={data.hero} breadcrumb={data.seo.breadcrumb} onBook={handleBook} />
+        </div>
+                <AbandonmentStat data={data.underperform} onBook={handleBook} />
         {data.why && !("trustStats" in data.why) && data.why.pillars.length > 0 && (
           <ServiceWhyChooseUs
             id="why-us"
-            direction="left"
+            direction="right"
             defaultImage={whyEcomImg}
             data={{
               eyebrow: data.why.eyebrow,
@@ -68,15 +80,22 @@ export default function EcommerceCityClientPage({ data }: EcommerceCityClientPag
             }}
           />
         )}
-        <AbandonmentStat data={data.underperform} onBook={handleBook} />
-        {data.local && <LocalCollections data={data.local} />}
+        {data.local && (
+          <div {...sectionTheme}>
+            <LocalCollections data={data.local} isSaudi={isSaudi} isCanada={isCanada} />
+          </div>
+        )}
         {data.personas && data.personas.items.length > 0 && (
           <PersonaBoard data={data.personas} ctaHref="#plan-store" />
         )}
         <IndiaCheckoutSim data={data.india} />
         <ScopeBlueprint data={data.scope} onBook={handleBook} />
-        <ProcessPath data={data.process} onBook={handleBook} />
-        {data.measure && <MeasureDashboard data={data.measure} />}
+        <ProcessTrack data={data.process} />
+        {data.measure && (
+          <div {...sectionTheme}>
+            <MeasureDashboard data={data.measure} />
+          </div>
+        )}
         {data.why && "trustStats" in data.why && <WhyRoof data={data.why} />}
         <ClientPartners/>
         <ProofCaseStudy data={data.proof} />

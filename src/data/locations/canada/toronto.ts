@@ -228,7 +228,7 @@ export const torontoCityData: CityPageData = {
           "Shopify and WooCommerce stores that price in CAD, calculate HST by province, and handle Canada Post and cross-border shipping at checkout.",
         whatItShouldImprove: "Checkout completion and average order value",
         ctaLabel: "Ecommerce development",
-        href: "/services/ecommerce-development",
+        href: "/canada/toronto/ecommerce-development",
       },
       {
         id: "mobile-apps",
@@ -341,7 +341,7 @@ export const torontoCityData: CityPageData = {
           "Shopify and WooCommerce stores that price in CAD, calculate HST by province, and handle Canada Post and cross-border shipping at checkout.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Toronto",
-        href: "/services/ecommerce-development",
+        href: "/canada/toronto/ecommerce-development",
         ctaLabel: "Ecommerce development",
       },
       {

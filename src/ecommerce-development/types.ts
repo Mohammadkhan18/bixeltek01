@@ -2,7 +2,7 @@
 // Shared schema for every city × ecommerce page. Create a new city by copying
 // the data file and changing strings only; sections never need to be touched.
 
-import type { PersonasData } from "@/country-page/types";
+import type { PersonasData, ProcessData as CountryProcessData } from "@/country-page/types";
 
 export type IconName =
   | "message" | "store" | "gauge" | "layers" | "megaphone"
@@ -11,7 +11,7 @@ export type IconName =
   | "gem" | "shirt" | "utensils" | "boxes" | "rocket"
   | "car" | "cpu" | "factory" | "activity" | "ship" | "refresh-cw"
   | "file-text" | "message-square" | "messages-square" | "users" | "shopping-cart" | "monitor" | "shopping-bag"
-  | "image" | "code";
+  | "image" | "code" | "briefcase-business" | "languages" | "map-pin";
 
 /** Anything flagged placeholder renders normally but is listed in `flags`. */
 export interface Flagged { placeholder?: boolean }
@@ -70,8 +70,10 @@ export interface LocalData {
   areasIntro: string; areas: string[]; confirm: string;
 }
 
-export interface ProcessStep { n: string; title: string; text: string; icon?: IconName }
-export interface ProcessData { eyebrow: string; h2: string; intro?: string; steps: ProcessStep[]; cta: Cta }
+export interface ProcessStep { title: string; text: string; get: string }
+export interface ProcessData extends CountryProcessData {
+  cta?: Cta;
+}
 
 export interface MeasureData {
   eyebrow: string; h2: string; intro: string;

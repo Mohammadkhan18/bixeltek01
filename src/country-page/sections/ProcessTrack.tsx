@@ -96,7 +96,7 @@ export default function ProcessTrack({
   const theme = PROCESS_ACCENT[accent];
   return (
     <Section tone="tint" id="how-we-work">
-      <SectionHead eyebrow={data.eyebrow} title={data.h2} align="center" />
+      <SectionHead eyebrow={data.eyebrow} title={data.h2} intro={data.intro} align="center" />
 
       <ol className="relative mt-16 grid gap-6 lg:grid-cols-5 lg:gap-5">
         <span

@@ -92,7 +92,7 @@ function BlueprintGrid({
       <svg
         viewBox="0 0 600 420"
         preserveAspectRatio="none"
-        className="pointer-events-none absolute inset-0 z-0 hidden h-full w-full sm:block"
+        className="pointer-events-none absolute inset-0 z-0 hidden h-full w-full md:block"
         fill="none"
         aria-hidden
       >
@@ -144,7 +144,7 @@ function BlueprintGrid({
       </svg>
 
       {/* Non-overlapping 2x3 grid with dedicated center gutter for the lines */}
-      <div className="relative z-10 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-x-12 sm:gap-y-6">
+      <div className="relative z-10 grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-x-12 md:gap-y-6">
         {/* 1. Storefront */}
         <ZoneCard zoneIndex={0} active={active} onSelect={onSelect}>
           <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
@@ -365,7 +365,7 @@ export default function ScopeBlueprint({ data, onBook }: { data: ScopeData; onBo
         </ol>
 
         {/* Right: popped-up white blueprint panel matching left rail height */}
-        <Reveal className="flex h-full flex-col lg:sticky lg:top-28">
+        <Reveal className="hidden lg:flex h-full flex-col lg:sticky lg:top-28">
           <div className="relative flex flex-1 flex-col justify-between overflow-hidden rounded-[30px] border border-white/90 bg-white p-6 text-slate-900 shadow-[0_36px_95px_-25px_rgba(0,0,0,0.8),0_0_0_1px_rgba(255,255,255,0.3)] md:p-8">
             <div className="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/80 pb-4 font-poppins text-[10px] uppercase tracking-[0.18em]">
               <span className="flex items-center gap-2 font-semibold text-slate-800">

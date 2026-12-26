@@ -11,7 +11,7 @@ import {
   Plug, Search, Route, ShieldCheck, Wallet, Truck, Receipt, Bell, Gem, Shirt,
   Utensils, Boxes, Rocket, ArrowRight, Car, Cpu, Factory, Activity, Ship,
   RefreshCw, FileText, MessageSquare, Users, ShoppingCart, Monitor, ShoppingBag,
-  Image as ImageIcon, Code2,
+  Image as ImageIcon, Code2, BriefcaseBusiness, Languages, MapPin,
   type LucideIcon,
 } from "lucide-react";
 import type { IconName } from "../types";
@@ -34,6 +34,7 @@ const ICONS: Record<IconName, LucideIcon> = {
   users: Users, "shopping-cart": ShoppingCart,
   monitor: Monitor, "shopping-bag": ShoppingBag,
   image: ImageIcon, code: Code2,
+  "briefcase-business": BriefcaseBusiness, languages: Languages, "map-pin": MapPin,
 };
 export const Icon = ({ name, className }: { name: IconName | string; className?: string }) => {
   const I = ICONS[name as IconName] ?? Store;
@@ -118,19 +119,14 @@ export function Eyebrow({ children, dark }: { children: React.ReactNode; dark?: 
   );
 }
 
-/** Wraps `highlight` (if present in `text`) in the brand gradient. */
+/** Wraps `highlight` (if present in `text`) in the solid brand color. */
 export function Highlight({ text, highlight, dark }: { text: string; highlight?: string; dark?: boolean }) {
   if (!highlight || !text.includes(highlight)) return <>{text}</>;
   const i = text.indexOf(highlight);
   return (
     <>
       {text.slice(0, i)}
-      <span
-        className={cx(
-          "bg-clip-text text-transparent",
-          dark ? "bg-gradient-to-r from-[#C9B3FF] via-[#E9A8FF] to-bx-pink" : "bg-gradient-to-r from-bx-primary via-violet-500 to-fuchsia-500"
-        )}
-      >
+      <span className={dark ? "text-bx-pink" : "text-bx-primary"}>
         {highlight}
       </span>
       {text.slice(i + highlight.length)}

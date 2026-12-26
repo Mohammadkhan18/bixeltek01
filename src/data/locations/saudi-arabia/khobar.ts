@@ -317,7 +317,7 @@ export const khobarCityData: CityPageData = {
         whatItShouldImprove:
           "Offer visibility among relevant audiences and completion of the defined booking or shopping action.",
         ctaLabel: "Explore Meta Ads Management",
-        href: "/saudi-arabia/khobar/meta-ads",
+        href: "/saudi-arabia/al-khobar/meta-ads",
       },
       {
         id: "ecommerce-development",
@@ -332,7 +332,7 @@ export const khobarCityData: CityPageData = {
         whatItShouldImprove:
           "Product page clarity, checkout completion and clear separation between orders and general questions.",
         ctaLabel: "Explore Ecommerce Development",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/al-khobar/ecommerce-development",
       },
       {
         id: "business-automation",
@@ -398,7 +398,7 @@ export const khobarCityData: CityPageData = {
           "Bilingual online stores and retail checkouts built for fast mobile browsing, local payments and delivery clarity.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Al Khobar retail brands",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/al-khobar/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {
@@ -410,7 +410,7 @@ export const khobarCityData: CityPageData = {
           "Custom iOS and Android apps for loyalty, table or clinic bookings, delivery and customer engagement.",
         image: mobileAppImg,
         imageAlt: "Mobile app development for Al Khobar businesses",
-        href: "/saudi-arabia/khobar/mobile-app-development",
+        href: "/saudi-arabia/al-khobar/mobile-app-development",
         ctaLabel: "Explore Mobile Apps",
       },
       {
@@ -448,7 +448,7 @@ export const khobarCityData: CityPageData = {
           "Instagram and Facebook campaigns for hospitality, retail and clinics with creative testing and booking attribution.",
         image: metaAdsImg,
         imageAlt: "Meta Ads management for Al Khobar businesses",
-        href: "/saudi-arabia/khobar/meta-ads",
+        href: "/saudi-arabia/al-khobar/meta-ads",
         ctaLabel: "Explore Meta Ads",
       },
       {

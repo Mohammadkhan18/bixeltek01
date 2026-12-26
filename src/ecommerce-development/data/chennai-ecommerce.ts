@@ -231,40 +231,29 @@ export const chennaiEcommerce: EcommerceCityPage = {
       "A product-led website is only as useful as the information behind it. We first understand your product range and how buyers currently identify, evaluate and order from you.",
     steps: [
       {
-        n: "01",
-        title: "Review your existing product information",
-        text:
-          "We examine your current website, PDFs, spreadsheets, product codes, categories, specifications and supporting documents. We identify what is available and what needs to be organised.",
+        title: "Review your product information",
+        text: "We examine your current website, PDFs, spreadsheets, product codes, categories, specifications and supporting documents to see what is available and what needs to be organised.",
+        get: "A catalogue audit showing data gaps and attribute requirements.",
       },
       {
-        n: "02",
-        title: "Understand how buyers select products",
-        text:
-          "We map how customers search for products, what they compare and which details they need before contacting your sales team. This determines the catalogue structure and product attributes.",
+        title: "Map buyer selection and commerce model",
+        text: "We map how customers search and compare products, then establish whether you need a searchable catalogue, RFQ system, dealer portal, direct checkout or a combination on Shopify, WooCommerce or custom.",
+        get: "A written commerce model, platform choice and attribute structure.",
       },
       {
-        n: "03",
-        title: "Choose the right commerce model",
-        text:
-          "We establish whether your business needs a searchable catalogue, RFQ system, dealer portal, direct checkout or a combination. We then assess Shopify, WooCommerce or custom development.",
+        title: "Design discovery and enquiry journeys",
+        text: "We plan categories, search, filters, product details, documents and enquiry forms around real buyer tasks so you can review the key experience before development.",
+        get: "Approved category, product-page and RFQ/checkout layouts.",
       },
       {
-        n: "04",
-        title: "Design product discovery and enquiry journeys",
-        text:
-          "We plan categories, search, filters, product details, documents and enquiry forms around real buyer tasks. You review the key experience before development.",
+        title: "Develop, connect and test",
+        text: "We implement the storefront, catalogue, account features and approved integrations, then test product discovery, enquiry submission, pricing rules, order processing and edge cases.",
+        get: "A tested staging build with working search, RFQ and order flows.",
       },
       {
-        n: "05",
-        title: "Develop and connect the agreed systems",
-        text:
-          "We implement the storefront, catalogue, account features and approved integrations. We test product discovery, enquiry submission, pricing rules, order processing and relevant edge cases.",
-      },
-      {
-        n: "06",
         title: "Launch with a manageable catalogue",
-        text:
-          "We prepare the launch, hand over the agreed access and provide admin guidance so your team understands how to manage products, enquiries and orders.",
+        text: "We prepare the launch, hand over the agreed access and provide admin guidance so your team understands how to manage products, enquiries and orders.",
+        get: "Team handover and clear workflows for managing catalogue updates.",
       },
     ],
     cta: {
@@ -423,7 +412,7 @@ export const chennaiEcommerce: EcommerceCityPage = {
 
   faq: {
     eyebrow: "FREQUENTLY ASKED QUESTIONS",
-    h2: "Still Got Questions?",
+    h2: "Still Got Any Questions?",
     items: [
       {
         q: "Can you turn our existing PDF catalogue into an interactive website?",

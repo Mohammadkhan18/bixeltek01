@@ -33,11 +33,11 @@ import khobarMapImg from '@/assets/mobile-app/khobar-map-ui.jpg'
 
 const data: PageData = {
   meta: {
-    slug: '/saudi-arabia/khobar/mobile-app-development',
+    slug: '/saudi-arabia/al-khobar/mobile-app-development',
     title: 'Mobile App Development Company in Khobar | Bixeltek',
     description: 'Android and iOS apps for Khobar cafés, retailers, clinics and startups: ordering, booking, loyalty and Arabic screens, built remotely by Bixeltek.',
     primaryKeyword: 'mobile app development company in Khobar',
-    canonical: 'https://bixeltek.com/saudi-arabia/khobar/mobile-app-development',
+    canonical: 'https://bixeltek.com/saudi-arabia/al-khobar/mobile-app-development',
     secondaryKeywords: [
       'mobile app development Khobar',
       'app development company in Al Khobar',
@@ -93,7 +93,7 @@ const data: PageData = {
     },
     {
       label: 'Mobile App Development',
-      href: '/saudi-arabia/khobar/mobile-app-development',
+      href: '/saudi-arabia/al-khobar/mobile-app-development',
     },
   ],
 
