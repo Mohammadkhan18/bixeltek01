@@ -287,34 +287,29 @@ export const delhiEcommerce: EcommerceCityPage = {
       "You’ll always know what we’re building, what we need from you and what you need to approve. We work with you remotely from Hyderabad, on your hours, and schedule backwards from the wedding season, Diwali or whichever peak matters most to you.",
     steps: [
       {
-        n: "01",
         title: "We sit with your order book",
         text: "You show us how orders reach you now, which buyers are retail and which are trade, and which questions eat your day. We note your languages, delivery areas and your peak dates.",
+        get: "A clear map of retail vs trade orders, languages and delivery rules.",
       },
       {
-        n: "02",
-        title: "We agree the platform and the scope",
-        text: "You get our platform recommendation with reasons, a written scope, a timeline and an estimate. Extras are priced on their own line.",
+        title: "We agree the platform, scope and price tiers",
+        text: "Before design starts, you get our platform recommendation, a written scope and estimate, and we agree how products are grouped, who sees which price, and Hindi/English content ownership.",
+        get: "A written scope, platform recommendation and catalogue tier map.",
       },
       {
-        n: "03",
-        title: "We lay out the catalogue and the price tiers",
-        text: "Before design starts, we agree how products are named, grouped and filtered, who sees which price, and who writes and approves the Hindi and English content.",
-      },
-      {
-        n: "04",
         title: "We design, build and connect",
         text: "You approve product, cart and checkout screens on a phone. We then build the store and connect the agreed payment, courier, billing and messaging tools.",
+        get: "Approved mobile storefront screens and an integrated staging build.",
       },
       {
-        n: "05",
         title: "We run test orders, including the awkward ones",
         text: "With you, we place prepaid, failed, COD, cross-state and dealer-credit orders, check the GST invoices, and test a rush of visitors, so problems appear before your buyers find them.",
+        get: "Tested retail, dealer-credit and cross-state GST order flows.",
       },
       {
-        n: "06",
         title: "We launch, train your team and review",
         text: "After going live, we train your staff and share the first real numbers: where visitors drop off and what to fix first.",
+        get: "Staff training, live handover and an early funnel drop-off review.",
       },
     ],
     cta: { label: "Talk Through My Ecommerce Project", source: "del-ecom-process" },
@@ -423,7 +418,7 @@ export const delhiEcommerce: EcommerceCityPage = {
   /* ───────────── FAQ ───────────── */
   faq: {
     eyebrow: "ASK BEFORE YOU BUILD",
-    h2: "Still Got Questions?",
+    h2: "Still Got Any Questions?",
     items: [
       {
         q: "How do I choose a company for ecommerce website development in Delhi?",

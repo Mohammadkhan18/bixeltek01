@@ -289,34 +289,29 @@ export const hyderabadEcommerce: EcommerceCityPage = {
       "You’ll know what we’re building, what we need from you and what you’ll review before anything goes live.",
     steps: [
       {
-        n: "01",
         title: "We learn how you sell",
         text: "You show us how orders reach you today, your catalogue and where sales get stuck. We ask about languages, delivery areas and your festival peaks.",
+        get: "A clear summary of your order flow, catalogue gaps and launch priorities.",
       },
       {
-        n: "02",
         title: "We agree the scope and platform",
         text: "You receive a written scope, platform advice, a timeline and an estimate before development begins, with optional extras listed separately.",
+        get: "A written scope, platform recommendation and itemised estimate.",
       },
       {
-        n: "03",
         title: "We design the buying journey",
         text: "You review your product, cart and checkout screens on a phone and approve them before we build.",
+        get: "Clickable storefront, product and checkout screens to review.",
       },
       {
-        n: "04",
-        title: "We build and connect",
-        text: "We load your catalogue and connect the approved payment, shipping, accounting and messaging tools.",
+        title: "We build, connect and test",
+        text: "We load your catalogue, connect the approved payment, shipping, accounting and messaging tools, and test prepaid, failed and COD orders plus GST invoices and festival-week stock rules.",
+        get: "A tested staging store with live payments, shipping and invoice flows.",
       },
       {
-        n: "05",
-        title: "We test real orders and launch",
-        text: "With you, we test prepaid, failed and COD orders, GST invoices, order messages and festival-week stock rules, then launch.",
-      },
-      {
-        n: "06",
-        title: "We hand over and improve",
-        text: "We train your team, agree any support and use real store data to decide what to fix next.",
+        title: "We launch, hand over and improve",
+        text: "We go live, train your team, agree any support and use real store data to decide what to fix next.",
+        get: "Team handover, admin training and post-launch improvement priorities.",
       },
     ],
     cta: { label: "Talk Through My Ecommerce Project", source: "hyd-ecom-process" },
@@ -425,7 +420,7 @@ export const hyderabadEcommerce: EcommerceCityPage = {
   /* ───────────── FAQ ───────────── */
   faq: {
     eyebrow: "BUYER QUESTIONS",
-    h2: "Still Got Questions?",
+    h2: "Still Got Any Questions?",
     items: [
       {
         q: "How do I choose a company for ecommerce website development in Hyderabad?",

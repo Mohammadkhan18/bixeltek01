@@ -65,6 +65,7 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
   },
   riyadh: {
     "web-design": "/saudi-arabia/riyadh/web-design-services",
+    ecommerce: "/saudi-arabia/riyadh/ecommerce-development",
     "mobile-app": "/saudi-arabia/riyadh/mobile-app-development",
     "google-ads": "/saudi-arabia/riyadh/google-ads-management",
     "meta-ads": "/saudi-arabia/riyadh/meta-ads",
@@ -72,6 +73,7 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
   },
   dammam: {
     "web-design": "/saudi-arabia/eastern-province/web-design-services",
+    ecommerce: "/saudi-arabia/dammam/ecommerce-development",
     "mobile-app": "/saudi-arabia/dammam/mobile-app-development",
     "google-ads": "/saudi-arabia/eastern-province/google-ads-management",
     "meta-ads": "/saudi-arabia/dammam/meta-ads",
@@ -79,12 +81,14 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
   },
   "al-khobar": {
     "web-design": "/saudi-arabia/eastern-province/web-design-services",
-    "mobile-app": "/saudi-arabia/khobar/mobile-app-development",
+    ecommerce: "/saudi-arabia/al-khobar/ecommerce-development",
+    "mobile-app": "/saudi-arabia/al-khobar/mobile-app-development",
     "google-ads": "/saudi-arabia/eastern-province/google-ads-management",
-    "meta-ads": "/saudi-arabia/khobar/meta-ads",
+    "meta-ads": "/saudi-arabia/al-khobar/meta-ads",
     seo: "/saudi-arabia/eastern-province/seo-services",
   },
   jeddah: {
+    ecommerce: "/saudi-arabia/jeddah/ecommerce-development",
     "mobile-app": "/saudi-arabia/jeddah/mobile-app-development",
     "meta-ads": "/saudi-arabia/jeddah/meta-ads",
   },

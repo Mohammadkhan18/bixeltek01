@@ -179,7 +179,7 @@ export interface PersonasData {
   footnote?: { stat: string; text: string; source: SourceRef; close: string };
 }
 
-export interface ProcessData { eyebrow: string; h2: string; steps: { title: string; text: string; get: string }[] }
+export interface ProcessData { eyebrow: string; h2: string; intro?: string; steps: { title: string; text: string; get: string }[] }
 
 export interface StandardData { eyebrow: string; h2: string; intro?: string; points: { title: string; description: string }[] }
 

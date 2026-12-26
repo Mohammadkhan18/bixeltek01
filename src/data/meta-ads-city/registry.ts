@@ -53,7 +53,7 @@ export const META_ADS_CITY_ROUTES: MetaAdsCityRouteEntry[] = [
   },
   {
     country: "saudi-arabia",
-    city: "khobar",
+    city: "al-khobar",
     service: "meta-ads",
     data: khobarMetaAds,
   },

@@ -549,7 +549,7 @@ export const khobarMetaAds: MetaAdsCityPageData = {
       {
         title: "Mobile App Development",
         description: "Build Arabic- and English-ready mobile apps for Al Khobar and Eastern Province businesses.",
-        href: "/saudi-arabia/khobar/mobile-app-development",
+        href: "/saudi-arabia/al-khobar/mobile-app-development",
         verified: true,
       },
       {
@@ -561,7 +561,7 @@ export const khobarMetaAds: MetaAdsCityPageData = {
       {
         title: "Ecommerce Development",
         description: "Build fast, conversion-ready online stores with local payment gateways and mobile checkouts.",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/al-khobar/ecommerce-development",
         verified: true,
       },
       {

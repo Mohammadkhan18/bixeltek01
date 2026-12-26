@@ -59,7 +59,7 @@ export const CITY_SERVICE_ROUTES: CityServiceRouteEntry[] = [
   },
   {
     country: "saudi-arabia",
-    city: "khobar",
+    city: "al-khobar",
     service: "mobile-app-development",
     template: "consult-build",
     data: khobarMobileAppData,

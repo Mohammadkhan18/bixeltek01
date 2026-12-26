@@ -227,40 +227,29 @@ export const puneEcommerce: EcommerceCityPage = {
       "The first task is not choosing a theme or installing a platform. It is understanding how your products move from your business to the customer.",
     steps: [
       {
-        n: "01",
-        icon: "search",
         title: "Understand how you sell today",
         text: "We review your products, customer types, current ordering process, pricing structure and the tools your team already uses.",
+        get: "A clear breakdown of your current sales and order workflow.",
       },
       {
-        n: "02",
-        icon: "route",
-        title: "Map the gaps and requirements",
-        text: "We identify where enquiries, quotations, approvals, payments, stock updates or dispatch create unnecessary manual work.",
+        title: "Map gaps and choose the commerce approach",
+        text: "We identify where enquiries, quotations, approvals, payments or stock updates create manual work, and recommend Shopify, WooCommerce or custom development around those needs.",
+        get: "A written scope, platform recommendation and integration plan.",
       },
       {
-        n: "03",
-        icon: "layers",
-        title: "Choose the right commerce approach",
-        text: "We recommend Shopify, WooCommerce or custom development based on the features, flexibility and maintenance your business needs.",
-      },
-      {
-        n: "04",
-        icon: "store",
         title: "Design the buying and ordering experience",
-        text: "We organise product discovery, customer journeys, account access, pricing visibility and checkout or enquiry flows.",
+        text: "We organise product discovery, customer journeys, account access, pricing visibility and checkout or enquiry flows for review before build.",
+        get: "Approved storefront, dealer portal and checkout/RFQ flows.",
       },
       {
-        n: "05",
-        icon: "plug",
         title: "Develop and connect the workflows",
         text: "We build the storefront and implement the agreed integrations, business rules and administrative functionality.",
+        get: "A working staging store connected to your agreed systems.",
       },
       {
-        n: "06",
-        icon: "rocket",
         title: "Test, launch and improve",
         text: "We test important customer and operational journeys, prepare your team to manage the store and identify improvements after launch.",
+        get: "Verified test runs, team handover and post-launch priorities.",
       },
     ],
     cta: {
@@ -384,7 +373,7 @@ export const puneEcommerce: EcommerceCityPage = {
 
   faq: {
     eyebrow: "BUYER QUESTIONS",
-    h2: "Still Got Questions?",
+    h2: "Still Got Any Questions?",
     items: [
       {
         q: "Do you build B2B ecommerce websites for Pune manufacturers and distributors?",

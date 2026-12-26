@@ -23,7 +23,7 @@ export default function IndiaCheckoutSim({ data }: { data: IndiaData }) {
 
       {/* ───── 6 clean content cards ───── */}
       <Reveal className="mt-12">
-        <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-3 bx-noscroll sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3 lg:gap-6">
+        <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-3 bx-noscroll sm:mx-0 sm:grid md:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3 lg:gap-6">
           {data.items.map((it, i) => {
             const on = i === active;
             return (

@@ -228,7 +228,7 @@ export const vancouverCityData: CityPageData = {
           "Shopify and WooCommerce stores that sell across the border, with CAD and USD pricing, duties and shipping worked out at checkout.",
         whatItShouldImprove: "Cross-border checkout completion",
         ctaLabel: "Ecommerce development",
-        href: "/services/ecommerce-development",
+        href: "/canada/vancouver/ecommerce-development",
       },
       {
         id: "mobile-apps",
@@ -341,7 +341,7 @@ export const vancouverCityData: CityPageData = {
           "Shopify and WooCommerce stores that sell across the border, with CAD and USD pricing, duties and shipping worked out at checkout.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Vancouver",
-        href: "/services/ecommerce-development",
+        href: "/canada/vancouver/ecommerce-development",
         ctaLabel: "Ecommerce development",
       },
       {

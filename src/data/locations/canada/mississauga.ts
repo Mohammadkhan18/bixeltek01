@@ -228,7 +228,7 @@ export const mississaugaCityData: CityPageData = {
           "We set up your catalogue, checkout, shipping zones and sales tax settings for you to verify.",
         whatItShouldImprove: "Online checkout completion",
         ctaLabel: "Sell online",
-        href: "/services/ecommerce-development",
+        href: "/canada/mississauga/ecommerce-development",
       },
       {
         id: "apps",
@@ -341,7 +341,7 @@ export const mississaugaCityData: CityPageData = {
           "We set up your catalogue, checkout, shipping zones and sales tax settings for you to verify.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Mississauga",
-        href: "/services/ecommerce-development",
+        href: "/canada/mississauga/ecommerce-development",
         ctaLabel: "Sell online",
       },
       {

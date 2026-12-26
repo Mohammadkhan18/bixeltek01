@@ -5,6 +5,13 @@ import delhiEcommerce from "./delhi-ecommerce";
 import chennaiEcommerce from "./chennai-ecommerce";
 import puneEcommerce from "./pune-ecommerce";
 import mumbaiEcommerce from "./mumbai-ecommerce";
+import riyadhEcommerce from "./riyadh-ecommerce";
+import jeddahEcommerce from "./jeddah-ecommerce";
+import dammamEcommerce from "./dammam-ecommerce";
+import alKhobarEcommerce from "./alkhobar-ecommerce";
+import torontoEcommerce from "./toronto-ecommerce";
+import vancouverEcommerce from "./vancouver-ecommerce";
+import mississaugaEcommerce from "./mississauga-ecommerce";
 
 export interface EcommerceCityRouteEntry {
   country: string;
@@ -49,6 +56,48 @@ export const ECOMMERCE_CITY_ROUTES: EcommerceCityRouteEntry[] = [
     city: "mumbai",
     service: "ecommerce-development",
     data: mumbaiEcommerce,
+  },
+  {
+    country: "saudi-arabia",
+    city: "riyadh",
+    service: "ecommerce-development",
+    data: riyadhEcommerce,
+  },
+  {
+    country: "saudi-arabia",
+    city: "jeddah",
+    service: "ecommerce-development",
+    data: jeddahEcommerce,
+  },
+  {
+    country: "saudi-arabia",
+    city: "dammam",
+    service: "ecommerce-development",
+    data: dammamEcommerce,
+  },
+  {
+    country: "saudi-arabia",
+    city: "al-khobar",
+    service: "ecommerce-development",
+    data: alKhobarEcommerce,
+  },
+  {
+    country: "canada",
+    city: "toronto",
+    service: "ecommerce-development",
+    data: torontoEcommerce,
+  },
+  {
+    country: "canada",
+    city: "vancouver",
+    service: "ecommerce-development",
+    data: vancouverEcommerce,
+  },
+  {
+    country: "canada",
+    city: "mississauga",
+    service: "ecommerce-development",
+    data: mississaugaEcommerce,
   },
 ];
 

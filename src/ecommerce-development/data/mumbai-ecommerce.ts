@@ -289,40 +289,29 @@ export const mumbaiEcommerce: EcommerceCityPage = {
       "A premium-looking website is not enough if the customer still has unanswered questions. Our process begins with your products and buying decisions, then moves into design, development and testing.",
     steps: [
       {
-        n: "01",
         title: "Understand your products and buyers",
-        text:
-          "We review your catalogue, product categories, customer types, price points, purchase questions, customisation needs and current sales channels.",
+        text: "We review your catalogue, product categories, customer types, price points, purchase questions, customisation needs and current sales channels.",
+        get: "A clear brief covering buyer questions, customisation and sales channels.",
       },
       {
-        n: "02",
-        title: "Plan the information customers need",
-        text:
-          "We define the product details, photography, specifications, variants, policies and enquiry options required to make the buying experience clear.",
+        title: "Plan content, platform and scope",
+        text: "We define the product details, specifications, variants and enquiry options required, then compare Shopify, WooCommerce and custom development against your operating model.",
+        get: "A written scope, platform choice and product-information checklist.",
       },
       {
-        n: "03",
-        title: "Choose the right platform and scope",
-        text:
-          "We compare Shopify, WooCommerce and custom development against your catalogue, design requirements, integrations, operating model and long-term maintenance.",
-      },
-      {
-        n: "04",
         title: "Design the storefront and product journey",
-        text:
-          "We design the key shopping screens, collection pages, product details, enquiry paths and checkout experience for review before development.",
+        text: "We design the key shopping screens, collection pages, product details, enquiry paths and checkout experience for review before development.",
+        get: "Approved mobile and desktop shopping screens.",
       },
       {
-        n: "05",
         title: "Develop, integrate and test",
-        text:
-          "We implement the approved store, catalogue, payment and shipping workflows, then test product variants, enquiries, orders, payments and mobile behaviour.",
+        text: "We implement the approved store, catalogue, payment and shipping workflows, then test product variants, enquiries, orders, payments and mobile behaviour.",
+        get: "A tested staging store with live checkout and shipping flows.",
       },
       {
-        n: "06",
         title: "Launch and improve",
-        text:
-          "We prepare the store for launch, hand over the agreed administration process and identify future improvements using actual customer behaviour and store data.",
+        text: "We prepare the store for launch, hand over the agreed administration process and identify future improvements using actual customer behaviour and store data.",
+        get: "Store handover, admin training and post-launch improvement priorities.",
       },
     ],
     cta: {
@@ -484,7 +473,7 @@ export const mumbaiEcommerce: EcommerceCityPage = {
   /* ───────────── FAQ ───────────── */
   faq: {
     eyebrow: "BUYER QUESTIONS",
-    h2: "Still Got Questions?",
+    h2: "Still Got Any Questions?",
     items: [
       {
         q: "How do I choose an ecommerce website development company in Mumbai?",

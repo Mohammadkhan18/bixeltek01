@@ -299,34 +299,29 @@ export const bangaloreEcommerce: EcommerceCityPage = {
       "We plan backwards from your peak, whether that is Dasara, Diwali or a product launch, so the store is tested and live before it matters. We work remotely from Hyderabad, in your time zone, and you see designs and test builds as they happen.",
     steps: [
       {
-        n: "01",
         title: "Order audit",
         text: "You walk us through the last few weeks of orders: where they arrived, what got stuck, which questions you answered again and again. We note your languages, delivery areas and peak dates.",
+        get: "A written summary of order bottlenecks, languages and peak dates.",
       },
       {
-        n: "02",
-        title: "Platform decision",
-        text: "You get a written scope, our platform recommendation with the reasons, a timeline counted back from your peak, and an estimate. Anything optional is priced separately.",
+        title: "Platform and catalogue plan",
+        text: "Before any design, you get a written scope, our platform recommendation with reasons, a timeline counted back from your peak, and an agreed Kannada/English catalogue structure.",
+        get: "A platform recommendation, catalogue map and itemised quote.",
       },
       {
-        n: "03",
-        title: "Catalogue and language map",
-        text: "Before any design, we agree how products are named, grouped and filtered, and who writes and approves the Kannada and English text.",
-      },
-      {
-        n: "04",
         title: "Design, build and connect",
         text: "You approve the product, cart and checkout screens on a phone. We then build the store and connect the approved payment, courier, accounting and messaging tools.",
+        get: "Approved mobile screens and a working staging store.",
       },
       {
-        n: "05",
         title: "Dress rehearsal",
         text: "Together we run prepaid, failed, COD and GST-invoice orders, then trigger low stock and a spike in visitors, so any surprises show up before your customers do.",
+        get: "Verified checkout, GST invoice and peak-load test results.",
       },
       {
-        n: "06",
         title: "Launch and first review",
         text: "We go live, train your team and give you the first set of real numbers: where buyers drop off, which pages they leave from and what to fix first.",
+        get: "Live store handover, team training and a post-launch review.",
       },
     ],
     cta: { label: "Talk Through My Ecommerce Project", source: "blr-ecom-process" },
@@ -435,7 +430,7 @@ export const bangaloreEcommerce: EcommerceCityPage = {
   /* ───────────── FAQ ───────────── */
   faq: {
     eyebrow: "BEFORE YOU DECIDE",
-    h2: "Still Got Questions?",
+    h2: "Still Got Any Questions?",
     items: [
       {
         q: "How do I choose a company for ecommerce website development in Bangalore?",

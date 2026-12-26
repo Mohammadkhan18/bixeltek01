@@ -61,8 +61,58 @@ const CARD_THEMES = [
   },
 ];
 
-export default function LocalCollections({ data }: { data: LocalData }) {
+const SAUDI_CARD_THEMES = [
+  {
+    iconBg: "bg-emerald-50 border-emerald-200 text-emerald-700",
+    badgeBg: "bg-emerald-50 text-emerald-800 border-emerald-200",
+    glowGradient: "from-emerald-500/10 via-teal-500/5 to-transparent",
+    topAccent: "from-transparent via-emerald-600/40 to-transparent",
+    borderColor: "border-emerald-100 hover:border-emerald-300",
+  },
+  {
+    iconBg: "bg-teal-50 border-teal-200 text-teal-700",
+    badgeBg: "bg-teal-50 text-teal-800 border-teal-200",
+    glowGradient: "from-teal-500/10 via-emerald-500/5 to-transparent",
+    topAccent: "from-transparent via-teal-600/40 to-transparent",
+    borderColor: "border-teal-100 hover:border-teal-300",
+  },
+  {
+    iconBg: "bg-green-50 border-green-200 text-green-700",
+    badgeBg: "bg-green-50 text-green-800 border-green-200",
+    glowGradient: "from-green-500/10 via-emerald-500/5 to-transparent",
+    topAccent: "from-transparent via-green-600/40 to-transparent",
+    borderColor: "border-green-100 hover:border-green-300",
+  },
+];
+
+const CA_CARD_THEMES = [
+  {
+    iconBg: "bg-red-50 border-red-200 text-red-700",
+    badgeBg: "bg-red-50 text-red-800 border-red-200",
+    glowGradient: "from-red-500/10 via-rose-500/5 to-transparent",
+    topAccent: "from-transparent via-red-600/40 to-transparent",
+    borderColor: "border-red-100 hover:border-red-300",
+  },
+  {
+    iconBg: "bg-rose-50 border-rose-200 text-rose-700",
+    badgeBg: "bg-rose-50 text-rose-800 border-rose-200",
+    glowGradient: "from-rose-500/10 via-red-500/5 to-transparent",
+    topAccent: "from-transparent via-rose-600/40 to-transparent",
+    borderColor: "border-rose-100 hover:border-rose-300",
+  },
+];
+
+export default function LocalCollections({
+  data,
+  isSaudi = false,
+  isCanada = false,
+}: {
+  data: LocalData;
+  isSaudi?: boolean;
+  isCanada?: boolean;
+}) {
   const n = data.areas.length;
+  const themes = isSaudi ? SAUDI_CARD_THEMES : isCanada ? CA_CARD_THEMES : CARD_THEMES;
 
   return (
     <Section tone="light">
@@ -76,7 +126,7 @@ export default function LocalCollections({ data }: { data: LocalData }) {
 
       <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
         {data.categories.map((c, i) => {
-          const theme = CARD_THEMES[i % CARD_THEMES.length];
+          const theme = themes[i % themes.length];
           return (
             <motion.article
               key={c.title}
