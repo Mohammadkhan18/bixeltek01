@@ -18,6 +18,8 @@ import WhyRoof from "./sections/WhyRoof";
 import ProofCaseStudy from "./sections/ProofCaseStudy";
 import GrowthAuditModal from "@/components/Home2/GrowthAuditModal";
 import { ServiceFAQ, ServiceFinalCTA, ServiceWhyChooseUs } from "@/components/services/common";
+import ServiceRelatedServices from "@/components/services/common/ServiceRelatedServices";
+import { getCityServiceHref } from "@/components/locations/CityServicesMarquee";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 import ClientPartners from "@/country-page/sections/ClientPartners";
 import whyEcomImg from "@/assets/bixeltek-team.jpeg";
@@ -45,6 +47,45 @@ export default function EcommerceCityClientPage({ data }: EcommerceCityClientPag
     : isCanada
       ? { "data-ca-red": "true" }
       : {};
+  const citySlug = data.slug.split("/")[1] || data.city.toLowerCase().replace(/\s+/g, "-");
+  const relatedServices = [
+    {
+      title: "Web Development",
+      description: `Custom, fast-loading websites and brand experiences engineered for ${data.city} businesses.`,
+      linkText: "Explore Web Development",
+      destination: getCityServiceHref(citySlug, "web-design"),
+    },
+    {
+      title: "Google Ads",
+      description: `High-intent search and shopping campaigns built to capture buyers in ${data.city} without wasted spend.`,
+      linkText: "Explore Google Ads",
+      destination: getCityServiceHref(citySlug, "google-ads"),
+    },
+    {
+      title: "Meta Ads",
+      description: `Targeted Facebook and Instagram acquisition funnels that bring repeat product demand in ${data.city}.`,
+      linkText: "Explore Meta Ads",
+      destination: getCityServiceHref(citySlug, "meta-ads"),
+    },
+    {
+      title: "SEO Services",
+      description: `Technical, collection and product SEO so ${data.city} shoppers find your store organically.`,
+      linkText: "Explore SEO Services",
+      destination: getCityServiceHref(citySlug, "seo"),
+    },
+    {
+      title: "Mobile App Development",
+      description: `iOS and Android shopping apps connected to your catalogue, loyalty and order workflows.`,
+      linkText: "Explore Mobile Development",
+      destination: getCityServiceHref(citySlug, "mobile-app"),
+    },
+    {
+      title: "CRO & Analytics",
+      description: `Funnel tracking, heatmaps and checkout experiments that turn more visits into completed orders.`,
+      linkText: "Explore CRO & Analytics",
+      destination: getCityServiceHref(citySlug, "cro"),
+    },
+  ];
 
   // Everything a human must verify before publishing (see data `flags`).
   useEffect(() => {
@@ -99,6 +140,14 @@ export default function EcommerceCityClientPage({ data }: EcommerceCityClientPag
         {data.why && "trustStats" in data.why && <WhyRoof data={data.why} />}
         <ClientPartners/>
         <ProofCaseStudy data={data.proof} />
+        <ServiceRelatedServices
+          id="related-services"
+          eyebrow="CONNECTED GROWTH SERVICES"
+          h2={`Complete Digital Growth for ${data.city} Brands`}
+          intro="Pair your ecommerce store with acquisition, retention and conversion systems built to work together."
+          cards={relatedServices}
+          lgGridCols={3}
+        />
         <ServiceFAQ
           id="faqs"
           eyebrow={data.faq.eyebrow}

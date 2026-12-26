@@ -396,7 +396,7 @@ export const dammamCityData: CityPageData = {
           "Dedicated online ordering and ecommerce checkout for standard industrial parts, consumables and repeat B2B orders.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Dammam suppliers",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/dammam/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {
