@@ -250,7 +250,7 @@ export const riyadhCityData: CityPageData = {
           "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
         whatItShouldImprove: "Checkout completion and order tracking",
         ctaLabel: "Ecommerce development",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/riyadh/ecommerce-development",
       },
       {
         id: "mobile-apps",
@@ -363,7 +363,7 @@ export const riyadhCityData: CityPageData = {
           "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Riyadh",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/riyadh/ecommerce-development",
         ctaLabel: "Ecommerce development",
       },
       {

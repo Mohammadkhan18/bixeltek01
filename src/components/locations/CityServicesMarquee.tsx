@@ -94,6 +94,7 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
   },
   toronto: {
     "web-design": "/toronto/web-design",
+    ecommerce: "/canada/toronto/ecommerce-development",
     "mobile-app": "/canada/toronto/mobile-app-development",
     "google-ads": "/toronto/google-ads-management",
     "meta-ads": "/canada/toronto/meta-ads",
@@ -101,6 +102,7 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
   },
   mississauga: {
     "web-design": "/mississauga/web-design",
+    ecommerce: "/canada/mississauga/ecommerce-development",
     "mobile-app": "/canada/mississauga/mobile-app-development",
     "google-ads": "/mississauga/google-ads",
     "meta-ads": "/canada/mississauga/meta-ads",
@@ -108,6 +110,7 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
   },
   vancouver: {
     "web-design": "/vancouver/web-design-services",
+    ecommerce: "/canada/vancouver/ecommerce-development",
     "mobile-app": "/canada/vancouver/mobile-app-development",
     "google-ads": "/vancouver/google-ads",
     "meta-ads": "/canada/vancouver/meta-ads",
@@ -148,11 +151,15 @@ function normalizeServiceKey(cardId: string): ServiceKey | null {
   return null;
 }
 
+export function getCityServiceHref(citySlug: string, key: ServiceKey): string {
+  const cityOverrides = CITY_SERVICE_HREFS[citySlug.toLowerCase()];
+  return cityOverrides?.[key] ?? PILLAR_HREFS[key];
+}
+
 function resolveCityServiceHref(citySlug: string, cardId: string, fallbackHref: string): string {
   const key = normalizeServiceKey(cardId);
   if (!key) return fallbackHref;
-  const cityOverrides = CITY_SERVICE_HREFS[citySlug.toLowerCase()];
-  return cityOverrides?.[key] ?? PILLAR_HREFS[key];
+  return getCityServiceHref(citySlug, key);
 }
 
 interface CityServicesMarqueeProps {
