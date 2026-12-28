@@ -51,14 +51,14 @@ export const jeddahCityData: CityPageData = {
     body: "Bixeltek is a Google Partner team of web developers, app developers and ad specialists serving businesses in Jeddah. We build your site or app in Arabic and English, bring in qualified traffic through Google Ads, Snapchat, Meta Ads and SEO, then track and follow up every call, form and WhatsApp message. One team, one plan, no hand-offs between vendors.",
     slides: [
       {
-        eyebrow: "BIXELTEK | OIL & GAS · JEDDAH",
-        h1: "Bilingual Digital Systems for Energy & Industrial Firms in Jeddah",
+        eyebrow: "BIXELTEK | MANUFACTURING & FACTORIES · JEDDAH",
+        h1: "Bilingual Digital Systems for Factories & Manufacturers in Jeddah",
         body: "Build credibility with Jeddah procurement teams through fast Arabic-English websites, targeted Google Ads and SEO, and automated tracking across every call, form, and WhatsApp enquiry.",
       },
       {
-        eyebrow: "BIXELTEK | STEEL INDUSTRY · JEDDAH",
-        h1: "Capture Steel, Manufacturing & Trade Enquiries in Jeddah",
-        body: "Organise your product lines and capabilities for Jeddah B2B buyers, attract high-intent search traffic, and route every quotation request into one tracked pipeline.",
+        eyebrow: "BIXELTEK | DENTAL CLINICS · JEDDAH",
+        h1: "Bring More Dental Patients to Your Clinic in Jeddah",
+        body: "Turn local searches and social discovery in Jeddah into booked appointments with bilingual treatment pages, Google and Snapchat Ads, and automated WhatsApp follow-up.",
       },
       {
         eyebrow: "BIXELTEK | CONSTRUCTION · JEDDAH",
@@ -66,9 +66,14 @@ export const jeddahCityData: CityPageData = {
         body: "Showcase your Jeddah contracting and architectural work in Arabic and English, capture active buyer demand across Google and social channels, and automate lead follow-up.",
       },
       {
-        eyebrow: "BIXELTEK | LOGISTICS · JEDDAH",
-        h1: "Scale Red Sea Freight, Warehousing & Fleet Leads in Jeddah",
-        body: "Connect Jeddah Islamic Port logistics and regional distribution services with buyers searching online—combining bilingual web design, paid ads, and instant WhatsApp routing.",
+        eyebrow: "BIXELTEK | PHARMA & HEALTHCARE · JEDDAH",
+        h1: "Scale Pharma & Medical Distribution Enquiries in Jeddah",
+        body: "Connect Jeddah pharmaceutical suppliers and healthcare brands with clinics and buyers searching online—combining bilingual product portals, paid ads, and instant CRM routing.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · JEDDAH",
+        h1: "Capture Steel, Manufacturing & Trade Enquiries in Jeddah",
+        body: "Organise your product lines and capabilities for Jeddah B2B buyers, attract high-intent search traffic, and route every quotation request into one tracked pipeline.",
       },
     ],
     primaryCta: {

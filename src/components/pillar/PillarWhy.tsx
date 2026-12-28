@@ -10,6 +10,7 @@ export interface PillarWhyProps {
   h2?: string;
   intro?: string;
   points: { title: string; description: string }[];
+  singleLineHeading?: boolean;
 }
 
 /** 
@@ -35,6 +36,7 @@ export default function PillarWhy({
   h2 = "What You Get From Working With Us",
   intro,
   points,
+  singleLineHeading = false,
 }: PillarWhyProps) {
   return (
     <section
@@ -60,13 +62,17 @@ export default function PillarWhy({
       <div className="relative z-10 mx-auto w-full px-4 sm:px-6 lg:max-w-[90%] lg:px-8">
         
         {/* Section Header */}
-        <div className="max-w-5xl">
+        <div className={singleLineHeading ? "max-w-none" : "max-w-5xl"}>
           <Eyebrow dark>{eyebrow}</Eyebrow>
-          <h2 className="mt-5 text-3xl font-bold leading-[1.15] tracking-tight font-inter md:text-4xl lg:text-5xl text-white">
+          <h2
+            className={`mt-5 text-3xl font-bold leading-[1.15] tracking-tight font-inter md:text-4xl lg:text-[42px] xl:text-5xl text-white ${
+              singleLineHeading ? "xl:whitespace-nowrap" : ""
+            }`}
+          >
             {h2}
           </h2>
           {intro && (
-            <p className="mt-5 text-base leading-relaxed text-neutral-400 font-poppins md:text-lg">
+            <p className="mt-5 max-w-4xl text-base leading-relaxed text-neutral-400 font-poppins md:text-lg">
               {intro}
             </p>
           )}

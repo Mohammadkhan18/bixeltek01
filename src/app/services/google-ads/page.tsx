@@ -41,7 +41,7 @@ import TechnologiesSection, {
 } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 import heroImg from '@/assets/google-ads-hero.png'
-import overviewImg from "@/assets/google-ads-overview.jpg";
+import overviewImg from "@/assets/seo-overview.png";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-google-ads.png";
 
 import { Header } from "@/components/navbar/Header";

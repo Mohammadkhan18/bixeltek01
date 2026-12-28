@@ -27,6 +27,7 @@ export interface ServiceUseCaseSectionProps {
   badgeLabel?: string;
   examplesTitle?: string;
   cards: ServiceUseCaseCardItem[];
+  centerHeader?: boolean;
 }
 
 const DEFAULT_ICONS: LucideIcon[] = [
@@ -113,6 +114,7 @@ export default function ServiceUseCaseSection({
   badgeLabel = "Context",
   examplesTitle = "Common Applications",
   cards,
+  centerHeader = false,
 }: ServiceUseCaseSectionProps) {
   return (
     <section
@@ -133,7 +135,7 @@ export default function ServiceUseCaseSection({
 
       <div className="relative w-full lg:max-w-[90%] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-4xl mb-16">
+        <div className={`max-w-4xl mb-16 ${centerHeader ? "mx-auto text-center" : ""}`}>
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-50 border border-violet-200 text-violet-700 text-xs font-poppins font-semibold uppercase tracking-wider mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-violet-600" />
             <span>{eyebrow}</span>

@@ -34,6 +34,7 @@ export interface ServiceConversionJourneyProps {
   ctaText?: string;
   onCtaClick?: () => void;
   ctaHref?: string;
+  centerHeader?: boolean;
 }
 
 const panelIcons = [
@@ -49,6 +50,7 @@ export default function ServiceConversionJourney({
   ctaText,
   onCtaClick,
   ctaHref,
+  centerHeader = false,
 }: ServiceConversionJourneyProps) {
   return (
     <section
@@ -57,7 +59,7 @@ export default function ServiceConversionJourney({
     >
       <div className="w-full lg:max-w-[90%] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header & Intro */}
-        <div className="max-w-3xl mb-16">
+        <div className={`${centerHeader ? "max-w-4xl mx-auto text-center" : "max-w-3xl"} mb-16`}>
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-poppins font-semibold uppercase tracking-wider mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
             <span>{data.eyebrow}</span>

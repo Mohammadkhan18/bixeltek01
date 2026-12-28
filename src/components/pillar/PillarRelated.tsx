@@ -8,6 +8,7 @@ export interface PillarRelatedProps {
   eyebrow?: string;
   h2?: string;
   items: { title: string; description: string; href: string; ctaText: string }[];
+  centerHeader?: boolean;
 }
 
 /** Full-width rows instead of cards. Each row turns black on hover. */
@@ -16,13 +17,18 @@ export default function PillarRelated({
   eyebrow = "WHAT COMES NEXT",
   h2 = "Where This Connects to the Rest of Your Growth",
   items,
+  centerHeader = false,
 }: PillarRelatedProps) {
   return (
     <section id={id} className="scroll-mt-32 bg-white py-24 md:py-32">
       <div className="mx-auto w-full px-4 sm:px-6 lg:max-w-[90%] lg:px-8">
-        <div className="max-w-3xl">
+        <div className={centerHeader ? "max-w-6xl mx-auto text-center" : "max-w-3xl"}>
           <Eyebrow>{eyebrow}</Eyebrow>
-          <h2 className="mt-5 text-3xl font-bold leading-[1.15] tracking-tight text-[#08080C] font-inter md:text-4xl lg:text-5xl">
+          <h2
+            className={`mt-5 text-3xl font-bold leading-[1.15] tracking-tight text-[#08080C] font-inter md:text-4xl lg:text-5xl ${
+              centerHeader ? "lg:whitespace-nowrap" : ""
+            }`}
+          >
             {h2}
           </h2>
         </div>

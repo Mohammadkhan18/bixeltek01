@@ -19,7 +19,6 @@ import {
   ServiceHero,
   ServiceOverviewSection,
   ServiceProblemSection,
-  ServiceScopeSection,
   ServiceSelectedWork,
   ServiceInvestment,
   ServiceProcess,
@@ -31,6 +30,7 @@ import {
 } from "@/components/services/common";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
+import ChooseYourBuildSection from "@/components/services/web-design/ChooseYourBuildSection";
 import { Gauge, Search, Layers, BarChart3, CalendarCheck } from "lucide-react";
 
 import heroImg from "@/assets/web-app-hero.jpg";
@@ -128,7 +128,7 @@ export default function CustomCodedWebsitesPage() {
       />
 
       {/* 4. Custom, hybrid or headless */}
-      <ServiceScopeSection
+      <ChooseYourBuildSection
         id="choose-your-build"
         eyebrow={customCodedArchitectures.eyebrow}
         h2={customCodedArchitectures.h2}

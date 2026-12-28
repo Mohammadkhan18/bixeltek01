@@ -22,6 +22,7 @@ export interface PillarEngagementProps {
   intro?: string;
   models: PillarEngagementModel[];
   onModelCtaClick?: (model: PillarEngagementModel) => void;
+  centerHeader?: boolean;
 }
 
 export default function PillarEngagement({
@@ -31,12 +32,13 @@ export default function PillarEngagement({
   intro,
   models,
   onModelCtaClick,
+  centerHeader = false,
 }: PillarEngagementProps) {
   const { openContactModal } = usePillarModal();
   return (
     <section id={id} className="scroll-mt-32 border-t border-gray-200 bg-[#F6F7FA] py-24 md:py-32">
       <div className="mx-auto w-full px-4 sm:px-6 lg:max-w-[90%] lg:px-8">
-        <div className="max-w-3xl">
+        <div className={`max-w-3xl ${centerHeader ? "mx-auto text-center" : ""}`}>
           <Eyebrow>{eyebrow}</Eyebrow>
           <h2 className="mt-5 text-3xl font-bold leading-[1.15] tracking-tight text-[#08080C] font-inter md:text-4xl lg:text-5xl">
             {h2}

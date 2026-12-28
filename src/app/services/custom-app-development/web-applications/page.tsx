@@ -29,7 +29,6 @@ import {
   ServiceOverviewSection,
   ServiceSuitabilitySection,
   ServiceScopeSection,
-  ServiceUseCaseSection,
   ServiceContentPanels,
   ServiceProcess,
   ServiceInvestment,
@@ -40,6 +39,7 @@ import {
 } from "@/components/services/common";
 
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import { PillarCapabilities, PillarModalProvider } from "@/components/pillar";
 
 // Global Layout & Trust Components
 import { Header } from "@/components/navbar/Header";
@@ -179,13 +179,30 @@ export default function WebApplicationsPage() {
       />
 
       {/* 05 Problems a Web App Solves */}
-      <ServiceUseCaseSection
-        id="web-app-use-cases"
-        eyebrow="PROBLEMS WE SOLVE"
-        h2="Problems a Custom Web Application Solves"
-        intro="These are the everyday problems that usually lead a business to build its own tool."
-        cards={webApplicationsUseCases}
-      />
+      <PillarModalProvider>
+        <PillarCapabilities
+          id="web-app-use-cases"
+          eyebrow="PROBLEMS WE SOLVE"
+          h2="Problems a Custom Web Application Solves"
+          intro="These are the everyday problems that usually lead a business to build its own tool."
+          capabilities={webApplicationsUseCases.map((card, idx) => ({
+            number: String(idx + 1).padStart(2, "0"),
+            label: [
+              "Spreadsheets",
+              "Client Updates",
+              "Approvals",
+              "Data Silos",
+              "Reporting",
+              "MVP & SaaS",
+            ][idx] ?? "Workflow",
+            title: card.title,
+            description: card.description,
+            items: [],
+            ctaText: "Discuss Your Web App",
+            ctaHref: "#final-cta",
+          }))}
+        />
+      </PillarModalProvider>
 
       {/* 06 Application Types / Scope */}
       <ServiceScopeSection

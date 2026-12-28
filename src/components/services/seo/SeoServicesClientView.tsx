@@ -204,6 +204,7 @@ export default function SeoServicesClientView({
             title: uc.title,
             description: `${uc.situation} ${uc.approach}`,
           }))}
+          centerHeader
         />
 
         {/* 10 Conversion Journey */}
@@ -221,6 +222,7 @@ export default function SeoServicesClientView({
           intro={monthlyDeliverablesData.intro}
           cards={monthlyDeliverablesData.cards}
           supportingNote={monthlyDeliverablesData.supportingNote}
+          centerHeader
         />
 
         {/* 10C SEO Results From Client Work */}
@@ -250,6 +252,7 @@ export default function SeoServicesClientView({
         <ServiceStartingSituations
           id="starting-situations"
           data={startingSituationsData}
+          centerHeader
         />
 
         {/* 12B SEO Pricing */}

@@ -51,14 +51,14 @@ export const khobarCityData: CityPageData = {
     body: "If you’re looking for a digital marketing agency in Al Khobar, consider what a visitor needs before contacting you. A family planning a gathering asks about space and availability; a customer comparing a clinic asks about the service and how to book. We can build the pages, search campaigns and enquiry paths that answer those questions and help your team respond.",
     slides: [
       {
-        eyebrow: "BIXELTEK | OIL & GAS · AL KHOBAR",
-        h1: "B2B Websites & Lead Systems for Oil & Gas Firms in Al Khobar",
-        body: "Help energy-sector buyers and corporate partners in Al Khobar evaluate your capabilities quickly, request technical proposals in Arabic or English, and reach the right specialist without delay.",
+        eyebrow: "BIXELTEK | MANUFACTURING & FACTORIES · AL KHOBAR",
+        h1: "B2B Websites & Lead Systems for Manufacturing Firms in Al Khobar",
+        body: "Help industrial buyers and corporate partners in Al Khobar evaluate your factory capabilities quickly, request technical proposals in Arabic or English, and reach the right specialist without delay.",
       },
       {
-        eyebrow: "BIXELTEK | STEEL INDUSTRY · AL KHOBAR",
-        h1: "Generate Qualified Steel & Industrial Enquiries in Al Khobar",
-        body: "Turn technical product searches into structured quotation requests with clear bilingual spec pages, targeted search campaigns, and automated enquiry routing for your Al Khobar team.",
+        eyebrow: "BIXELTEK | DENTAL CLINICS · AL KHOBAR",
+        h1: "Turn Local Searches into Booked Dental Visits in Al Khobar",
+        body: "Give patients in Al Khobar clear answers on treatments, specialists, and availability through mobile-first bilingual pages, local SEO, and automated WhatsApp booking follow-up.",
       },
       {
         eyebrow: "BIXELTEK | CONSTRUCTION · AL KHOBAR",
@@ -66,9 +66,14 @@ export const khobarCityData: CityPageData = {
         body: "Make your next step clear for Al Khobar property owners and commercial developers—from Google search discovery and project portfolios to fast consultation booking.",
       },
       {
-        eyebrow: "BIXELTEK | LOGISTICS · AL KHOBAR",
-        h1: "Grow Cross-Border, Freight & Service Demand in Al Khobar",
-        body: "Connect Al Khobar logistics, retail, and commercial service buyers with mobile-first landing pages, local SEO, and automated WhatsApp follow-up so every enquiry gets a fast reply.",
+        eyebrow: "BIXELTEK | PHARMA & HEALTHCARE · AL KHOBAR",
+        h1: "Grow Pharma & Medical Supply Enquiries Across Al Khobar",
+        body: "Connect Al Khobar pharmaceutical brands and medical suppliers with clinics and procurement buyers through clear service pages, targeted ads, and instant CRM lead routing.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · AL KHOBAR",
+        h1: "Generate Qualified Steel & Industrial Enquiries in Al Khobar",
+        body: "Turn technical product searches into structured quotation requests with clear bilingual spec pages, targeted search campaigns, and automated enquiry routing for your Al Khobar team.",
       },
     ],
     primaryCta: {

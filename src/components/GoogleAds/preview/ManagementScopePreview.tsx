@@ -18,6 +18,7 @@ export default function ManagementScopePreview() {
       scopeNote={managementScopePreviewData.scopeNote}
       ctaText="Schedule One On One Consultation"
       onCtaClick={openBooking}
+      titleClassName="lg:text-[40px] xl:text-[44px] xl:whitespace-nowrap"
     />
   );
 }

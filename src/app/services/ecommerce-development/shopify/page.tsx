@@ -47,6 +47,7 @@ import {
 } from "@/components/services/common";
 
 import TechnologiesSection from "@/components/services/common/ServiceTechnologySection";
+import ShopifyBeforeWeBuildSection from "@/components/services/ecommerce/ShopifyBeforeWeBuildSection";
 import type { TechnologyItem } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 
@@ -286,8 +287,8 @@ export default function ShopifyDevelopmentPage() {
         customEcommerceText="Explore Custom-Coded Websites"
       />
 
-      {/* 11 Implementation Decisions & Trade-Offs (Editorial Split - 4 Panels) */}
-      <ServiceContentPanels
+      {/* 11 Implementation Decisions & Trade-Offs (Bento Grid - 4 Panels) */}
+      <ShopifyBeforeWeBuildSection
         id="shopify-decisions"
         eyebrow="BEFORE WE BUILD"
         h2="Four Decisions to Make Before Building a Shopify Store"
@@ -296,9 +297,6 @@ export default function ShopifyDevelopmentPage() {
           title: d.title,
           description: `${d.context} ${d.consideration}`,
         }))}
-        image={shopifyPanels}
-        imageAlt="Shopify implementation decision architecture"
-        direction="right"
         supportingLink={{
           text: "Explore Our Ecommerce Development Solutions",
           destination: "/services/ecommerce-development",

@@ -1,8 +1,7 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
-import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ChevronRight, ArrowUpRight } from 'lucide-react';
 
@@ -66,67 +65,78 @@ const partners: PartnerBadge[] = [
   },
 ];
 
-const capabilities = [
-  { name: 'Web Design & Development', link: '/services/web-design' },
-  { name: 'Ecommerce Development', link: '/services/ecommerce-development' },
-  { name: 'Google Ads Management', link: '/services/google-ads' },
-  { name: 'SEO Services', link: '/services/seo-services' },
-  { name: 'Meta Ads Management', link: '/services/meta-ads' },
-  { name: 'App Development', link: '/services/custom-app-development' },
-  { name: 'ERP & CRM Integrations', link: '/services/erp-crm-integrations' },
-  { name: 'Automation & CRM', link: '/services/automation' },
+const HERO_VIDEOS = [
+  '/videos/factory.mp4',
+  '/videos/dental.mp4',
+  '/videos/construction-site.mp4',
+  '/videos/pharma.mp4',
+  '/videos/industry.mp4',
 ];
+
+const SLIDE_DURATION_MS = 4300;
 
 export default function HeroGrowthSystem({ 
   onOpenAudit, 
   onOpenBooking,
-  videoSrc = '/home-hero-2.mp4', 
   videoPoster = '/abstract-flowing-neon-wave-background.jpg' 
 }: HeroGrowthSystemProps) {
   const shouldReduceMotion = useReducedMotion();
   const transition = { duration: 0.7, ease: [0.16, 1, 0.3, 1] };
   const staggerDelay = 0.08;
   const yOffset = shouldReduceMotion ? 0 : 18;
+  const [activeIndex, setActiveIndex] = useState(0);
+  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
+
+  useEffect(() => {
+    videoRefs.current.forEach((video, idx) => {
+      if (!video) return;
+      if (idx === activeIndex) {
+        if (video.readyState >= 2) {
+          video.currentTime = 0;
+        }
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    });
+  }, [activeIndex]);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % HERO_VIDEOS.length);
+    }, SLIDE_DURATION_MS);
+
+    return () => clearInterval(interval);
+  }, []);
 
   return (
-    <section className="relative w-full bg-[#08080C] text-white overflow-hidden pt-36 md:pt-44 pb-20 sm:pb-28 lg:pb-32 border-b border-white/[0.08]">
+    <section className="relative w-full min-h-screen flex items-center bg-[#08080C] text-white overflow-hidden pt-28 md:pt-32 pb-16 border-b border-white/[0.08]">
       
       {/* Background Visual Layer */}
       <div 
         className="absolute inset-0 pointer-events-none overflow-hidden z-0 select-none"
         aria-hidden="true"
       >
-        <div className="absolute top-0 right-0 bottom-0 w-full sm:w-[75%] lg:w-[60%] xl:w-[56%] h-full pointer-events-none overflow-hidden">
-          
-          <div 
-            className="absolute inset-0 w-full h-full opacity-55 sm:opacity-70 lg:opacity-85 mix-blend-screen"
-            style={{
-              maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.5) 25%, black 60%, black 100%)',
-              WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.5) 25%, black 60%, black 100%)',
-            }}
-          >
-            {videoSrc ? (
-              <video
-                autoPlay
-                loop
-                muted
-                playsInline
-                poster={videoPoster}
-                className="w-full h-full object-cover object-[100%_center]"
-              >
-                <source src={videoSrc} type="video/mp4" />
-                <source src={videoSrc.replace('.mp4', '.webm')} type="video/webm" />
-              </video>
-            ) : (
-              <Image
-                src="/abstract-flowing-neon-wave-background.jpg"
-                alt=""
-                fill
-                priority
-                className="object-cover object-[70%_center] scale-105"
-              />
-            )}
-          </div>
+        <div className="absolute inset-0 w-full h-full pointer-events-none overflow-hidden">
+          {HERO_VIDEOS.map((src, idx) => (
+            <video
+              key={src}
+              ref={(el) => {
+                videoRefs.current[idx] = el;
+              }}
+              src={src}
+              autoPlay={idx === 0}
+              loop
+              muted
+              playsInline
+              preload="auto"
+              poster={videoPoster}
+              className={`absolute inset-0 w-full h-full object-cover object-center brightness-[0.8] transition-opacity duration-700 ease-in-out ${
+                idx === activeIndex ? 'opacity-100' : 'opacity-0'
+              }`}
+            />
+          ))}
+          <div className="absolute inset-0 bg-black/30" />
         </div>
 
         {/* Global Micro-Grid Coordinate Dots for Structural Texture */}
@@ -141,7 +151,7 @@ export default function HeroGrowthSystem({
         />
       </div>
 
-      <div className="relative lg:max-w-[90%] mx-auto z-10 px-6">
+      <div className="relative lg:max-w-[90%] mx-auto z-10 px-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]">
         <div className="lg:max-w-[62%] flex flex-col items-start">
           
           {/* Eyebrow */}
@@ -153,7 +163,7 @@ export default function HeroGrowthSystem({
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
             <span className="w-2 h-2 rounded-full bg-[#670EF7] shadow-[0_0_8px_#670EF7]" />
-            <span className="text-[10px] md:text-sm font-semibold tracking-wider uppercase text-neutral-300">
+            <span className="text-[10px] md:text-sm font-semibold tracking-wider uppercase text-white">
               Digital Transformation &amp; Growth · Since 2021
             </span>
           </motion.div>
@@ -163,11 +173,11 @@ export default function HeroGrowthSystem({
             initial={{ opacity: 0, y: yOffset }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ ...transition, delay: staggerDelay }}
-            className="text-4xl md:text-5xl md:text-6xl xl:text-7xl font-extrabold tracking-tight text-white leading-[1.06] mb-7 drop-shadow-sm"
+            className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-extrabold tracking-tight text-white leading-[1.08] mb-6 drop-shadow-sm"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
             Websites, Apps, Automation and Digital Marketing{' '}
-            <span className="text-[#8B45FF]">
+            <span className="text-white">
               That Bring Your Business More Customers
             </span>
           </motion.h1>
@@ -177,7 +187,7 @@ export default function HeroGrowthSystem({
             initial={{ opacity: 0, y: yOffset }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ ...transition, delay: staggerDelay * 2 }}
-            className="text-base sm:text-lg md:text-xl text-neutral-300 font-normal leading-relaxed mb-9 max-w-4xl"
+            className="text-base sm:text-lg md:text-xl text-white font-normal leading-relaxed mb-9 max-w-4xl"
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
             Bixeltek is a digital transformation and growth company. Since 2021 we have built websites, online stores, apps and ERP and CRM integrations, kept them secure, and run the Google Ads, SEO and Meta Ads that bring customers to them, for businesses in India, Saudi Arabia, Canada, the USA, the UAE and Germany.
@@ -215,7 +225,7 @@ export default function HeroGrowthSystem({
             initial={{ opacity: 0, y: yOffset }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ ...transition, delay: staggerDelay * 3.5 }}
-            className="w-full mb-8 pt-4"
+            className="w-full pt-4"
           >
             <div className="flex flex-wrap items-center gap-x-6 gap-y-4 sm:gap-x-8">
               {partners.map((partner) => (
@@ -238,42 +248,13 @@ export default function HeroGrowthSystem({
 
                   <div className="flex flex-col pl-2">
                     <span 
-                      className="text-[11px] uppercase tracking-wider text-neutral-300 font-semibold leading-tight"
+                      className="text-[11px] uppercase tracking-wider text-white font-semibold leading-tight"
                       style={{ fontFamily: "'Poppins', sans-serif" }}
                     >
                       {partner.badgeLabel}
                     </span>
                   </div>
                 </div>
-              ))}
-            </div>
-          </motion.div>
-
-          {/* Core Capabilities Links */}
-          <motion.div
-            initial={{ opacity: 0, y: yOffset }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ ...transition, delay: staggerDelay * 4 }}
-            className="w-full pt-6 border-t border-white/[0.08] max-w-3xl"
-          >
-            <p 
-              className="text-xs uppercase tracking-widest text-neutral-400 font-semibold mb-2.5"
-              style={{ fontFamily: "'Poppins', sans-serif" }}
-            >
-              Popular services
-            </p>
-            <div
-              className="flex flex-wrap items-center gap-4"
-              style={{ fontFamily: "'Poppins', sans-serif" }}
-            >
-              {capabilities.map((cap) => (
-                <Link
-                  key={cap.name}
-                  href={cap.link}
-                  className="inline-flex items-center rounded-full border border-white/50 bg-white/[0.06] px-3 py-1.5 text-xs font-medium text-neutral-300 transition-all duration-200 hover:border-[#670EF7]/40 hover:bg-[#670EF7]/10 hover:text-white md:text-sm"
-                >
-                  {cap.name}
-                </Link>
               ))}
             </div>
           </motion.div>

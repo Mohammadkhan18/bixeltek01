@@ -14,7 +14,6 @@ import TestimonialsEditorial from "./TestimonialsEditorial";
 import IndustrySelector from "./IndustrySelector";
 import ProcessTimeline from "./ProcessTimeline";
 import TechnologiesEcosystem from "./TechnologiesEcosystem";
-import GrowthAudit from "./GrowthAudit";
 import FAQAccordion from "./FAQAccordion";
 import FinalCTA from "./FinalCTA";
 import GrowthAuditModal from "./GrowthAuditModal";
@@ -69,7 +68,6 @@ export const Home2View: React.FC = () => {
         <IndustrySelector />
         <WhyBixeltek />
         <TechnologiesEcosystem />
-        <GrowthAudit onOpenAudit={handleOpenAudit} />
         <ClientPartners />
         <FAQAccordion />
         <FinalCTA onOpenAudit={handleOpenAudit} />

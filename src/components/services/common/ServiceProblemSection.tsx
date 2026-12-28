@@ -28,6 +28,7 @@ export interface ServiceProblemSectionProps {
   gridCols?: 2 | 3 | 4 | 5 | 6 | string;
   mdGridCols?: 2 | 3 | 4 | string;
   lgGridCols?: 2 | 3 | 4 | 5 | 6 | string;
+  singleLineHeading?: boolean;
 }
 
 const problemCardThemes = [
@@ -93,40 +94,21 @@ export default function ServiceProblemSection({
   h2,
   intro,
   cards,
-  gridCols,
-  mdGridCols,
-  lgGridCols,
+  singleLineHeading = false,
 }: ServiceProblemSectionProps) {
-  // Determine responsive grid columns (defaults to 1 mobile, 2 tablet, 4 desktop)
+  // Always lay out all problem cards in a single row on desktop
   const getGridClasses = () => {
-    // If user provided a raw string with Tailwind classes
-    if (typeof gridCols === "string" && gridCols.includes("grid-cols")) {
-      return gridCols;
-    }
-
-    const mdClass =
-      typeof mdGridCols === "number" || typeof mdGridCols === "string"
-        ? mdGridCols === 2 || mdGridCols === "2"
-          ? "md:grid-cols-2"
-          : mdGridCols === 3 || mdGridCols === "3"
-          ? "md:grid-cols-3"
-          : mdGridCols === 4 || mdGridCols === "4"
-          ? "md:grid-cols-4"
-          : `md:grid-cols-[repeat(${mdGridCols},minmax(0,1fr))]`
-        : "md:grid-cols-2";
-
-    const targetLg = lgGridCols || gridCols || 4;
-    let lgClass = "lg:grid-cols-4";
-    if (targetLg === 2 || targetLg === "2") lgClass = "lg:grid-cols-2";
-    else if (targetLg === 3 || targetLg === "3") lgClass = "lg:grid-cols-3";
-    else if (targetLg === 4 || targetLg === "4") lgClass = "lg:grid-cols-4";
-    else if (targetLg === 5 || targetLg === "5") lgClass = "lg:grid-cols-5";
-    else if (targetLg === 6 || targetLg === "6") lgClass = "lg:grid-cols-3 xl:grid-cols-6";
-
-    return `grid-cols-1 ${mdClass} ${lgClass}`;
+    const count = cards.length;
+    if (count <= 1) return "grid-cols-1 max-w-xl mx-auto";
+    if (count === 2) return "grid-cols-1 md:grid-cols-2";
+    if (count === 3) return "grid-cols-1 md:grid-cols-2 lg:grid-cols-3";
+    if (count === 5) return "grid-cols-1 md:grid-cols-2 lg:grid-cols-5";
+    if (count >= 6) return "grid-cols-1 md:grid-cols-2 lg:grid-cols-3";
+    return "grid-cols-1 md:grid-cols-2 lg:grid-cols-4";
   };
 
   const gridClass = getGridClasses();
+  const cardPadding = cards.length === 5 ? "p-6 sm:p-7" : "p-8 sm:p-10";
 
   return (
     <section
@@ -139,7 +121,11 @@ export default function ServiceProblemSection({
       <div className="w-full lg:max-w-[90%] max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col items-center">
         
         {/* Centered Section Header */}
-        <div className="max-w-4xl mx-auto text-center space-y-6 mb-16 sm:mb-20">
+        <div
+          className={`${
+            singleLineHeading ? "max-w-none" : "max-w-4xl"
+          } mx-auto text-center space-y-6 mb-16 sm:mb-20`}
+        >
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -156,7 +142,9 @@ export default function ServiceProblemSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl md:text-5xl lg:text-6xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.12]"
+            className={`text-3xl md:text-5xl ${
+              singleLineHeading ? "xl:text-5xl xl:whitespace-nowrap" : "lg:text-6xl"
+            } font-bold font-inter text-[#08080C] tracking-tight leading-[1.12]`}
           >
             {h2}
           </motion.h2>
@@ -185,7 +173,7 @@ export default function ServiceProblemSection({
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.55, delay: idx * 0.12 }}
-                className={`group relative rounded-[28px] bg-white/70 backdrop-blur-xl border ${theme.borderColor} p-8 sm:p-10 flex flex-col justify-between overflow-hidden shadow-[0_15px_40px_rgba(0,0,0,0.04)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.08)] transition-all duration-300 hover:-translate-y-1`}
+                className={`group relative rounded-[28px] bg-white/70 backdrop-blur-xl border ${theme.borderColor} ${cardPadding} flex flex-col justify-between overflow-hidden shadow-[0_15px_40px_rgba(0,0,0,0.04)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.08)] transition-all duration-300 hover:-translate-y-1`}
               >
                 {/* Subtle Card Ambient Glow & Top Specular Highlight */}
                 <div

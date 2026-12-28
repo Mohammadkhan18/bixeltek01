@@ -247,6 +247,7 @@ export default function AutomationServicesPage() {
           h2="Ways to Work With Us"
           intro="From fixing a single broken workflow to orchestrating cross-platform integrations and designing full operational roadmaps."
           models={engagementModels}
+          centerHeader
         />
 
         {/* 08. Why Bixeltek */}
@@ -256,6 +257,7 @@ export default function AutomationServicesPage() {
           h2="Why Businesses Trust Us to Connect Their Systems"
           intro="We approach automation from business reality, ensuring workflows are maintainable, customer-friendly, and built for edge cases."
           points={automateWhyChoose}
+          singleLineHeading
         />
 
         {/* 09. Related Services */}
@@ -264,6 +266,7 @@ export default function AutomationServicesPage() {
           eyebrow="RELATED SERVICES"
           h2="Services That Work With Automation"
           items={automateRelatedServices}
+          centerHeader
         />
 
         {/* 10. FAQs */}
