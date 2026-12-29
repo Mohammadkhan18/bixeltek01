@@ -51,14 +51,14 @@ export const riyadhCityData: CityPageData = {
     body: "Bixeltek is a Google Partner team of web developers, app developers and ad specialists serving businesses in Riyadh. We build your site or app in Arabic and English, bring in qualified traffic through Google Ads, Meta Ads, Snapchat and SEO, then track and follow up every call, form and WhatsApp message. One team, one plan, no hand-offs between vendors.",
     slides: [
       {
-        eyebrow: "BIXELTEK | OIL & GAS · RIYADH",
-        h1: "Digital Growth & B2B Portals for Oil & Gas Companies in Riyadh",
-        body: "From Riyadh headquarters to field operations, we build bilingual Arabic-English websites and procurement portals, capture enterprise search demand, and automate every call, form, and RFQ.",
+        eyebrow: "BIXELTEK | MANUFACTURING & FACTORIES · RIYADH",
+        h1: "Digital Growth & B2B Portals for Factories and Manufacturers in Riyadh",
+        body: "From Riyadh industrial zones to regional distribution, we build bilingual Arabic-English websites and product catalogues, capture procurement search demand, and automate every call, form, and RFQ.",
       },
       {
-        eyebrow: "BIXELTEK | STEEL INDUSTRY · RIYADH",
-        h1: "Scale Steel & Industrial B2B Enquiries Across Riyadh",
-        body: "Present structural steel, fabrication, and industrial supply catalogues clearly in Arabic and English, run high-intent Google Ads, and connect every quote request to your Riyadh sales desk.",
+        eyebrow: "BIXELTEK | DENTAL CLINICS · RIYADH",
+        h1: "Attract More Dental Patients Across Riyadh with Search & Booking Systems",
+        body: "Turn local searches in Riyadh into booked dental consultations with fast bilingual treatment pages, Google and social ad campaigns, and automated WhatsApp follow-up.",
       },
       {
         eyebrow: "BIXELTEK | CONSTRUCTION · RIYADH",
@@ -66,9 +66,14 @@ export const riyadhCityData: CityPageData = {
         body: "Build high-trust bilingual websites that highlight your Riyadh track record, capture corporate and infrastructure searches, and route tender enquiries with zero vendor handoff gaps.",
       },
       {
-        eyebrow: "BIXELTEK | LOGISTICS · RIYADH",
-        h1: "Capture Warehousing, Fleet & Distribution Demand in Riyadh",
-        body: "Reach supply-chain decision-makers in Riyadh through Google Ads, SEO, and social campaigns—backed by fast landing pages and automated WhatsApp and CRM follow-up.",
+        eyebrow: "BIXELTEK | PHARMA & HEALTHCARE · RIYADH",
+        h1: "Digital Platforms & Lead Systems for Pharma Brands in Riyadh",
+        body: "Reach hospitals, pharmacies, and healthcare buyers across Riyadh through structured Arabic-English product portals, targeted search campaigns, and tracked CRM routing.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · RIYADH",
+        h1: "Scale Steel & Industrial B2B Enquiries Across Riyadh",
+        body: "Present structural steel, fabrication, and industrial supply catalogues clearly in Arabic and English, run high-intent Google Ads, and connect every quote request to your Riyadh sales desk.",
       },
     ],
     primaryCta: {

@@ -7,13 +7,14 @@ import { usePillarModal } from "@/components/pillar/PillarModalProvider";
 import type { CityCta, CityPageData } from "@/types/cityPage";
 
 const HERO_VIDEOS = [
-  { src: "/videos/gas.mp4", label: "Energy & Gas" },
-  { src: "/videos/industry.mp4", label: "Saudi Industry" },
-  { src: "/videos/construction.mp4", label: "Construction" },
-  { src: "/videos/logistics.mp4", label: "Logistics" },
+  { src: "/videos/factory.mp4", label: "Factory & Manufacturing" },
+  { src: "/videos/dental.mp4", label: "Dental Clinic" },
+  { src: "/videos/construction-site.mp4", label: "Construction Site" },
+  { src: "/videos/pharma.mp4", label: "Pharma" },
+  { src: "/videos/industry.mp4", label: "Steel Industry" },
 ];
 
-const SLIDE_DURATION_MS = 3000;
+const SLIDE_DURATION_MS = 4300;
 
 interface SaudiCityHeroProps {
   hero: CityPageData["hero"];
@@ -95,7 +96,9 @@ export default function SaudiCityHero({ hero }: SaudiCityHeroProps) {
     videoRefs.current.forEach((video, idx) => {
       if (!video) return;
       if (idx === activeIndex) {
-        video.currentTime = 0;
+        if (video.readyState >= 2) {
+          video.currentTime = 0;
+        }
         video.play().catch(() => {});
       } else {
         video.pause();
@@ -188,10 +191,10 @@ export default function SaudiCityHero({ hero }: SaudiCityHeroProps) {
         </div>
       </div>
 
-      {/* Bottom 3-slide progress switcher */}
+      {/* Bottom 5-slide progress switcher */}
       <div className="relative z-20">
         <div className="max-w-[90%] mx-auto px-4 lg:px-12">
-          <div className="grid grid-cols-4 gap-x-8">
+          <div className="grid grid-cols-5 gap-x-8">
             {HERO_VIDEOS.map((video, idx) => {
               const isActive = idx === activeIndex;
               return (

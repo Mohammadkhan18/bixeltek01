@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import { motion } from "framer-motion";
@@ -16,6 +16,7 @@ export interface ServiceSystemCardsProps {
   intro: string;
   cards: ConnectedSystemCardItem[];
   supportingNote?: string;
+  centerHeader?: boolean;
 }
 
 const metricIcons = [
@@ -39,6 +40,7 @@ export default function ServiceSystemCards({
   intro,
   cards,
   supportingNote,
+  centerHeader = false,
 }: ServiceSystemCardsProps) {
   return (
     <section
@@ -48,7 +50,7 @@ export default function ServiceSystemCards({
       <div className="w-full lg:max-w-[90%] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header & Intro */}
-        <div className="max-w-3xl mb-16">
+        <div className={`${centerHeader ? "max-w-4xl mx-auto text-center" : "max-w-3xl"} mb-16`}>
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-poppins font-semibold uppercase tracking-wider mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
             <span>{eyebrow}</span>

@@ -49,6 +49,7 @@ import {
 } from "@/components/services/common";
 
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import ShopifyBeforeWeBuildSection from "@/components/services/ecommerce/ShopifyBeforeWeBuildSection";
 
 // Icons for Tech Ecosystem & Final CTA
 import {
@@ -226,9 +227,10 @@ export default function WooCommerceDevelopmentPage() {
         buttonHref="#contact"
       />
     
-      {/* 10 Implementation Decisions (Editorial Split) */}
-      <ServiceContentPanels
+      {/* 10 Implementation Decisions (Bento Grid) */}
+      <ShopifyBeforeWeBuildSection
         id="woocommerce-decisions"
+        iconSet="woocommerce"
         eyebrow="BEFORE WE BUILD"
         h2="Four Decisions to Make Before Building a WooCommerce Store"
         intro="We look at what your theme can do, which plugins overlap, how your hosting performs and who will maintain the store before writing code."
@@ -236,9 +238,6 @@ export default function WooCommerceDevelopmentPage() {
           title: d.title,
           description: `${d.context} ${d.consideration}`,
         }))}
-        image={wooControlPanel}
-        imageAlt="WooCommerce implementation decision architecture"
-        direction="left"
         supportingLink={{
           text: "See All Ecommerce Services",
           destination: "/services/ecommerce-development",

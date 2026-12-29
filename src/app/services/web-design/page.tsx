@@ -245,6 +245,7 @@ export default function WebDesignPreviewPage() {
         gridCols={3}
         mdGridCols={2}
         lgGridCols={3}
+        singleLineHeading
       />
 
       {/* 08 Scope / What's Included */}

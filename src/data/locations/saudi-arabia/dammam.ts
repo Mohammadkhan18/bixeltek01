@@ -50,14 +50,14 @@ export const dammamCityData: CityPageData = {
     body: "If you’re looking for a digital marketing agency in Dammam, start with the last enquiry your sales team had to send back for more detail. We build product catalogues and service pages around what buyers need to check, reach them through search and advertising, and connect each request for quotation (RFQ) to the person who can price it.",
     slides: [
       {
-        eyebrow: "BIXELTEK | OIL & GAS · DAMMAM",
-        h1: "B2B Digital Marketing for Oil & Gas Suppliers in Dammam",
-        body: "Help procurement teams in Dammam find the right valves, fittings, and field services fast. We build Arabic and English technical catalogues, capture high-intent search demand, and route complete RFQs straight to your estimators.",
+        eyebrow: "BIXELTEK | MANUFACTURING & FACTORIES · DAMMAM",
+        h1: "B2B Digital Marketing for Factories & Industrial Suppliers in Dammam",
+        body: "Help procurement teams in Dammam's industrial cities find the right specs and products fast. We build Arabic and English technical catalogues, capture high-intent search demand, and route complete RFQs straight to your estimators.",
       },
       {
-        eyebrow: "BIXELTEK | STEEL INDUSTRY · DAMMAM",
-        h1: "Turn Steel & Fabrication Enquiries in Dammam into Quotable Orders",
-        body: "Structure searchable steel grades, dimensions, and mill spec sheets for Eastern Province buyers. We pair B2B web architecture with Google Ads and CRM routing so your sales team quotes faster.",
+        eyebrow: "BIXELTEK | DENTAL CLINICS · DAMMAM",
+        h1: "Grow Dental Clinic Bookings Across Dammam with Local Search & Ads",
+        body: "Connect Dammam patients searching for dental care with clear bilingual treatment pages, targeted Google Ads, and instant WhatsApp appointment confirmation.",
       },
       {
         eyebrow: "BIXELTEK | CONSTRUCTION · DAMMAM",
@@ -65,9 +65,14 @@ export const dammamCityData: CityPageData = {
         body: "Showcase your EPC capabilities, safety standards, and completed Dammam site work in Arabic and English, attract project owners through search, and automate tender and site-visit follow-up.",
       },
       {
-        eyebrow: "BIXELTEK | LOGISTICS · DAMMAM",
-        h1: "Capture Port, Freight & Supply-Chain Demand in Dammam",
-        body: "Connect King Abdulaziz Port logistics and Eastern Province fleet services with buyers actively searching online, using clear service pages, targeted ads, and instant WhatsApp and CRM lead routing.",
+        eyebrow: "BIXELTEK | PHARMA & HEALTHCARE · DAMMAM",
+        h1: "Capture Pharma & Medical Supply Demand in Dammam and the Eastern Province",
+        body: "Equip Dammam pharmaceutical distributors and healthcare suppliers with searchable product catalogues, compliant bilingual pages, and direct CRM enquiry routing.",
+      },
+      {
+        eyebrow: "BIXELTEK | STEEL INDUSTRY · DAMMAM",
+        h1: "Turn Steel & Fabrication Enquiries in Dammam into Quotable Orders",
+        body: "Structure searchable steel grades, dimensions, and mill spec sheets for Eastern Province buyers. We pair B2B web architecture with Google Ads and CRM routing so your sales team quotes faster.",
       },
     ],
     primaryCta: {

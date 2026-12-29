@@ -29,6 +29,7 @@ export default function ConversionJourneyPreview({
       supportingText={supportingText}
       ctaText={ctaText}
       onCtaClick={onCtaClick || openBooking}
+      centerHeader
     />
   );
 }

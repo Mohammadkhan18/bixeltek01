@@ -6,11 +6,32 @@ import type { HeroData } from "../types";
 
 const HERO_SLIDES = [
   {
-    src: "/videos/gas.mp4",
-    label: "Oil & Gas Industry",
-    eyebrow: "BIXELTEK | OIL & GAS · SAUDI ARABIA",
-    h1: "Your next energy buyer is searching. Will they find you or your competitor?",
-    lead: "We build Arabic and English websites and B2B portals for Saudi oil and gas suppliers, bring in qualified procurement buyers through search and Google Ads, and automate RFQ follow-up before enquiries go cold.",
+    src: "/videos/factory.mp4",
+    label: "Factory & Manufacturing",
+    eyebrow: "BIXELTEK | MANUFACTURING & FACTORIES · SAUDI ARABIA",
+    h1: "Turn industrial and factory capability into qualified B2B enquiries across Saudi Arabia.",
+    lead: "We build Arabic and English websites and product catalogues for Saudi factories and manufacturers, bring in procurement buyers through Google Ads and SEO, and route every RFQ straight to your sales team.",
+  },
+  {
+    src: "/videos/dental.mp4",
+    label: "Dental Clinic",
+    eyebrow: "BIXELTEK | DENTAL CLINICS · SAUDI ARABIA",
+    h1: "Fill your dental clinic chairs with patients actively searching in your city.",
+    lead: "We design fast Arabic and English clinic websites with clear treatment pages and booking paths, run local Google and social ads, and automate WhatsApp appointment confirmations so fewer enquiries slip away.",
+  },
+  {
+    src: "/videos/construction-site.mp4",
+    label: "Construction Site",
+    eyebrow: "BIXELTEK | CONSTRUCTION · SAUDI ARABIA",
+    h1: "Win more contracting and infrastructure projects across Saudi Arabia.",
+    lead: "We build high-trust bilingual websites showcasing your capabilities and past projects, attract project owners and contractors actively searching online, and automate tender and site-visit follow-up.",
+  },
+  {
+    src: "/videos/pharma.mp4",
+    label: "Pharma",
+    eyebrow: "BIXELTEK | PHARMA & HEALTHCARE · SAUDI ARABIA",
+    h1: "Connect pharmaceutical and medical supply brands with healthcare buyers across Saudi Arabia.",
+    lead: "We structure compliant bilingual product portals and distribution pages for Saudi pharma companies, capture high-intent search demand, and streamline partner and clinic enquiries.",
   },
   {
     src: "/videos/industry.mp4",
@@ -19,23 +40,9 @@ const HERO_SLIDES = [
     h1: "Turn steel and fabrication enquiries into quotable orders faster.",
     lead: "We structure searchable product catalogues and technical spec pages for Saudi steel manufacturers and distributors, capture active B2B demand, and route every quotation request straight to your sales team.",
   },
-  {
-    src: "/videos/construction.mp4",
-    label: "Construction",
-    eyebrow: "BIXELTEK | CONSTRUCTION · SAUDI ARABIA",
-    h1: "Win more contracting and infrastructure projects across Saudi Arabia.",
-    lead: "We build high-trust bilingual websites showcasing your capabilities and past projects, attract project owners and contractors actively searching online, and automate tender and site-visit follow-up.",
-  },
-  {
-    src: "/videos/logistics.mp4",
-    label: "Logistics",
-    eyebrow: "BIXELTEK | LOGISTICS · SAUDI ARABIA",
-    h1: "Capture freight, warehousing, and fleet demand across the Kingdom.",
-    lead: "We help Saudi logistics and supply-chain companies convert search traffic into direct quote requests with bilingual service pages, targeted ad campaigns, and instant CRM and WhatsApp lead routing.",
-  },
 ];
 
-const SLIDE_DURATION_MS = 3000;
+const SLIDE_DURATION_MS = 4300;
 
 export default function SaudiHero({ data }: { data: HeroData }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -52,7 +59,9 @@ export default function SaudiHero({ data }: { data: HeroData }) {
     videoRefs.current.forEach((video, idx) => {
       if (!video) return;
       if (idx === activeIndex) {
-        video.currentTime = 0;
+        if (video.readyState >= 2) {
+          video.currentTime = 0;
+        }
         video.play().catch(() => {});
       } else {
         video.pause();
@@ -139,10 +148,10 @@ export default function SaudiHero({ data }: { data: HeroData }) {
         </div>
       </div>
 
-      {/* Bottom 4-slide progress switcher */}
+      {/* Bottom 5-slide progress switcher */}
       <div className="relative z-20">
         <div className="max-w-[90%] mx-auto px-4 lg:px-12">
-          <div className="grid grid-cols-4 gap-x-8">
+          <div className="grid grid-cols-5 gap-x-8">
             {HERO_SLIDES.map((video, idx) => {
               const isActive = idx === activeIndex;
               return (
