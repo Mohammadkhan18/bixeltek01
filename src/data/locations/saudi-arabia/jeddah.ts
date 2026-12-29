@@ -298,7 +298,7 @@ export const jeddahCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack across Jeddah.",
         whatItShouldImprove: "Map pack rankings and organic leads",
         ctaLabel: "SEO services",
-        href: "/services/seo-services",
+        href: "/saudi-arabia/jeddah/seo",
       },
       {
         id: "cro",
@@ -411,7 +411,7 @@ export const jeddahCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack and in front of searchers across Jeddah.",
         image: seoImg,
         imageAlt: "SEO services in Jeddah",
-        href: "/services/seo-services",
+        href: "/saudi-arabia/jeddah/seo",
         ctaLabel: "SEO services",
       },
       {

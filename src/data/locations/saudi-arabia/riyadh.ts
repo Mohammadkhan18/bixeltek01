@@ -298,7 +298,7 @@ export const riyadhCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack across Riyadh.",
         whatItShouldImprove: "Map pack rankings and organic leads",
         ctaLabel: "SEO services",
-        href: "/saudi-arabia/riyadh/seo-services",
+        href: "/saudi-arabia/riyadh/seo",
       },
       {
         id: "cro",
@@ -411,7 +411,7 @@ export const riyadhCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack and in front of searchers across Riyadh.",
         image: seoImg,
         imageAlt: "SEO services in Riyadh",
-        href: "/saudi-arabia/riyadh/seo-services",
+        href: "/saudi-arabia/riyadh/seo",
         ctaLabel: "SEO services",
       },
       {

@@ -17,6 +17,11 @@ import {
   ECOMMERCE_CITY_ROUTES,
   findEcommerceCityRoute,
 } from "@/ecommerce-development/data/registry";
+import SeoPage from "@/seo-services/sections/SeoPage";
+import {
+  SEO_CITY_ROUTES,
+  findSeoCityRoute,
+} from "@/seo-services/data/registry";
 import { Header } from "@/components/navbar/Header";
 
 interface RouteParams {
@@ -38,6 +43,11 @@ export function generateStaticParams(): RouteParams[] {
       service,
     })),
     ...ECOMMERCE_CITY_ROUTES.map(({ country, city, service }) => ({
+      country,
+      city,
+      service,
+    })),
+    ...SEO_CITY_ROUTES.map(({ country, city, service }) => ({
       country,
       city,
       service,
@@ -102,6 +112,25 @@ export function generateMetadata({
     };
   }
 
+  const seoEntry = findSeoCityRoute(country, city, service);
+  if (seoEntry) {
+    const { data } = seoEntry;
+    return {
+      title: data.seo.title,
+      description: data.seo.description,
+      keywords: [data.seo.primaryKeyword, ...data.seo.secondaryKeywords],
+      alternates: {
+        canonical: data.seo.canonical,
+      },
+      openGraph: {
+        title: data.seo.title,
+        description: data.seo.description,
+        url: data.seo.canonical,
+        type: "website",
+      },
+    };
+  }
+
   return {};
 }
 
@@ -145,6 +174,18 @@ export default function DynamicCityServicePage({
       <>
         <Header />
         <EcommerceCityClientPage data={ecommerceEntry.data} />
+        <Footer />
+      </>
+    );
+  }
+
+  const seoEntry = findSeoCityRoute(country, city, service);
+
+  if (seoEntry) {
+    return (
+      <>
+        <Header />
+        <SeoPage data={seoEntry.data} />
         <Footer />
       </>
     );

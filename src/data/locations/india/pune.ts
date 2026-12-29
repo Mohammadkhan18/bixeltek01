@@ -252,7 +252,7 @@ export const puneCityData: CityPageData = {
         whatItShouldImprove:
           "Organic visibility for specific project searches and clearer pathways from search to a scoped enquiry.",
         ctaLabel: "Explore SEO services",
-        href: "/services/seo-services",
+        href: "/india/pune/seo",
       },
       {
         id: "google-ads",
@@ -389,7 +389,7 @@ export const puneCityData: CityPageData = {
           "Group pages around the projects clients commission so each buyer finds the relevant scope.",
         image: seoImg,
         imageAlt: "SEO structure and search visibility for specialist services",
-        href: "/services/seo-services",
+        href: "/india/pune/seo",
         ctaLabel: "Explore SEO services",
       },
       {

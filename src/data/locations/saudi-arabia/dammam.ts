@@ -285,7 +285,7 @@ export const dammamCityData: CityPageData = {
         whatItShouldImprove:
           "Organic discovery across equipment types, applications and bilingual trade searches.",
         ctaLabel: "Explore SEO Services",
-        href: "/saudi-arabia/eastern-province/seo-services",
+        href: "/saudi-arabia/dammam/seo",
       },
       {
         id: "google-ads",
@@ -420,7 +420,7 @@ export const dammamCityData: CityPageData = {
           "Product families and service pages structured around equipment types, applications and Arabic trade terms.",
         image: seoImg,
         imageAlt: "Industrial SEO strategy for Dammam suppliers and contractors",
-        href: "/saudi-arabia/eastern-province/seo-services",
+        href: "/saudi-arabia/dammam/seo",
         ctaLabel: "Explore SEO",
       },
       {

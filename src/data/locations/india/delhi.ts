@@ -269,7 +269,7 @@ export const delhiCityData: CityPageData = {
         whatItShouldImprove:
           "Your organic visibility for searches that match your products, services and locations.",
         ctaLabel: "Explore SEO Services",
-        href: "/services/seo-services",
+        href: "/india/delhi/seo",
       },
       {
         id: "meta-ads",
@@ -386,7 +386,7 @@ export const delhiCityData: CityPageData = {
           "Technical foundations, service-area pages and Google Business Profile work for local and trade buyers.",
         image: seoImg,
         imageAlt: "SEO strategy and organic search visibility for Delhi NCR",
-        href: "/services/seo-services",
+        href: "/india/delhi/seo",
         ctaLabel: "Explore SEO",
       },
       {

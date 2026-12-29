@@ -287,7 +287,7 @@ export const khobarCityData: CityPageData = {
         whatItShouldImprove:
           "Organic visibility for local commercial intent and clarity of key business details.",
         ctaLabel: "Explore SEO Services",
-        href: "/saudi-arabia/eastern-province/seo-services",
+        href: "/saudi-arabia/al-khobar/seo",
       },
       {
         id: "google-ads",
@@ -423,7 +423,7 @@ export const khobarCityData: CityPageData = {
         image: seoImg,
         imageAlt:
           "Local SEO strategy for Al Khobar venues, clinics and services",
-        href: "/saudi-arabia/eastern-province/seo-services",
+        href: "/saudi-arabia/al-khobar/seo",
         ctaLabel: "Explore SEO",
       },
       {

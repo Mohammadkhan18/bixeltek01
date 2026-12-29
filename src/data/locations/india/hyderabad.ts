@@ -288,7 +288,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Organic search visibility, local search presence and enquiries that do not depend solely on ad spend.",
         ctaLabel: "Explore SEO Services",
-        href: "/services/seo-services",
+        href: "/india/hyderabad/seo",
       },
       {
         id: "web-design",
@@ -420,7 +420,7 @@ export const hyderabadCityData: CityPageData = {
           "Technical fixes, local Google Business Profile optimisation and search-led pages built to compound.",
         image: seoImg,
         imageAlt: "SEO strategy and organic search visibility in Hyderabad",
-        href: "/seo-agency-hyderabad",
+        href: "/india/hyderabad/seo",
         ctaLabel: "Explore SEO",
       },
       {
