@@ -12,6 +12,7 @@ import {
   Utensils, Boxes, Rocket, ArrowRight, Car, Cpu, Factory, Activity, Ship,
   RefreshCw, FileText, MessageSquare, Users, ShoppingCart, Monitor, ShoppingBag,
   Image as ImageIcon, Code2, BriefcaseBusiness, Languages, MapPin,
+  HeartPulse, Building2, GraduationCap,
   type LucideIcon,
 } from "lucide-react";
 import type { IconName } from "../types";
@@ -35,6 +36,7 @@ const ICONS: Record<IconName, LucideIcon> = {
   monitor: Monitor, "shopping-bag": ShoppingBag,
   image: ImageIcon, code: Code2,
   "briefcase-business": BriefcaseBusiness, languages: Languages, "map-pin": MapPin,
+  "heart-pulse": HeartPulse, "building-2": Building2, "graduation-cap": GraduationCap,
 };
 export const Icon = ({ name, className }: { name: IconName | string; className?: string }) => {
   const I = ICONS[name as IconName] ?? Store;

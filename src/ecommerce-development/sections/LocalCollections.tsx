@@ -3,6 +3,7 @@
 // Local business context cards styled after the Web Design glassmorphism card grid,
 // with optional delivery-route block when `data.areas` is populated.
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { MapPin, Navigation } from "lucide-react";
 import type { LocalData } from "../types";
@@ -106,10 +107,12 @@ export default function LocalCollections({
   data,
   isSaudi = false,
   isCanada = false,
+  showPath = true,
 }: {
   data: LocalData;
   isSaudi?: boolean;
   isCanada?: boolean;
+  showPath?: boolean;
 }) {
   const n = data.areas.length;
   const themes = isSaudi ? SAUDI_CARD_THEMES : isCanada ? CA_CARD_THEMES : CARD_THEMES;
@@ -156,6 +159,18 @@ export default function LocalCollections({
               />
 
               <div className="relative z-10 space-y-6">
+                {c.image && (
+                  <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-gray-100 bg-gray-50">
+                    <Image
+                      src={c.image}
+                      alt={c.title}
+                      fill
+                      sizes="(min-width: 1024px) 28vw, (min-width: 768px) 44vw, 92vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                )}
+
                 <div className="flex items-center justify-between gap-3">
                   <span
                     className={cx(
@@ -180,16 +195,18 @@ export default function LocalCollections({
                 </div>
               </div>
 
-              <div className="relative z-10 mt-6 flex items-center justify-between border-t border-gray-100 pt-5">
-                <span
-                  className={cx(
-                    "truncate rounded-full border px-3 py-1 font-mono text-[11px] font-medium",
-                    theme.badgeBg
-                  )}
-                >
-                  /collections/{slug(c.title)}
-                </span>
-              </div>
+              {showPath && (
+                <div className="relative z-10 mt-6 flex items-center justify-between border-t border-gray-100 pt-5">
+                  <span
+                    className={cx(
+                      "truncate rounded-full border px-3 py-1 font-mono text-[11px] font-medium",
+                      theme.badgeBg
+                    )}
+                  >
+                    /collections/{slug(c.title)}
+                  </span>
+                </div>
+              )}
             </motion.article>
           );
         })}

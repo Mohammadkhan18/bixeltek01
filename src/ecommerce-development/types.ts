@@ -2,6 +2,7 @@
 // Shared schema for every city × ecommerce page. Create a new city by copying
 // the data file and changing strings only; sections never need to be touched.
 
+import type { StaticImageData } from "next/image";
 import type { PersonasData, ProcessData as CountryProcessData } from "@/country-page/types";
 
 export type IconName =
@@ -11,7 +12,8 @@ export type IconName =
   | "gem" | "shirt" | "utensils" | "boxes" | "rocket"
   | "car" | "cpu" | "factory" | "activity" | "ship" | "refresh-cw"
   | "file-text" | "message-square" | "messages-square" | "users" | "shopping-cart" | "monitor" | "shopping-bag"
-  | "image" | "code" | "briefcase-business" | "languages" | "map-pin";
+  | "image" | "code" | "briefcase-business" | "languages" | "map-pin"
+  | "heart-pulse" | "building-2" | "graduation-cap";
 
 /** Anything flagged placeholder renders normally but is listed in `flags`. */
 export interface Flagged { placeholder?: boolean }
@@ -64,7 +66,7 @@ export interface ScopeData { eyebrow: string; h2: string; intro: string; items: 
 export interface IndiaItem { icon: IconName; title: string; text: string }
 export interface IndiaData { eyebrow: string; h2: string; intro: string; items: IndiaItem[]; confirm: string }
 
-export interface CategoryItem { icon: IconName; title: string; text: string }
+export interface CategoryItem { icon: IconName; title: string; text: string; image?: string | StaticImageData }
 export interface LocalData {
   eyebrow: string; h2: string; intro: string; categories: CategoryItem[];
   areasIntro: string; areas: string[]; confirm: string;

@@ -276,7 +276,7 @@ export const mississaugaCityData: CityPageData = {
           "We improve your Business Profile, local pages and listings.",
         whatItShouldImprove: "Google Maps visibility and organic calls",
         ctaLabel: "Get found on Maps",
-        href: "/local-seo",
+        href: "/canada/mississauga/seo",
       },
       {
         id: "tracking-cro",
@@ -389,7 +389,7 @@ export const mississaugaCityData: CityPageData = {
           "We improve your Business Profile, local pages and listings.",
         image: seoImg,
         imageAlt: "Local SEO in Mississauga",
-        href: "/local-seo",
+        href: "/canada/mississauga/seo",
         ctaLabel: "Get found on Maps",
       },
       {

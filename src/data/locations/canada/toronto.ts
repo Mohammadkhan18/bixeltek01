@@ -276,7 +276,7 @@ export const torontoCityData: CityPageData = {
           "Map-pack and organic visibility for the neighbourhoods you serve, including multilingual and technical SEO.",
         whatItShouldImprove: "Neighbourhood map rankings and organic leads",
         ctaLabel: "SEO services",
-        href: "/toronto/seo-services",
+        href: "/canada/toronto/seo",
       },
       {
         id: "cro",
@@ -389,7 +389,7 @@ export const torontoCityData: CityPageData = {
           "Map-pack and organic visibility for the neighbourhoods you serve, including multilingual and technical SEO.",
         image: seoImg,
         imageAlt: "SEO services in Toronto",
-        href: "/toronto/seo-services",
+        href: "/canada/toronto/seo",
         ctaLabel: "SEO services",
       },
       {
