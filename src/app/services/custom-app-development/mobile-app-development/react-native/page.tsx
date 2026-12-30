@@ -27,7 +27,6 @@ import {
   ServiceScopeSection,
   ServiceSuitabilitySection,
   ServiceUseCaseSection,
-  ServiceContentPanels,
   ServiceProcess,
   ServiceTechnologySection,
   ServiceWhyChooseUs,
@@ -39,6 +38,7 @@ import {
 
 import type { TechnologyItem } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";
@@ -233,7 +233,7 @@ export default function ReactNativeAppDevelopmentPage() {
       />
 
       {/* 08 Key Architectural & Engineering Decisions */}
-      <ServiceContentPanels
+      <EcommerceBuyerExperienceSection
         id="react-native-decisions"
         eyebrow="ENGINEERING & IMPLEMENTATION DECISIONS"
         h2="Key Architectural Choices to Resolve Early"
@@ -242,9 +242,7 @@ export default function ReactNativeAppDevelopmentPage() {
           title: item.title,
           description: `${item.context} ${item.consideration}`,
         }))}
-        image={decisionsImg}
-        imageAlt="Evaluating mobile architecture, backend readiness, and React Native implementation choices"
-        direction="right"
+        icon={<SiReact className="h-7 w-7" aria-hidden="true" />}
         supportingNote="We resolve these questions during discovery so that delivery proceeds with clear technical boundaries."
         supportingLink={{
           text: "Compare General Mobile App Options",
@@ -302,6 +300,8 @@ export default function ReactNativeAppDevelopmentPage() {
         h2="Connected Engineering & Digital Capabilities"
         intro="Explore related engineering capabilities depending on whether your product requires browser applications, mobile strategy, or commerce foundations."
         cards={reactNativeRelatedServices}
+        headerClassName="max-w-5xl"
+        titleClassName="lg:whitespace-nowrap"
       />
 
       {/* 15 Frequently Asked Questions */}

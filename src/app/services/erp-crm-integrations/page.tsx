@@ -20,15 +20,15 @@ import {
   ServiceHero,
   ServiceOverviewSection,
   ServiceScopeSection,
-  ServiceContentPanels,
   ServiceProcess,
   ServiceWhyChooseUs,
-  ServicePostLaunchSection,
   ServiceRelatedServices,
   ServiceFAQ,
   ServiceFinalCTA,
 } from "@/components/services/common";
 import AutomationSystemsSection from "@/components/services/automation/AutomationSystemsSection";
+import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
+import ErpObservabilityInfographic from "@/components/services/erp/ErpObservabilityInfographic";
 
 import { BookingModalProvider } from "@/components/Common/BookingModalContext";
 import { Header } from "@/components/navbar/Header";
@@ -147,6 +147,7 @@ export default function ErpCrmIntegrationsPage() {
           intro="We engineer integrations around your exact data ownership rules—connecting front-office customer touchpoints with back-office inventory, fulfillment, and accounting."
           cards={erpCrmScope}
           scopeNote="Every integration starts with schema mapping and source-of-truth rules before a single connector is written."
+          centerHeader
         />
 
         <ServiceRelatedServices
@@ -164,17 +165,16 @@ export default function ErpCrmIntegrationsPage() {
           intro="Whether you run SAP, Oracle NetSuite, or ERPNext, we bridge your ERP with CRM pipelines, ecommerce storefronts, payment gateways, and internal tools."
           cards={erpCrmSystems}
           supportingNote="Clean boundaries between platforms prevent brittle point-to-point dependencies and simplify future upgrades."
+          centerHeader
         />
 
-        <ServiceContentPanels
+        <EcommerceBuyerExperienceSection
           id="data-flow"
           eyebrow="DATA-FLOW ARCHITECTURE"
           h2="How Every Record Moves: Extract, Validate, Sync, and Monitor"
           intro="Reliable integrations treat every sync event as an auditable transaction—from initial trigger through transformation, ERP commit, and retry handling."
           panels={erpCrmDataFlowPanels}
-          image={dashboardImg}
-          imageAlt="ERP and CRM data flow pipeline and monitoring"
-          direction="right"
+          icon={<Workflow className="h-7 w-7" aria-hidden="true" />}
           supportingNote="Trigger / Extract -> Transform / Validate -> ERP / CRM Sync -> Monitoring / Retries."
         />
 
@@ -193,19 +193,14 @@ export default function ErpCrmIntegrationsPage() {
 
         <ServiceWhyChooseUs id="why-bixeltek" data={erpCrmWhyChoose} />
 
-        <ServicePostLaunchSection
+        <ErpObservabilityInfographic
           id="post-launch"
           eyebrow={erpCrmPostLaunch.eyebrow}
           h2={erpCrmPostLaunch.h2}
           intro={erpCrmPostLaunch.intro}
-          items={erpCrmPostLaunch.points}
-          image={postLaunchImg}
+          points={erpCrmPostLaunch.points}
           ctaText="Plan Your Integration"
           ctaHref="#plan-project"
-          browserUrl="ops.bixeltek.com/erp-sync-telemetry"
-          statusText="Sync Health Active"
-          badgeSubtitle="Observability & Retries"
-          badgeTitle="Idempotent Payloads · Audit Logs"
         />
 
         <ServiceFAQ

@@ -44,6 +44,7 @@ import {
 import type { PlatformOptionCardItem } from "@/components/services/common/ServicePlatformSection";
 import type { TechnologyItem } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import MobileStackHubSection from "@/components/services/custom-app/MobileStackHubSection";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";
@@ -286,6 +287,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         eyebrow="WHEN IT MAKES SENSE"
         h2="When a Custom App Makes Sense"
         intro="Custom app development makes sense when off-the-shelf tools or spreadsheets slow your team down and users need dedicated workflows."
+        singleLineHeading
         cards={[
           {
             title: "Off-the-Shelf Software Doesn't Fit How You Work",
@@ -338,19 +340,18 @@ export default function WebMobileAppDevelopmentPillarPage() {
         h2="Custom Apps We Build: Internal Tools, Portals and Mobile Apps"
         intro="Web and mobile apps for your team, your customers and your partners."
         cards={applicationDevelopmentScope}
+        centerHeader
       />
 
       {/* 08B Mobile App Development: Flutter, React Native or Native */}
-      <ServiceContentPanels
+      <MobileStackHubSection
         id="mobile-frameworks"
         eyebrow={mobileFrameworksData.eyebrow}
         h2={mobileFrameworksData.h2}
         intro={mobileFrameworksData.intro}
         panels={mobileFrameworksData.panels}
-        image={mobileAppImg}
-        imageAlt="Flutter, React Native and native iOS/Android mobile app development"
-        direction="left"
         supportingLink={mobileFrameworksData.supportingLink}
+        singleLineTitle
       />
 
       {/* 08C Apps We Have Built */}
@@ -414,6 +415,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         intro={appSecurityHostingData.intro}
         cards={appSecurityHostingData.cards}
         supportingNote={appSecurityHostingData.supportingNote}
+        centerHeader
       />
 
       {/* 09 Delivery Process (How We Work) */}
@@ -440,6 +442,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         ctaText="Need tailored architecture advice, API integration, or multi-platform planning?"
         ctaButtonText="Get In Touch"
         ctaHref="#final-cta"
+        singleLineTitle
       />
 
       {/* 11 Why Bixeltek */}

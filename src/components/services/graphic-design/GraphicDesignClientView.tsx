@@ -141,6 +141,7 @@ export default function GraphicDesignClientView({
           ctaText="Book a 1-on-1 Consultation"
           ctaVariant="purple"
           onCtaClick={handleOpenBooking}
+          centerHeader
         />
 
         {/* 08 Key Architectural & Design Decisions */}
@@ -190,6 +191,7 @@ export default function GraphicDesignClientView({
             description: `${p.description} Deliverable: ${p.deliverable}`,
           }))}
           supportingParagraph="We test readability, message hierarchy, and brand consistency across target formats before preparing final production artwork."
+          titleClassName="xl:whitespace-nowrap xl:text-[42px]"
         />
 
         {/* 13 Why Bixeltek */}
@@ -222,6 +224,8 @@ export default function GraphicDesignClientView({
           h2="Connected Creative & Digital Capabilities"
           intro="Graphic design works hand-in-hand with web design, ecommerce development, search advertising, and conversion tracking."
           cards={relatedServices}
+          headerClassName="max-w-5xl"
+          titleClassName="lg:whitespace-nowrap"
         />
 
         {/* 16 Frequently Asked Questions */}

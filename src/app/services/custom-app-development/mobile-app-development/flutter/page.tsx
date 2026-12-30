@@ -27,7 +27,6 @@ import {
   ServiceScopeSection,
   ServiceSuitabilitySection,
   ServiceUseCaseSection,
-  ServiceContentPanels,
   ServiceProcess,
   ServiceTechnologySection,
   ServiceWhyChooseUs,
@@ -39,6 +38,7 @@ import {
 
 import type { TechnologyItem } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";
@@ -230,9 +230,10 @@ export default function FlutterAppDevelopmentPage() {
         intro="We build purposeful Flutter applications across iOS and Android, scoped around your users' actual workflows, device capabilities and backend requirements."
         cards={flutterScope}
         scopeNote="Every engagement is scoped around your product's specific needs, API readiness, offline requirements, and operational responsibilities."
+        centerHeader
       />
 
-      <ServiceContentPanels
+      <EcommerceBuyerExperienceSection
         id="flutter-decisions"
         eyebrow="ENGINEERING & IMPLEMENTATION DECISIONS"
         h2="Key Architectural Choices to Resolve Early"
@@ -241,9 +242,7 @@ export default function FlutterAppDevelopmentPage() {
           title: item.title,
           description: `${item.context} ${item.consideration}`,
         }))}
-        image={flutterDecisionsImg}
-        imageAlt="Evaluating mobile architecture, backend readiness, and Flutter implementation choices"
-        direction="right"
+        icon={<SiFlutter className="h-7 w-7" aria-hidden="true" />}
         supportingNote="We resolve these questions during discovery so that delivery proceeds with clear technical boundaries."
         supportingLink={{
           text: "Compare General Mobile App Options",
@@ -263,6 +262,7 @@ export default function FlutterAppDevelopmentPage() {
         }))}
         badgeLabel="Application Workflow"
         examplesTitle="Success Signal"
+        centerHeader
       />
 
       {/* 10 Delivery Process */}

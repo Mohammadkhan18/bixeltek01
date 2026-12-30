@@ -12,7 +12,6 @@ import {
   ServiceOverviewSection,
   ServiceScopeSection,
   ServiceInvestment,
-  ServiceContentPanels,
   ServiceProcess,
   ServiceWhyChooseUs,
   ServicePostLaunchSection,
@@ -24,6 +23,8 @@ import {
 
 // Dedicated Supporting Components for Structured Content
 import AppSystemsSection from "@/components/services/app-development/AppSystemsSection";
+import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
+import { Smartphone } from "lucide-react";
 
 // Layout & Trust Components
 import { Header } from "@/components/navbar/Header";
@@ -158,6 +159,8 @@ export default function MobileAppClientView({
           ctaText="Discuss My App"
           ctaVariant="purple"
           onCtaClick={handleOpenBooking}
+          centerHeader
+          titleClassName="lg:whitespace-nowrap"
         />
 
         <ServiceUseCaseSection
@@ -168,6 +171,7 @@ export default function MobileAppClientView({
           cards={useCases}
           badgeLabel="App Type"
           examplesTitle="Common Applications"
+          centerHeader
         />
 
         {/* 10 Systems & Integrations */}
@@ -192,16 +196,14 @@ export default function MobileAppClientView({
         />
 
         {/* 11 Mobile Experience */}
-        <ServiceContentPanels
+        <EcommerceBuyerExperienceSection
           id="mobile-experience"
           eyebrow={experienceSection.eyebrow}
           h2={experienceSection.h2}
           intro={experienceSection.intro}
           panels={experienceSection.points}
-          image={experienceImg}
-          imageAlt="Real-world mobile experience and performance considerations"
+          icon={<Smartphone className="h-7 w-7" aria-hidden="true" />}
           supportingNote="Engineered for real mobile ergonomics: one-handed use, background transitions, offline resiliency, and responsive data flows."
-          direction="right"
         />
 
         {/* 12 Our Process (How We Work) */}

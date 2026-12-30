@@ -42,7 +42,7 @@ import TechnologiesSection, {
   TechnologyItem,
 } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
-import { BuildDeliveryAndInclusions } from "@/components/pillar";
+import WebDesignDeliveryTimeline from "@/components/WebDesign/preview/WebDesignDeliveryTimeline";
 
 // Assets
 import webdevCorporateImg from "@/assets/webdev-corporate-image.jpg";
@@ -292,7 +292,7 @@ export default function WebDesignPreviewPage() {
       <WebDesignProcessPreview />
 
       {/* 16b Delivery Timelines, Standard Inclusions & Hosting */}
-      <BuildDeliveryAndInclusions
+      <WebDesignDeliveryTimeline
         timelines={[
           {
             duration: "14 days",

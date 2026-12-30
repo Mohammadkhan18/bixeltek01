@@ -44,6 +44,7 @@ export interface ServiceScopeSectionProps {
   ctaVariant?: "blue" | "purple" | "dark";
   onCtaClick?: () => void;
   headerLayout?: ServiceHeaderLayout;
+  centerHeader?: boolean;
   headerClassName?: string;
   titleClassName?: string;
   introClassName?: string;
@@ -93,6 +94,7 @@ function SectionHeader({
   ctaVariant = "blue",
   onCtaClick,
   headerLayout = "default",
+  centerHeader = false,
   headerClassName = "",
   titleClassName = "",
   introClassName = "",
@@ -109,6 +111,7 @@ function SectionHeader({
   ctaVariant?: "blue" | "purple" | "dark";
   onCtaClick?: () => void;
   headerLayout?: ServiceHeaderLayout;
+  centerHeader?: boolean;
   headerClassName?: string;
   titleClassName?: string;
   introClassName?: string;
@@ -177,6 +180,44 @@ function SectionHeader({
   const isReversed = headerLayout === "split-reversed";
 
   if (!isSplit) {
+    if (centerHeader) {
+      return (
+        <div className={`max-w-5xl mx-auto text-center ${className} ${headerClassName}`}>
+          <div
+            className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-poppins font-semibold uppercase tracking-wider mb-4 ${
+              dark
+                ? "bg-blue-950/50 border-blue-500/30 text-blue-400"
+                : "bg-blue-50 border-blue-200 text-blue-600"
+            }`}
+          >
+            <span
+              className={`w-1.5 h-1.5 rounded-full ${dark ? "bg-blue-400" : "bg-blue-600"}`}
+            />
+            <span>{eyebrow}</span>
+          </div>
+          <h2
+            className={`text-3xl md:text-4xl lg:text-5xl font-bold font-inter tracking-tight leading-[1.15] mb-5 ${titleClassName} ${
+              dark ? "text-white" : "text-[#08080C]"
+            }`}
+          >
+            {h2}
+          </h2>
+          <p
+            className={`max-w-3xl mx-auto text-base md:text-lg font-poppins leading-relaxed ${introClassName} ${
+              dark ? "text-gray-300" : "text-gray-700"
+            }`}
+          >
+            {intro}
+          </p>
+          {resolvedCta && (
+            <div className="mt-8 flex justify-center">
+              {renderCtaBtn()}
+            </div>
+          )}
+        </div>
+      );
+    }
+
     // Default layout: Eyebrow, H2, and Intro on Left; CTA on Right
     return (
       <div

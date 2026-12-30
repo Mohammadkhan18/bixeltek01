@@ -29,7 +29,6 @@ import {
   ServiceProblemSection,
   ServiceScopeSection,
   ServicePlatformSection,
-  ServiceContentPanels,
   ServiceSystemCards,
   ServiceSelectedWork,
   ServiceInvestment,
@@ -50,6 +49,8 @@ import TechnologiesSection, {
   TechnologyItem,
 } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
+import EcommerceTimelineSection from "@/components/services/ecommerce/EcommerceTimelineSection";
 
 // Global Layout & Trust Components
 import { Header } from "@/components/navbar/Header";
@@ -232,13 +233,15 @@ export default function EcommerceDevelopmentPage() {
       />
 
       {/* 06 Related Services */}
-        <ServiceRelatedServices
+      <ServiceRelatedServices
         id="related-services"
         eyebrow={ecommerceRelatedServicesPreviewData.eyebrow}
         h2={ecommerceRelatedServicesPreviewData.h2}
         intro={ecommerceRelatedServicesPreviewData.intro}
         cards={ecommerceRelatedServicesPreviewData.cards}
         gridCols={4}
+        headerClassName="max-w-5xl"
+        titleClassName="lg:whitespace-nowrap"
       />
 
       {/* 07 Platforms */}
@@ -248,6 +251,7 @@ export default function EcommerceDevelopmentPage() {
         h2={ecommercePlatformsPreviewData.h2}
         intro={ecommercePlatformsPreviewData.intro}
         cards={ecommercePlatformsPreviewData.cards}
+        centerHeader
       />
 
       {/* 08 Services Scope */}
@@ -257,16 +261,17 @@ export default function EcommerceDevelopmentPage() {
         h2={ecommerceScopePreviewData.h2}
         intro={ecommerceScopePreviewData.intro}
         cards={ecommerceScopePreviewData.cards}
+        centerHeader
+        titleClassName="lg:whitespace-nowrap"
       />
 
       {/* 09 Store Experience (Buyer Journey Panels) */}
-      <ServiceContentPanels
+      <EcommerceBuyerExperienceSection
         id="experience"
         eyebrow={storeExperiencePreviewData.eyebrow}
         h2={storeExperiencePreviewData.h2}
         intro={storeExperiencePreviewData.intro}
         panels={storeExperiencePreviewData.panels}
-        image={storeExperiencePreviewData.image}
       />
 
       {/* 10 Connected Business Systems */}
@@ -276,17 +281,16 @@ export default function EcommerceDevelopmentPage() {
         h2={connectedSystemsPreviewData.h2}
         intro={connectedSystemsPreviewData.intro}
         cards={connectedSystemsPreviewData.cards}
+        centerHeader
       />
 
       {/* 10B Timelines, Inclusions & Platform Migration */}
-      <ServiceContentPanels
+      <EcommerceTimelineSection
         id="timeline-inclusions"
         eyebrow={ecommerceTimelineAndMigrationData.eyebrow}
         h2={ecommerceTimelineAndMigrationData.h2}
         intro={ecommerceTimelineAndMigrationData.intro}
         panels={ecommerceTimelineAndMigrationData.panels}
-        image={ecommercePostLaunchPreviewData.image}
-        direction="right"
         supportingLink={ecommerceTimelineAndMigrationData.supportingLink}
       />
 
@@ -354,6 +358,7 @@ export default function EcommerceDevelopmentPage() {
         h2={ecommerceBusinessMarkets.h2}
         intro={ecommerceBusinessMarkets.intro}
         cards={ecommerceBusinessMarkets.cards}
+        singleLineTitle
       />
 
       {/* 15 FAQs */}
