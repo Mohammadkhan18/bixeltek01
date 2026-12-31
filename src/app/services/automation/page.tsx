@@ -104,8 +104,6 @@ export default function AutomationServicesPage() {
           layers={automateCapabilities.map((c) => ({ label: c.label, title: c.title }))}
         />
 
-        <ClientTrustMarquee />
-
         {/* 02. Overview: What Business Automation Means */}
         <PillarOverview
           id="overview"
@@ -166,6 +164,7 @@ export default function AutomationServicesPage() {
           ]}
         />
 
+
         {/* 02c. Automation Problems We Fix */}
         <ServiceRelatedServices
           id="problems-we-fix"
@@ -213,6 +212,9 @@ export default function AutomationServicesPage() {
           intro="Explore each automation area to see the systems we connect, how we eliminate manual handoffs, and where each workflow links."
           capabilities={capabilities}
         />
+
+        <ClientTrustMarquee />
+
 
         {/* 04. Connected Systems: Systems We Connect */}
         <PillarConnected

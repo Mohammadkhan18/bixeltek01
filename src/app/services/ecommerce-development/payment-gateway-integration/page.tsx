@@ -199,9 +199,6 @@ export default function PaymentGatewayIntegrationPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Commercial & Architectural Purpose */}
       <ServiceOverviewSection
         id="payment-integration-overview"
@@ -226,6 +223,7 @@ export default function PaymentGatewayIntegrationPage() {
         gridCols={2}
       />
 
+
       {/* 05b Gateways by Region */}
       <ServiceSystemCards
         id="payment-gateways-by-region"
@@ -246,6 +244,10 @@ export default function PaymentGatewayIntegrationPage() {
         emptyStateCtaText="See All Case Studies"
         emptyStateCtaHref="/case-studies"
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 05d How Much Does Payment Gateway Integration Cost? */}
       <ServiceInvestment

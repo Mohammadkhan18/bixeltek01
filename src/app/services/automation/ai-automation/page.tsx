@@ -196,9 +196,6 @@ export default function AIAutomationPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Architectural Purpose */}
       <ServiceOverviewSection
         id="ai-automation-overview"
@@ -222,6 +219,7 @@ export default function AIAutomationPage() {
         cards={aiAutomationProblems}
         gridCols={3}
       />
+
 
 
       {/* 07 Scope / What We Build */}
@@ -254,6 +252,10 @@ export default function AIAutomationPage() {
           destination: "/services/automation",
         }}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 Intelligent Workflow Use Cases */}
       <ServiceUseCaseSection

@@ -202,8 +202,6 @@ export default function StrapiDevelopmentPage() {
         visualTagTitle="Content Models · APIs · Next.js"
       />
 
-      <ClientTrustMarquee />
-
       <ServiceOverviewSection
         id="strapi-overview"
         eyebrow={strapiOverview.eyebrow}
@@ -227,6 +225,7 @@ export default function StrapiDevelopmentPage() {
         emptyStateCtaHref="/case-studies"
       />
 
+
       <ServiceProblemSection
         id="strapi-challenges"
         eyebrow="PROBLEMS WE FIX"
@@ -244,6 +243,9 @@ export default function StrapiDevelopmentPage() {
         intro="Setup, content modelling, Next.js or React frontends, APIs, previews, permissions, integrations, migrations and hosting."
         cards={strapiScope}
       />
+
+      <ClientTrustMarquee />
+
 
       {/* 09 Practical Strapi Use Cases */}
       {strapiUseCases && (

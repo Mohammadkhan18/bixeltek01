@@ -38,11 +38,13 @@ export default function WhatsAppMarketingPage() {
   return (
     <main>
       <Hero />
-      <ClientTrustMarquee />
       <WhatsAppIntroduction/>
       <ValueProps/>
+
       <LifecycleAccordion/>
       <WhatsAppUseCases/>
+
+      <ClientTrustMarquee />
       <LeadGeneration/>
       <ConversationalSalesThread/>
       <WhatsAppCampaigns/>

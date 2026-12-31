@@ -126,8 +126,6 @@ export default function ErpCrmIntegrationsPage() {
           visualImage={heroImg}
         />
 
-        <ClientTrustMarquee />
-
         <ServiceOverviewSection
           id="overview"
           eyebrow={erpCrmOverview.eyebrow}
@@ -150,6 +148,7 @@ export default function ErpCrmIntegrationsPage() {
           centerHeader
         />
 
+
         <ServiceRelatedServices
           id="related-services"
           eyebrow="CONNECTED CAPABILITIES"
@@ -167,6 +166,9 @@ export default function ErpCrmIntegrationsPage() {
           supportingNote="Clean boundaries between platforms prevent brittle point-to-point dependencies and simplify future upgrades."
           centerHeader
         />
+
+        <ClientTrustMarquee />
+
 
         <EcommerceBuyerExperienceSection
           id="data-flow"

@@ -275,9 +275,9 @@ export default function MobileDevelopmentPage() {
   return (
     <div className="bg-black text-white min-h-screen font-sans overflow-x-hidden">
       <AppDevHero/>
-      <ClientTrustMarquee />
        <WhyAppDevMatter whyMatters={whyMatters} /> 
        <HowAppWorksForBrand/>
+
       <ServiceAppDevSection
         heading="What We Build"
         spanText="Our Mobile Development Services"
@@ -293,6 +293,8 @@ export default function MobileDevelopmentPage() {
           href: "mailto:hello@bixeltek.com",
         }}
       />
+
+      <ClientTrustMarquee />
       <TechStackSlider/>
       <CustomSolutionsSection/>
       <DynamicIndustrySection

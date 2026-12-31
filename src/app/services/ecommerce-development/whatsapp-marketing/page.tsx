@@ -38,11 +38,13 @@ export default function EcommerceWhatsAppMarketingPage() {
   return (
     <main>
       <Hero />
-      <ClientTrustMarquee />
       <ValueProps />
       <UseCaseCards />
+
       <PainPoints />
       <ProcessTimeline/>
+
+      <ClientTrustMarquee />
       <GrowthChecklist />
       <WhyItConverts />
       <AiAndChatbots />

@@ -45,6 +45,7 @@ import type { PlatformOptionCardItem } from "@/components/services/common/Servic
 import type { TechnologyItem } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 import MobileStackHubSection from "@/components/services/custom-app/MobileStackHubSection";
+import CustomAppWhatWeBuildSection from "@/components/services/app-development/CustomAppWhatWeBuildSection";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";
@@ -264,9 +265,6 @@ export default function WebMobileAppDevelopmentPillarPage() {
         visualTagTitle="Web · Mobile · Cloud Systems"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 What Application Development Means (Overview) */}
       <ServiceOverviewSection
         id="application-development-overview"
@@ -313,6 +311,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         gridCols={2}
       />
 
+
       {/* 06 Architecture & Approach Decisions (Editorial Split) */}
       <ServiceContentPanels
         id="application-approach"
@@ -334,14 +333,17 @@ export default function WebMobileAppDevelopmentPillarPage() {
       />
 
       {/* 08 Application Capabilities (Apps We Build) */}
-      <ServiceScopeSection
+      <CustomAppWhatWeBuildSection
         id="application-capabilities"
         eyebrow="WHAT WE BUILD"
         h2="Custom Apps We Build: Internal Tools, Portals and Mobile Apps"
         intro="Web and mobile apps for your team, your customers and your partners."
         cards={applicationDevelopmentScope}
-        centerHeader
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 08B Mobile App Development: Flutter, React Native or Native */}
       <MobileStackHubSection

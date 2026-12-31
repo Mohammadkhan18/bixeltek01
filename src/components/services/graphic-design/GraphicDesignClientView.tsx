@@ -103,9 +103,6 @@ export default function GraphicDesignClientView({
           visualImage={heroImg}
         />
 
-        {/* 03 Client Trust Marquee */}
-        <ClientTrustMarquee />
-
         {/* 04 Overview / Purpose-Led Design */}
         <ServiceOverviewSection
           id="graphic-design-overview"
@@ -129,6 +126,7 @@ export default function GraphicDesignClientView({
           cards={problems}
           gridCols={3}
         />
+
 
         {/* 07 Scope / Deliverable Families with Dynamic Booking Calendar CTA */}
         <ServiceScopeSection
@@ -163,6 +161,10 @@ export default function GraphicDesignClientView({
             destination: "#final-cta",
           }}
         />
+
+        {/* 03 Client Trust Marquee */}
+        <ClientTrustMarquee />
+
 
         {/* 09 Practical Use Cases */}
         <ServiceUseCaseSection

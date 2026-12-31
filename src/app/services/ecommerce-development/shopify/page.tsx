@@ -201,9 +201,6 @@ export default function ShopifyDevelopmentPage() {
         visualTagTitle="Theme Customization · Integrations · Migration"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       <ServiceOverviewSection
         id="shopify-overview"
         eyebrow={shopifyOverview.eyebrow}
@@ -227,6 +224,7 @@ export default function ShopifyDevelopmentPage() {
         emptyStateCtaHref="/case-studies"
       />
 
+
       {/* 05 Shopify Problems We Fix */}
       <ServiceProblemSection
         id="shopify-challenges"
@@ -245,6 +243,10 @@ export default function ShopifyDevelopmentPage() {
         intro="Store setup, theme customization, custom sections, migrations, integrations and SEO-ready builds."
         cards={shopifyScope}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 10 Practical Shopify Use Cases */}
       {shopifyUseCases && (

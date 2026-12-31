@@ -161,8 +161,6 @@ export default function WooCommerceDevelopmentPage() {
         visualTagTitle="Custom Themes · Integrations · Speed"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
       {/* 05 Overview Section */}
       <ServiceOverviewSection
         id="woocommerce-overview"
@@ -203,6 +201,10 @@ export default function WooCommerceDevelopmentPage() {
         intro="Store builds, theme work, catalogue setup, payments and shipping, integrations, speed fixes and migrations."
         cards={woocommerceCapabilities}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 Practical WooCommerce Use Cases */}
       {woocommerceUseCases && (

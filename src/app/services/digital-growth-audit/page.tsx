@@ -197,9 +197,6 @@ export default function DigitalGrowthAuditPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Purpose-Led Audit */}
       <ServiceOverviewSection
         id="digital-growth-audit-overview"
@@ -223,6 +220,7 @@ export default function DigitalGrowthAuditPage() {
         cards={digitalGrowthAuditProblems}
         gridCols={3}
       />
+
 
       {/* 06 Scope / What We Review */}
       <ServiceScopeSection
@@ -254,6 +252,10 @@ export default function DigitalGrowthAuditPage() {
           destination: "/services/analytics-tracking",
         }}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 How It Works (Audit Process) */}
       <ServiceProcess

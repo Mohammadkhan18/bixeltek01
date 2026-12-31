@@ -92,8 +92,6 @@ export default function BuildPillarPage() {
           backgroundImage={buildImages.heroBackground}
           layers={buildCapabilities.map((c) => ({ label: c.label, title: c.title }))}
         />
-        <ClientTrustMarquee />
-
         {/* gray, image on the left */}
         <PillarOverview
           {...buildOverview}
@@ -155,6 +153,7 @@ export default function BuildPillarPage() {
           ]}
         />
 
+
         {/* white, expanding colour panels (all text/links present in DOM on load) */}
         <PillarCapabilities
           eyebrow="WHAT WE BUILD"
@@ -165,6 +164,9 @@ export default function BuildPillarPage() {
 
         {/* black, hub diagram (focused on ERP, CRM, payment & API integrations) */}
         <PillarConnected {...buildIntegrationSection} />
+
+        <ClientTrustMarquee />
+
 
         {/* Which Platform Fits Your Project comparison (with linked rows) */}
         <PillarPlatformComparison {...buildPlatformComparison} />

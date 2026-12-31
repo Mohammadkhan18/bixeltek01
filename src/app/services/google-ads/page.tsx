@@ -208,9 +208,6 @@ export default function GoogleAdsPreviewPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview Section (What is Google Ads) */}
       <ServiceOverviewSection
         id="overview"
@@ -279,6 +276,7 @@ export default function GoogleAdsPreviewPage() {
         />
       </div>
 
+
       {/* 05 Problem Section (Shared Common Component) */}
       <ServiceProblemSection
         id="challenges"
@@ -290,6 +288,10 @@ export default function GoogleAdsPreviewPage() {
 
       {/* 07 Management Scope */}
       <ManagementScopePreview />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 08 Related Services Section */}
       <ServiceRelatedServices

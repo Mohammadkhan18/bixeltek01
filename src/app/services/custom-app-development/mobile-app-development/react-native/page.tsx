@@ -196,9 +196,6 @@ export default function ReactNativeAppDevelopmentPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview */}
       <ServiceOverviewSection
         id="react-native-overview"
@@ -221,6 +218,7 @@ export default function ReactNativeAppDevelopmentPage() {
         cards={reactNativeProblems}
         gridCols={3}
       />
+
 
       {/* 06 Capabilities / Scope */}
       <ServiceScopeSection
@@ -249,6 +247,10 @@ export default function ReactNativeAppDevelopmentPage() {
           destination: "/services/custom-app-development/mobile-app-development",
         }}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 Product Use Cases */}
       <ServiceUseCaseSection

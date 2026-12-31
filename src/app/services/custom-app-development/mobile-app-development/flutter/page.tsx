@@ -197,9 +197,6 @@ export default function FlutterAppDevelopmentPage() {
         visualImage={flutterHeroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       <ServiceOverviewSection
         id="flutter-overview"
         eyebrow={flutterOverview.eyebrow}
@@ -221,6 +218,7 @@ export default function FlutterAppDevelopmentPage() {
         cards={flutterProblems}
         gridCols={3}
       />
+
 
       {/* 06 Capabilities / Scope */}
       <ServiceScopeSection
@@ -249,6 +247,10 @@ export default function FlutterAppDevelopmentPage() {
           destination: "/services/custom-app-development/mobile-app-development",
         }}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       <ServiceUseCaseSection
         id="flutter-use-cases"

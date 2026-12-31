@@ -296,7 +296,6 @@ export default function PdplConsultingPage() {
   return (
     <div className="bg-black text-white min-h-screen font-sans overflow-x-hidden">
       <PdplHero />
-      <ClientTrustMarquee />
       <WhyPdplMatters whyMatters={whyMatters} />
       <ComplianceSnapshot />
 
@@ -316,6 +315,9 @@ export default function PdplConsultingPage() {
           href: "mailto:hello@bixeltek.com",
         }}
       />
+
+      <ClientTrustMarquee />
+
 
       <TechStackSlider />
       <PdplCustomSolutions />

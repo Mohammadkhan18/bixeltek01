@@ -200,9 +200,6 @@ export default function ContentCreationPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Purpose-Led Production */}
       <ServiceOverviewSection
         id="content-creation-overview"
@@ -226,6 +223,7 @@ export default function ContentCreationPage() {
         cards={contentCreationProblems}
         gridCols={3}
       />
+
 
 
       {/* 07 Scope / Deliverable Families */}
@@ -258,6 +256,10 @@ export default function ContentCreationPage() {
           destination: "#final-cta",
         }}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 Practical Use Cases */}
       <ServiceUseCaseSection

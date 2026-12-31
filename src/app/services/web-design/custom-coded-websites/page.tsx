@@ -103,8 +103,6 @@ export default function CustomCodedWebsitesPage() {
         visualTagTitle="Next.js · React · Headless CMS"
       />
 
-      <ClientTrustMarquee />
-
       {/* 2. What a custom-coded website is */}
       <ServiceOverviewSection
         id="what-is-custom-coded"
@@ -126,6 +124,7 @@ export default function CustomCodedWebsitesPage() {
         cards={customCodedProblems.cards}
         gridCols={3}
       />
+
 
       {/* 4. Custom, hybrid or headless */}
       <ChooseYourBuildSection
@@ -152,6 +151,9 @@ export default function CustomCodedWebsitesPage() {
         emptyStateCtaText="See All Case Studies"
         emptyStateCtaHref="/case-studies"
       />
+
+      <ClientTrustMarquee />
+
 
       {/* 6. How much it costs */}
       <ServiceInvestment

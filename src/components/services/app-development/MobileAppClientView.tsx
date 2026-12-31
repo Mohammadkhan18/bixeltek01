@@ -110,9 +110,6 @@ export default function MobileAppClientView({
           visualImage={heroImg}
         />
 
-        {/* 04 Client Trust Marquee */}
-        <ClientTrustMarquee />
-
         {/* 05 What Mobile App Development Actually Means */}
         <ServiceOverviewSection
           id="what-it-means"
@@ -139,6 +136,7 @@ export default function MobileAppClientView({
           emptyStateCtaHref="/case-studies"
         />
 
+
         {/* 06 Problems an App Solves */}
         <ServiceProblemSection
           id="when-you-need-an-app"
@@ -162,6 +160,10 @@ export default function MobileAppClientView({
           centerHeader
           titleClassName="lg:whitespace-nowrap"
         />
+
+        {/* 04 Client Trust Marquee */}
+        <ClientTrustMarquee />
+
 
         <ServiceUseCaseSection
           id="app-types"

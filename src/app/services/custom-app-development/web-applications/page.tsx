@@ -151,9 +151,6 @@ export default function WebApplicationsPage() {
         visualTagTitle="Portals · Dashboards · APIs"
       />
 
-      {/* 02 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 03 What a Web Application Is / Overview */}
       <ServiceOverviewSection
         id="web-app-overview"
@@ -177,6 +174,7 @@ export default function WebApplicationsPage() {
         emptyStateCtaText="See All Case Studies"
         emptyStateCtaHref="/case-studies"
       />
+
 
       {/* 05 Problems a Web App Solves */}
       <PillarModalProvider>
@@ -212,6 +210,10 @@ export default function WebApplicationsPage() {
         intro="Portals, internal tools, workflow systems and dashboards."
         cards={webApplicationsScope}
       />
+
+      {/* 02 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 07 Control Panels & Operational Interfaces */}
       <ServiceContentPanels

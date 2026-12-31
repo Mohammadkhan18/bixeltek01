@@ -126,8 +126,6 @@ export default function SecurityInfrastructurePage() {
           visualImage={heroImg}
         />
 
-        <ClientTrustMarquee />
-
         <ServiceOverviewSection
           id="overview"
           eyebrow={securityInfraOverview.eyebrow}
@@ -150,6 +148,7 @@ export default function SecurityInfrastructurePage() {
           centerHeader
         />
 
+
         <ServiceRelatedServices
           id="related-services"
           eyebrow="CONNECTED CAPABILITIES"
@@ -167,6 +166,9 @@ export default function SecurityInfrastructurePage() {
           supportingNote="Your organization retains full ownership of cloud accounts, domains, DNS, and repositories."
           centerHeader
         />
+
+        <ClientTrustMarquee />
+
 
         <ServiceContentPanels
           id="principles"

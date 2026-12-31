@@ -217,9 +217,6 @@ export default function EcommerceDevelopmentPage() {
         visualImage={ecommerceHeroPreviewData.image}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Why Choose Us */}
       <ServiceWhyChoose data={ecommerceWhyChoosePreviewData} />
 
@@ -231,6 +228,7 @@ export default function EcommerceDevelopmentPage() {
         intro={ecommerceProblemPreviewData.intro}
         cards={ecommerceProblemPreviewData.cards}
       />
+
 
       {/* 06 Related Services */}
       <ServiceRelatedServices
@@ -253,6 +251,10 @@ export default function EcommerceDevelopmentPage() {
         cards={ecommercePlatformsPreviewData.cards}
         centerHeader
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 08 Services Scope */}
       <ServiceScopeSection

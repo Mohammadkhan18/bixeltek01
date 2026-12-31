@@ -132,10 +132,6 @@ export default function ConversionRateOptimizationPage() {
         visualImage={conversionRateOptimizationHero.image}
       />
 
-      {/* Trust Strip Marquee */}
-      <ClientTrustMarquee />
-
-
       {/* 05 What CRO Actually Means (Educational Overview) */}
       {conversionRateOptimizationOverview && (
         <ServiceOverviewSection
@@ -179,6 +175,10 @@ export default function ConversionRateOptimizationPage() {
         buttonText="Get a Free Conversion Review"
         buttonHref="#contact-us"
       />
+
+      {/* Trust Strip Marquee */}
+      <ClientTrustMarquee />
+
 
        <ServiceRelatedServices
         id="related-services"
