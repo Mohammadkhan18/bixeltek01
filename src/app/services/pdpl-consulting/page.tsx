@@ -62,7 +62,7 @@ import WhyChooseUs from "@/components/AppDev/WhyUs";
 import DynamicIndustrySection from "@/components/Common/IndustryCarousel";
 import LocationFaqSection from "@/components/Common/location/LocationFaqSection";
 import LocationProcessSection from "@/components/Common/location/LocationProcessSection";
-import { LogoTicker2 } from "@/components/GoogleAdsCarousel";
+import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import ComplianceSnapshot from "@/components/PDPL/ComplianceSnapshot";
 import PdplHero from "@/components/PDPL/PdlpHero";
 import PdplCustomSolutions from "@/components/PDPL/PdplCustomSolutions";
@@ -296,7 +296,7 @@ export default function PdplConsultingPage() {
   return (
     <div className="bg-black text-white min-h-screen font-sans overflow-x-hidden">
       <PdplHero />
-      <LogoTicker2 />
+      <ClientTrustMarquee />
       <WhyPdplMatters whyMatters={whyMatters} />
       <ComplianceSnapshot />
 

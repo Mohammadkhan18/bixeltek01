@@ -11,7 +11,7 @@ import {
   Smartphone,
   CheckCircle,
 } from "lucide-react";
-import { LogoTicker2 } from "@/components/GoogleAdsCarousel";
+import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import LocationProcessSection from "@/components/Common/location/LocationProcessSection";
 import WebdevTestimonials from "@/components/WebDev/WebDevTestimonials";
 import LocationFaqSection from "@/components/Common/location/LocationFaqSection";
@@ -275,7 +275,7 @@ export default function MobileDevelopmentPage() {
   return (
     <div className="bg-black text-white min-h-screen font-sans overflow-x-hidden">
       <AppDevHero/>
-      <LogoTicker2 />
+      <ClientTrustMarquee />
        <WhyAppDevMatter whyMatters={whyMatters} /> 
        <HowAppWorksForBrand/>
       <ServiceAppDevSection

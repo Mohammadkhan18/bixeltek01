@@ -1,7 +1,7 @@
-﻿"use client";
+"use client";
 
 import React from "react";
-import { Sparkles } from "lucide-react";
+import { Sparkles, CheckCircle2, Clock } from "lucide-react";
 import ContactFromNew from "@/components/ContactFormNew";
 
 export interface TechStackItem {
@@ -68,9 +68,9 @@ export default function ServiceFinalCTA({
 
       {/* Main Content Wrapper */}
       <div className="relative w-full lg:max-w-[90%] mx-auto px-4 sm:px-6 lg:px-8 z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
-          {/* Left Column: Heading & Prop-driven Tech Items */}
-          <div className="lg:col-span-6 space-y-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          {/* Left Column: Heading, Stack & Next Steps */}
+          <div className="lg:col-span-6 space-y-7">
             <div className="space-y-4">
               {/* Eyebrow Badge */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#8C45FF]/30 bg-[#8C45FF]/10 text-neutral-200 text-xs font-poppins font-semibold uppercase tracking-wider">
@@ -140,10 +140,41 @@ export default function ServiceFinalCTA({
               </div>
             </div>
           )}
+
+            {/* Structured Kickoff Strip */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+              {[
+                { step: "01", label: "Scope & Goals Review" },
+                { step: "02", label: "Architecture & Quote" },
+                { step: "03", label: "Sprint Kickoff" },
+              ].map((item) => (
+                <div
+                  key={item.step}
+                  className="flex items-center gap-2.5 px-3.5 py-3 rounded-xl bg-white/[0.03] border border-white/[0.08]"
+                >
+                  <span className="text-[11px] font-poppins font-bold text-[#8C45FF]">
+                    {item.step}
+                  </span>
+                  <span className="text-xs font-poppins font-medium text-neutral-200">
+                    {item.label}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
 
-          {/* Right Column: Lead Form */}
-          <div className="lg:col-span-6 rounded-2xl border border-white/[0.1] bg-white/[0.03] backdrop-blur-md md:p-8 shadow-2xl">
+          {/* Right Column: Structured Lead Form Shell */}
+          <div className="lg:col-span-6 rounded-3xl border border-white/[0.12] bg-white/[0.04] backdrop-blur-md p-2.5 sm:p-3.5 shadow-2xl">
+            <div className="flex items-center justify-between gap-3 px-4 py-3 mb-2 rounded-2xl bg-white/[0.04] border border-white/[0.08]">
+              <div className="flex items-center gap-2 text-xs font-poppins font-semibold text-white">
+                <CheckCircle2 className="w-4 h-4 text-[#8C45FF]" />
+                <span>Project Scope &amp; Inquiry</span>
+              </div>
+              <div className="inline-flex items-center gap-1.5 text-[11px] font-poppins text-emerald-400">
+                <Clock className="w-3.5 h-3.5" />
+                <span>Reply within 24h</span>
+              </div>
+            </div>
             <ContactFromNew />
           </div>
         </div>

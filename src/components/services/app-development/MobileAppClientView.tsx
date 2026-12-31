@@ -11,10 +11,8 @@ import {
   ServiceProblemSection,
   ServiceOverviewSection,
   ServiceScopeSection,
-  ServiceInvestment,
   ServiceProcess,
   ServiceWhyChooseUs,
-  ServicePostLaunchSection,
   ServiceRelatedServices,
   ServiceFAQ,
   ServiceFinalCTA,
@@ -23,6 +21,8 @@ import {
 
 // Dedicated Supporting Components for Structured Content
 import AppSystemsSection from "@/components/services/app-development/AppSystemsSection";
+import MobileAppPricingSection from "@/components/services/app-development/MobileAppPricingSection";
+import MobileAppPostLaunchSection from "@/components/services/app-development/MobileAppPostLaunchSection";
 import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
 import { Smartphone } from "lucide-react";
 
@@ -184,7 +184,7 @@ export default function MobileAppClientView({
         />
 
         {/* 10b How Much Does Mobile App Development Cost? */}
-        <ServiceInvestment
+        <MobileAppPricingSection
           id="investment"
           eyebrow="PRICING"
           h2="How Much Does Mobile App Development Cost?"
@@ -221,13 +221,12 @@ export default function MobileAppClientView({
         />
 
         {/* 16 Post Launch (Beyond the First Release) */}
-        <ServicePostLaunchSection
+        <MobileAppPostLaunchSection
           id="post-launch"
           eyebrow={postLaunch.eyebrow}
           h2={postLaunch.h2}
           intro={postLaunch.intro}
           items={postLaunch.points}
-          image={heroImg}
           ctaText="Discuss My App"
           ctaHref="#plan-project"
         />
@@ -261,6 +260,9 @@ export default function MobileAppClientView({
           eyebrow={finalCta.eyebrow}
           h2={finalCta.h2}
           intro={finalCta.description}
+          sectionSubtitle="Mobile Engineering & Backend Stack"
+          tools={techStack}
+          supportingCopy={finalCta.supportingCopy}
         />
 
         {/* 20 Global Footer */}

@@ -1,4 +1,4 @@
-import { LogoTicker2 } from "@/components/GoogleAdsCarousel";
+import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import ComplianceSection from "@/components/WhatsappEcommerce/ComplianceSection";
 import AiAndChatbots from "@/components/WhatsAppMarketing/AiAndChatbot";
 import ConversationalSalesThread from "@/components/WhatsAppMarketing/ConversationalSales";
@@ -38,7 +38,7 @@ export default function WhatsAppMarketingPage() {
   return (
     <main>
       <Hero />
-      <LogoTicker2 />
+      <ClientTrustMarquee />
       <WhatsAppIntroduction/>
       <ValueProps/>
       <LifecycleAccordion/>
