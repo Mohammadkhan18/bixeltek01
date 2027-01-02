@@ -41,7 +41,7 @@ export const chennaiCityData: CityPageData = {
     title: "Digital Marketing Agency in Chennai | Bixeltek",
     description:
       "Digital marketing agency in Chennai that helps buyers see what you can do: SEO, ads, websites, apps and automation built around your business.",
-    canonicalUrl: "https://bixeltek.com/chennai",
+    canonicalUrl: "https://bixeltek.com/india/chennai",
     breadcrumbLabel: "Chennai",
   },
   hero: {

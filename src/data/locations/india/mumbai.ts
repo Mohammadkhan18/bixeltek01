@@ -41,7 +41,7 @@ export const mumbaiCityData: CityPageData = {
     title: "Digital Marketing Agency in Mumbai | Bixeltek",
     description:
       "Digital marketing agency in Mumbai for brands that need more than clicks: ads, SEO, websites, apps and automation built to win trust and action.",
-    canonicalUrl: "https://bixeltek.com/mumbai",
+    canonicalUrl: "https://bixeltek.com/india/mumbai",
     breadcrumbLabel: "Mumbai",
   },
   hero: {

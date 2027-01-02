@@ -40,7 +40,7 @@ export const torontoCityData: CityPageData = {
     title: "Web Development & Digital Marketing in Toronto | Bixeltek",
     description:
       "Google Partner web development and digital marketing company in Toronto. We build the site, run the ads, then convert and capture every inquiry.",
-    canonicalUrl: "https://bixeltek.com/toronto",
+    canonicalUrl: "https://bixeltek.com/canada/toronto",
     breadcrumbLabel: "Toronto",
   },
   hero: {

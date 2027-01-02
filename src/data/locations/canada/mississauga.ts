@@ -40,7 +40,7 @@ export const mississaugaCityData: CityPageData = {
     title: "Digital Marketing Agency in Mississauga | Bixeltek",
     description:
       "Want more calls from your part of Mississauga? We design your website, run your ads and help you follow up every lead.",
-    canonicalUrl: "https://bixeltek.com/mississauga",
+    canonicalUrl: "https://bixeltek.com/canada/mississauga",
     breadcrumbLabel: "Mississauga",
   },
   hero: {

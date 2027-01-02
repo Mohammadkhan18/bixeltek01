@@ -41,7 +41,7 @@ export const bangaloreCityData: CityPageData = {
     title: "Digital Marketing Agency in Bangalore | Bixeltek",
     description:
       "Looking for a digital marketing agency in Bangalore? Bixeltek brings web development, Google Ads, Meta Ads, SEO, mobile apps and automation together to support measurable business growth.",
-    canonicalUrl: "https://bixeltek.com/bangalore",
+    canonicalUrl: "https://bixeltek.com/india/bangalore",
     breadcrumbLabel: "Bangalore",
   },
   hero: {

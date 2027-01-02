@@ -5,6 +5,52 @@ const nextConfig = {
 
    async redirects() {
     return [
+      // Canonical country/city hubs; keep existing city/service URLs unchanged.
+      {
+        source: '/hyderabad',
+        destination: '/india/hyderabad',
+        statusCode: 301,
+      },
+      {
+        source: '/bangalore',
+        destination: '/india/bangalore',
+        statusCode: 301,
+      },
+      {
+        source: '/chennai',
+        destination: '/india/chennai',
+        statusCode: 301,
+      },
+      {
+        source: '/delhi',
+        destination: '/india/delhi',
+        statusCode: 301,
+      },
+      {
+        source: '/mumbai',
+        destination: '/india/mumbai',
+        statusCode: 301,
+      },
+      {
+        source: '/pune',
+        destination: '/india/pune',
+        statusCode: 301,
+      },
+      {
+        source: '/mississauga',
+        destination: '/canada/mississauga',
+        statusCode: 301,
+      },
+      {
+        source: '/toronto',
+        destination: '/canada/toronto',
+        statusCode: 301,
+      },
+      {
+        source: '/vancouver',
+        destination: '/canada/vancouver',
+        statusCode: 301,
+      },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.bixeltek.com" }],

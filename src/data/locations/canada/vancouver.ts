@@ -40,7 +40,7 @@ export const vancouverCityData: CityPageData = {
     title: "Web Development & Digital Marketing in Vancouver | Bixeltek",
     description:
       "Google Partner web development and digital marketing company in Vancouver. We build the site, run the ads, then convert and capture every inquiry.",
-    canonicalUrl: "https://bixeltek.com/vancouver",
+    canonicalUrl: "https://bixeltek.com/canada/vancouver",
     breadcrumbLabel: "Vancouver",
   },
   hero: {

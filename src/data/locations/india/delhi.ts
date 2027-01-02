@@ -42,7 +42,7 @@ export const delhiCityData: CityPageData = {
     title: "Digital Marketing Agency in Delhi | Bixeltek",
     description:
       "Digital marketing agency in Delhi for better enquiries: Google Ads, Meta Ads, SEO, websites, apps and automation, planned around your business.",
-    canonicalUrl: "https://bixeltek.com/delhi",
+    canonicalUrl: "https://bixeltek.com/india/delhi",
     breadcrumbLabel: "Delhi",
   },
   hero: {
