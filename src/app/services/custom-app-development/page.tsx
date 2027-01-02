@@ -44,6 +44,8 @@ import {
 import type { PlatformOptionCardItem } from "@/components/services/common/ServicePlatformSection";
 import type { TechnologyItem } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import MobileStackHubSection from "@/components/services/custom-app/MobileStackHubSection";
+import CustomAppWhatWeBuildSection from "@/components/services/app-development/CustomAppWhatWeBuildSection";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";
@@ -51,8 +53,8 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
 // Visual Assets
-import heroVisualImg from "@/assets/web-and-mobile.jpg";
-import overviewVisualImg from "@/assets/web-and-mobile-overview.jpg";
+import heroVisualImg from "@/img19.png";
+import overviewVisualImg from "@/img20.png";
 import approachVisualImg from "@/assets/mobile-app-developer-skills.jpeg";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-app-development.png";
 import webAppImg from "@/assets/dashboard-image.png";
@@ -263,9 +265,6 @@ export default function WebMobileAppDevelopmentPillarPage() {
         visualTagTitle="Web · Mobile · Cloud Systems"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 What Application Development Means (Overview) */}
       <ServiceOverviewSection
         id="application-development-overview"
@@ -286,6 +285,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         eyebrow="WHEN IT MAKES SENSE"
         h2="When a Custom App Makes Sense"
         intro="Custom app development makes sense when off-the-shelf tools or spreadsheets slow your team down and users need dedicated workflows."
+        singleLineHeading
         cards={[
           {
             title: "Off-the-Shelf Software Doesn't Fit How You Work",
@@ -311,6 +311,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         gridCols={2}
       />
 
+
       {/* 06 Architecture & Approach Decisions (Editorial Split) */}
       <ServiceContentPanels
         id="application-approach"
@@ -332,7 +333,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
       />
 
       {/* 08 Application Capabilities (Apps We Build) */}
-      <ServiceScopeSection
+      <CustomAppWhatWeBuildSection
         id="application-capabilities"
         eyebrow="WHAT WE BUILD"
         h2="Custom Apps We Build: Internal Tools, Portals and Mobile Apps"
@@ -340,17 +341,19 @@ export default function WebMobileAppDevelopmentPillarPage() {
         cards={applicationDevelopmentScope}
       />
 
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
+
       {/* 08B Mobile App Development: Flutter, React Native or Native */}
-      <ServiceContentPanels
+      <MobileStackHubSection
         id="mobile-frameworks"
         eyebrow={mobileFrameworksData.eyebrow}
         h2={mobileFrameworksData.h2}
         intro={mobileFrameworksData.intro}
         panels={mobileFrameworksData.panels}
-        image={mobileAppImg}
-        imageAlt="Flutter, React Native and native iOS/Android mobile app development"
-        direction="left"
         supportingLink={mobileFrameworksData.supportingLink}
+        singleLineTitle
       />
 
       {/* 08C Apps We Have Built */}
@@ -414,6 +417,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         intro={appSecurityHostingData.intro}
         cards={appSecurityHostingData.cards}
         supportingNote={appSecurityHostingData.supportingNote}
+        centerHeader
       />
 
       {/* 09 Delivery Process (How We Work) */}
@@ -440,6 +444,7 @@ export default function WebMobileAppDevelopmentPillarPage() {
         ctaText="Need tailored architecture advice, API integration, or multi-platform planning?"
         ctaButtonText="Get In Touch"
         ctaHref="#final-cta"
+        singleLineTitle
       />
 
       {/* 11 Why Bixeltek */}

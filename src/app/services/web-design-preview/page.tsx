@@ -221,9 +221,6 @@ export default function WebDesignPreviewPage() {
         visualImage={webdevCorporateImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview Section (What is Strategic Web Design) */}
       <ServiceOverviewSection
         id="overview"
@@ -239,6 +236,7 @@ export default function WebDesignPreviewPage() {
 
       {/* 05 Selected Work Showcase */}
       <WebDesignShowcaseSection />
+
 
       {/* 06 Problems Section (Shared Common Component - Dynamic Grid Cols) */}
       <ServiceProblemSection
@@ -258,6 +256,10 @@ export default function WebDesignPreviewPage() {
         data={webDesignWhyChooseData}
         defaultImage={whyChooseImg}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 08 Scope / What's Included */}
       <WebDesignScopePreview />

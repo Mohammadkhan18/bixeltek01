@@ -114,9 +114,6 @@ export default function SeoServicesClientView({
           visualImage={heroVisualImg}
         />
 
-        {/* 03 Client Trust Marquee */}
-        <ClientTrustMarquee />
-
         {/* 04 SEO Overview */}
         <ServiceOverviewSection
           id="seo-overview"
@@ -139,6 +136,7 @@ export default function SeoServicesClientView({
           cards={problems}
           gridCols={3}
         />
+
 
         {/* 06 Why Choose Us */}
         <ServiceWhyChooseUs
@@ -167,6 +165,10 @@ export default function SeoServicesClientView({
           ctaVariant="purple"
           onCtaClick={handleOpenBooking}
         />
+
+        {/* 03 Client Trust Marquee */}
+        <ClientTrustMarquee />
+
 
         {/* 07B How We Plan SEO: Topical Maps & Search Intent */}
         <ServiceContentPanels

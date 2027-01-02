@@ -27,7 +27,6 @@ import {
   ServiceScopeSection,
   ServiceSuitabilitySection,
   ServiceUseCaseSection,
-  ServiceContentPanels,
   ServiceProcess,
   ServiceTechnologySection,
   ServiceWhyChooseUs,
@@ -39,6 +38,7 @@ import {
 
 import type { TechnologyItem } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";
@@ -47,7 +47,7 @@ import { Footer } from "@/sections/Footer";
 
 // Visual Assets
 import flutterHeroImg from "@/assets/Flutter-App-Development.png";
-import flutterOverviewImg from "@/assets/flutter-app-overview.png";
+import flutterOverviewImg from "@/img26.png";
 import flutterDecisionsImg from "@/assets/flutter-app-development-panels.webp";
 import whyChooseFlutterImg from "@/assets/why-choose-bixeltek-for-flutter-apps.webp";
 
@@ -197,9 +197,6 @@ export default function FlutterAppDevelopmentPage() {
         visualImage={flutterHeroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       <ServiceOverviewSection
         id="flutter-overview"
         eyebrow={flutterOverview.eyebrow}
@@ -222,6 +219,7 @@ export default function FlutterAppDevelopmentPage() {
         gridCols={3}
       />
 
+
       {/* 06 Capabilities / Scope */}
       <ServiceScopeSection
         id="flutter-capabilities"
@@ -230,9 +228,10 @@ export default function FlutterAppDevelopmentPage() {
         intro="We build purposeful Flutter applications across iOS and Android, scoped around your users' actual workflows, device capabilities and backend requirements."
         cards={flutterScope}
         scopeNote="Every engagement is scoped around your product's specific needs, API readiness, offline requirements, and operational responsibilities."
+        centerHeader
       />
 
-      <ServiceContentPanels
+      <EcommerceBuyerExperienceSection
         id="flutter-decisions"
         eyebrow="ENGINEERING & IMPLEMENTATION DECISIONS"
         h2="Key Architectural Choices to Resolve Early"
@@ -241,15 +240,17 @@ export default function FlutterAppDevelopmentPage() {
           title: item.title,
           description: `${item.context} ${item.consideration}`,
         }))}
-        image={flutterDecisionsImg}
-        imageAlt="Evaluating mobile architecture, backend readiness, and Flutter implementation choices"
-        direction="right"
+        icon={<SiFlutter className="h-7 w-7" aria-hidden="true" />}
         supportingNote="We resolve these questions during discovery so that delivery proceeds with clear technical boundaries."
         supportingLink={{
           text: "Compare General Mobile App Options",
           destination: "/services/custom-app-development/mobile-app-development",
         }}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       <ServiceUseCaseSection
         id="flutter-use-cases"
@@ -263,6 +264,7 @@ export default function FlutterAppDevelopmentPage() {
         }))}
         badgeLabel="Application Workflow"
         examplesTitle="Success Signal"
+        centerHeader
       />
 
       {/* 10 Delivery Process */}

@@ -71,9 +71,9 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
 // Visual Assets
-import wpDashboardImg from "@/assets/wordpress-hero.webp";
+import wpDashboardImg from "@/img09.png";
 import wordpresscontrolpanel from '@/assets/wordpress-controlpanel.png'
-import wpoverview from '@/assets/wordpress-overview.jpg'
+import wpoverview from "@/img10.png";
 import whyChooseWpImg from "@/assets/why-choose-bixeltek-for-wordpress.webp";
 
 
@@ -203,9 +203,6 @@ export default function WordPressDevelopmentPage() {
         visualTagTitle="Custom Themes · Blocks · Integrations"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 05 Overview Section */}
       <ServiceOverviewSection
         id="wordpress-overview"
@@ -230,6 +227,7 @@ export default function WordPressDevelopmentPage() {
         emptyStateCtaHref="/case-studies"
       />
 
+
       {/* 06 Common Challenges */}
       <ServiceProblemSection
         id="wordpress-challenges"
@@ -247,6 +245,10 @@ export default function WordPressDevelopmentPage() {
         intro="New builds, theme work, redesigns, integrations, migrations, speed fixes and maintenance."
         cards={wordpressScope}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 08b How Much Does a WordPress Website Cost? */}
       <ServiceInvestment

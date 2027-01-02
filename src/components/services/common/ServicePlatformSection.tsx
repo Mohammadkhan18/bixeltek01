@@ -44,6 +44,7 @@ export interface ServicePlatformSectionProps {
   ctaVariant?: "blue" | "purple" | "dark";
   onCtaClick?: () => void;
   headerLayout?: ServiceHeaderLayout;
+  centerHeader?: boolean;
   headerClassName?: string;
   titleClassName?: string;
   introClassName?: string;
@@ -86,6 +87,7 @@ export default function ServicePlatformSection({
   ctaVariant = "blue",
   onCtaClick,
   headerLayout = "default",
+  centerHeader = false,
   headerClassName = "",
   titleClassName = "",
   introClassName = "",
@@ -163,6 +165,28 @@ export default function ServicePlatformSection({
           };
 
           if (!isSplit) {
+            if (centerHeader) {
+              return (
+                <div className={`max-w-4xl mx-auto text-center mb-16 ${headerClassName}`}>
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-poppins font-semibold uppercase tracking-wider mb-4">
+                    <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
+                    <span>{eyebrow}</span>
+                  </div>
+                  <h2 className={`text-3xl md:text-4xl lg:text-5xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.15] mb-5 ${titleClassName}`}>
+                    {h2}
+                  </h2>
+                  <p className={`text-base md:text-lg text-gray-700 font-poppins leading-relaxed ${introClassName}`}>
+                    {intro}
+                  </p>
+                  {resolvedCta && (
+                    <div className="mt-8 flex justify-center">
+                      {renderPlatformCtaBtn()}
+                    </div>
+                  )}
+                </div>
+              );
+            }
+
             // Default: Eyebrow, H2, and Intro on Left; CTA on Right
             return (
               <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 lg:gap-10 mb-16">

@@ -1,11 +1,12 @@
-﻿"use client";
+"use client";
 
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { ArrowRight, CheckCircle2, X } from "lucide-react";
 import defaultHeroImg from "@/assets/10883229_4575268.jpg";
+import ContactFromNew from "@/components/ContactFormNew";
 
 export type ServiceHeroVariant =
   | "split"
@@ -87,26 +88,40 @@ function Actions({
   secondaryLinkText,
   secondaryLinkHref,
   center = false,
+  onPrimaryClick,
 }: Pick<
   ServiceHeroProps,
   | "primaryButtonText"
   | "primaryButtonHref"
   | "secondaryLinkText"
   | "secondaryLinkHref"
-> & { center?: boolean }) {
+> & { center?: boolean; onPrimaryClick?: () => void }) {
+  const openModal = Boolean(onPrimaryClick && primaryButtonHref?.startsWith("#"));
+
   return (
     <div
       className={`pt-2 flex flex-col md:flex-row items-stretch md:items-center gap-4 ${
         center ? "md:justify-center" : ""
       }`}
     >
-      <Link
-        href={primaryButtonHref}
-        className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-poppins font-medium text-base shadow-lg shadow-blue-600/30 hover:shadow-blue-500/40 transition duration-300"
-      >
-        <span>{primaryButtonText}</span>
-        <ArrowRight className="ml-2 w-4 h-4" />
-      </Link>
+      {openModal ? (
+        <button
+          type="button"
+          onClick={onPrimaryClick}
+          className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-poppins font-medium text-base shadow-lg shadow-blue-600/30 hover:shadow-blue-500/40 transition duration-300 cursor-pointer"
+        >
+          <span>{primaryButtonText}</span>
+          <ArrowRight className="ml-2 w-4 h-4" />
+        </button>
+      ) : (
+        <Link
+          href={primaryButtonHref}
+          className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-poppins font-medium text-base shadow-lg shadow-blue-600/30 hover:shadow-blue-500/40 transition duration-300"
+        >
+          <span>{primaryButtonText}</span>
+          <ArrowRight className="ml-2 w-4 h-4" />
+        </Link>
+      )}
       {secondaryLinkText && secondaryLinkHref && (
         <Link
           href={secondaryLinkHref}
@@ -816,6 +831,7 @@ type ResolvedProps = Omit<
   visualTagSubtitle?: string;
   visualTagTitle?: string;
   visualBadgeText?: string;
+  onPrimaryClick?: () => void;
 };
 
 export default function ServiceHero({
@@ -826,29 +842,106 @@ export default function ServiceHero({
   visualBadgeText,
   ...rest
 }: ServiceHeroProps) {
+  const [isFormOpen, setIsFormOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isFormOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsFormOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [isFormOpen]);
+
   const resolved: ResolvedProps = {
     ...rest,
     imgSrc: visualImage || defaultHeroImg,
     visualTagSubtitle,
     visualTagTitle,
     visualBadgeText,
+    onPrimaryClick: () => setIsFormOpen(true),
   };
 
+  let heroNode: React.ReactNode;
   switch (variant) {
     case "immersive":
-      return <ImmersiveHero {...resolved} />;
+      heroNode = <ImmersiveHero {...resolved} />;
+      break;
     case "bento":
-      return <BentoHero {...resolved} />;
+      heroNode = <BentoHero {...resolved} />;
+      break;
     case "editorial":
-      return <EditorialHero {...resolved} />;
+      heroNode = <EditorialHero {...resolved} />;
+      break;
     case "aurora":
-      return <AuroraHero {...resolved} />;
+      heroNode = <AuroraHero {...resolved} />;
+      break;
     case "vivid":
-      return <VividHero {...resolved} />;
+      heroNode = <VividHero {...resolved} />;
+      break;
     case "console":
-      return <ConsoleHero {...resolved} />;
+      heroNode = <ConsoleHero {...resolved} />;
+      break;
     case "split":
     default:
-      return <SplitHero {...resolved} />;
+      heroNode = <SplitHero {...resolved} />;
+      break;
   }
+
+  return (
+    <>
+      {heroNode}
+
+      <AnimatePresence>
+        {isFormOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setIsFormOpen(false)}
+            className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm"
+            role="dialog"
+            aria-modal="true"
+            aria-label={rest.primaryButtonText}
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.96, y: 12 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.96, y: 12 }}
+              transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#0D0F16] border border-white/15 p-3 sm:p-4 shadow-2xl"
+            >
+              <div className="flex items-center justify-between gap-3 px-4 py-3 mb-2">
+                <div>
+                  <span className="text-[11px] font-poppins font-semibold uppercase tracking-wider text-blue-400">
+                    {rest.eyebrow}
+                  </span>
+                  <h3 className="text-lg sm:text-xl font-bold font-inter text-white">
+                    {rest.primaryButtonText}
+                  </h3>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setIsFormOpen(false)}
+                  aria-label="Close form modal"
+                  className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-gray-300 hover:text-white transition-colors cursor-pointer"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+
+              <ContactFromNew />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
+  );
 }

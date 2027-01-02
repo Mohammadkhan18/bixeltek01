@@ -108,8 +108,6 @@ export default function AutomatePillarPage() {
           layers={automateCapabilities.map((c) => ({ label: c.label, title: c.title }))}
         />
 
-        <ClientTrustMarquee />
-
         {/* 02. Overview: The Automation Layer */}
         <PillarOverview
           id="overview"
@@ -169,6 +167,7 @@ export default function AutomatePillarPage() {
           ]}
         />
 
+
         {/* 03. Capabilities: What We Automate */}
         <PillarCapabilities
           id="capabilities"
@@ -188,6 +187,9 @@ export default function AutomatePillarPage() {
           centerLabel="Business Engine"
           centerSub="Connected Systems"
         />
+
+        <ClientTrustMarquee />
+
 
         {/* 04b. Example Workflows, Security & Pricing */}
         <AutomateExampleWorkflows

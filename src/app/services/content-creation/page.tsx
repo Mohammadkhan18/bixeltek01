@@ -200,9 +200,6 @@ export default function ContentCreationPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Purpose-Led Production */}
       <ServiceOverviewSection
         id="content-creation-overview"
@@ -228,6 +225,7 @@ export default function ContentCreationPage() {
       />
 
 
+
       {/* 07 Scope / Deliverable Families */}
       <ServiceScopeSection
         id="content-creation-scope"
@@ -236,6 +234,7 @@ export default function ContentCreationPage() {
         intro="We structure shoots around agreed outputs and destinations rather than vague day rates, producing assets ready for web, ecommerce, social, and campaigns."
         cards={contentCreationScope}
         scopeNote="Every shoot is scoped around required scenes, product samples, location permissions, participant releases, and agreed delivery formats."
+        centerHeader
       />
 
       {/* 08 Key Architectural & Production Decisions */}
@@ -257,6 +256,10 @@ export default function ContentCreationPage() {
           destination: "#final-cta",
         }}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 Practical Use Cases */}
       <ServiceUseCaseSection
@@ -320,6 +323,8 @@ export default function ContentCreationPage() {
         h2="Connected Creative & Distribution Capabilities"
         intro="Content creation pairs directly with social media marketing, graphic design, paid advertising campaigns, and web development."
         cards={contentCreationRelatedServices}
+        headerClassName="max-w-5xl"
+        titleClassName="lg:whitespace-nowrap"
       />
 
       {/* 16 Frequently Asked Questions */}

@@ -51,9 +51,9 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
 // Visual Assets
-import heroImg from "@/assets/payment-hero.png";
+import heroImg from "@/img24.png";
 import decisionsImg from "@/assets/payment-controlpanels.webp";
-import overviewImg from "@/assets/payment-overview.webp"
+import overviewImg from "@/img25.png";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-payment-gateway-integration.png";
 
 // Icons for Engineering Ecosystem & Final CTA
@@ -199,9 +199,6 @@ export default function PaymentGatewayIntegrationPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Commercial & Architectural Purpose */}
       <ServiceOverviewSection
         id="payment-integration-overview"
@@ -226,6 +223,7 @@ export default function PaymentGatewayIntegrationPage() {
         gridCols={2}
       />
 
+
       {/* 05b Gateways by Region */}
       <ServiceSystemCards
         id="payment-gateways-by-region"
@@ -246,6 +244,10 @@ export default function PaymentGatewayIntegrationPage() {
         emptyStateCtaText="See All Case Studies"
         emptyStateCtaHref="/case-studies"
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 05d How Much Does Payment Gateway Integration Cost? */}
       <ServiceInvestment

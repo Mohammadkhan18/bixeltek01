@@ -5,7 +5,7 @@ import UseCaseCards from "@/components/WhatsappEcommerce/UseCaseCards";
 import PainPoints from "@/components/WhatsappEcommerce/PainPoints";
 import WhyItConverts from "@/components/WhatsappEcommerce/WhyItConverts";
 import GrowthChecklist from "@/components/WhatsappEcommerce/GrowthChecklist";
-import { LogoTicker2 } from "@/components/GoogleAdsCarousel";
+import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import LocationProcessSection from "@/components/Common/location/LocationProcessSection";
 import { faqs, whatsappProcessSteps } from "@/data/whatsappEcommerce";
 import AreasWeServe from "@/components/WebDev/WebSection8";
@@ -38,11 +38,13 @@ export default function EcommerceWhatsAppMarketingPage() {
   return (
     <main>
       <Hero />
-      <LogoTicker2 />
       <ValueProps />
       <UseCaseCards />
+
       <PainPoints />
       <ProcessTimeline/>
+
+      <ClientTrustMarquee />
       <GrowthChecklist />
       <WhyItConverts />
       <AiAndChatbots />

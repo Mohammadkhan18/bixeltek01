@@ -25,8 +25,8 @@ import MobileAppClientView from "@/components/services/app-development/MobileApp
 
 // Assets
 import mobileExperienceImg from "@/assets/mobile-app-developer-skills.jpeg";
-import appHeroImg from "@/assets/distance-learning-app-template-ui.png";
-import appOverviewImg from "@/assets/banking-app-interface.png";
+import appHeroImg from "@/img21.png";
+import appOverviewImg from "@/img23.png";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 
 import {

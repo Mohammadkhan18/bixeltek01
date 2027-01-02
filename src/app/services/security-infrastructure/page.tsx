@@ -23,12 +23,12 @@ import {
   ServiceContentPanels,
   ServiceProcess,
   ServiceWhyChooseUs,
-  ServicePostLaunchSection,
   ServiceRelatedServices,
   ServiceFAQ,
   ServiceFinalCTA,
 } from "@/components/services/common";
 import AutomationSystemsSection from "@/components/services/automation/AutomationSystemsSection";
+import ErpObservabilityInfographic from "@/components/services/erp/ErpObservabilityInfographic";
 
 import { BookingModalProvider } from "@/components/Common/BookingModalContext";
 import { Header } from "@/components/navbar/Header";
@@ -126,8 +126,6 @@ export default function SecurityInfrastructurePage() {
           visualImage={heroImg}
         />
 
-        <ClientTrustMarquee />
-
         <ServiceOverviewSection
           id="overview"
           eyebrow={securityInfraOverview.eyebrow}
@@ -147,7 +145,9 @@ export default function SecurityInfrastructurePage() {
           intro="We handle the operational foundation behind your websites, ecommerce stores, and custom web applications—keeping environments patched, monitored, and recoverable."
           cards={securityInfraScope}
           scopeNote="Every engagement starts with an infrastructure audit so we stabilize immediate risks before moving into scheduled maintenance."
+          centerHeader
         />
+
 
         <ServiceRelatedServices
           id="related-services"
@@ -164,7 +164,11 @@ export default function SecurityInfrastructurePage() {
           intro="We structure security and reliability across every layer of your stack—without locking you out of your own cloud accounts."
           cards={securityInfraLayers}
           supportingNote="Your organization retains full ownership of cloud accounts, domains, DNS, and repositories."
+          centerHeader
         />
+
+        <ClientTrustMarquee />
+
 
         <ServiceContentPanels
           id="principles"
@@ -193,19 +197,19 @@ export default function SecurityInfrastructurePage() {
 
         <ServiceWhyChooseUs id="why-bixeltek" data={securityInfraWhyChoose} />
 
-        <ServicePostLaunchSection
+        <ErpObservabilityInfographic
           id="post-launch"
           eyebrow={securityInfraPostLaunch.eyebrow}
           h2={securityInfraPostLaunch.h2}
           intro={securityInfraPostLaunch.intro}
-          items={securityInfraPostLaunch.points}
-          image={postLaunchImg}
+          points={securityInfraPostLaunch.points}
+          icons={[
+            <Wrench key="0" className="h-6 w-6" aria-hidden="true" />,
+            <HardDriveDownload key="1" className="h-6 w-6" aria-hidden="true" />,
+            <Activity key="2" className="h-6 w-6" aria-hidden="true" />,
+          ]}
           ctaText="Review Your Infrastructure"
           ctaHref="#plan-project"
-          browserUrl="ops.bixeltek.com/infrastructure-health"
-          statusText="Monitoring Active"
-          badgeSubtitle="Continuous Operations"
-          badgeTitle="Patching · Backups · Uptime Probes"
         />
 
         <ServiceFAQ

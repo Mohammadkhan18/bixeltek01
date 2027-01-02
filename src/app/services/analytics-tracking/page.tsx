@@ -238,9 +238,6 @@ export default function AnalyticsTrackingPage() {
         visualTagTitle="GA4 · GTM · Meta CAPI"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Commercial Purpose */}
       <ServiceOverviewSection
         id="analytics-tracking-overview"
@@ -266,6 +263,7 @@ export default function AnalyticsTrackingPage() {
         gridCols={3}
       />
 
+
       {/* 07 Scope of Services */}
       <AnalyticsScopeSection ctaText="Get a Free Tracking Check" />
 
@@ -281,6 +279,10 @@ export default function AnalyticsTrackingPage() {
         }))}
         supportingNote={analyticsTrackingAudit.closingCopy}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 10 How We Work (Delivery Process) */}
       <ServiceProcess

@@ -42,12 +42,12 @@ import TechnologiesSection, {
   TechnologyItem,
 } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
-import { BuildDeliveryAndInclusions } from "@/components/pillar";
+import WebDesignDeliveryTimeline from "@/components/WebDesign/preview/WebDesignDeliveryTimeline";
 
 // Assets
-import webdevCorporateImg from "@/assets/webdev-corporate-image.jpg";
+import webdevCorporateImg from "@/img02.png";
 import whyChooseImg from "@/assets/campaign-creators-gMsnXqILjp4-unsplash.jpg";
-import weboverview from '@/assets/webdev-overview.webp'
+import weboverview from "@/img04.png";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";
@@ -216,9 +216,6 @@ export default function WebDesignPreviewPage() {
         visualImage={webdevCorporateImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview Section (What is Strategic Web Design) */}
       <ServiceOverviewSection
         id="overview"
@@ -235,6 +232,7 @@ export default function WebDesignPreviewPage() {
       {/* 05 Selected Work Showcase */}
       <WebDesignShowcaseSection />
 
+
       {/* 06 Problems Section (Shared Common Component - Dynamic Grid Cols) */}
       <ServiceProblemSection
         id="problems"
@@ -250,6 +248,10 @@ export default function WebDesignPreviewPage() {
 
       {/* 08 Scope / What's Included */}
       <WebDesignScopePreview />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 Website Types */}
       <WebDesignWebsiteTypesPreview />
@@ -292,7 +294,7 @@ export default function WebDesignPreviewPage() {
       <WebDesignProcessPreview />
 
       {/* 16b Delivery Timelines, Standard Inclusions & Hosting */}
-      <BuildDeliveryAndInclusions
+      <WebDesignDeliveryTimeline
         timelines={[
           {
             duration: "14 days",

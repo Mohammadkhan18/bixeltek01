@@ -75,7 +75,7 @@ import { Footer } from "@/sections/Footer";
 
 // Local Assets
 import shopifyHeroImg from "@/assets/shopify-industry.webp";
-import storeJourneyImg from "@/assets/shopify-overview.jpg";
+import storeJourneyImg from "@/img18.png";
 import shopifyPanels from '@/assets/shopify-ui-components-visuals.png'
 import whyChooseShopifyImg from "@/assets/why-choose-bixeltek-for-shopify.webp";
 
@@ -201,9 +201,6 @@ export default function ShopifyDevelopmentPage() {
         visualTagTitle="Theme Customization · Integrations · Migration"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       <ServiceOverviewSection
         id="shopify-overview"
         eyebrow={shopifyOverview.eyebrow}
@@ -227,6 +224,7 @@ export default function ShopifyDevelopmentPage() {
         emptyStateCtaHref="/case-studies"
       />
 
+
       {/* 05 Shopify Problems We Fix */}
       <ServiceProblemSection
         id="shopify-challenges"
@@ -245,6 +243,10 @@ export default function ShopifyDevelopmentPage() {
         intro="Store setup, theme customization, custom sections, migrations, integrations and SEO-ready builds."
         cards={shopifyScope}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 10 Practical Shopify Use Cases */}
       {shopifyUseCases && (
