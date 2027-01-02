@@ -5,6 +5,63 @@ const nextConfig = {
 
    async redirects() {
     return [
+      // Redirect historical misspellings to the existing Bangalore service pages.
+      {
+        source: '/india/banglore/mobile-app-development',
+        destination: '/india/bangalore/mobile-app-development',
+        statusCode: 301,
+      },
+      {
+        source: '/india/banglore/meta-ads',
+        destination: '/india/bangalore/meta-ads',
+        statusCode: 301,
+      },
+      // Canonical country/city hubs; keep existing city/service URLs unchanged.
+      {
+        source: '/hyderabad',
+        destination: '/india/hyderabad',
+        statusCode: 301,
+      },
+      {
+        source: '/bangalore',
+        destination: '/india/bangalore',
+        statusCode: 301,
+      },
+      {
+        source: '/chennai',
+        destination: '/india/chennai',
+        statusCode: 301,
+      },
+      {
+        source: '/delhi',
+        destination: '/india/delhi',
+        statusCode: 301,
+      },
+      {
+        source: '/mumbai',
+        destination: '/india/mumbai',
+        statusCode: 301,
+      },
+      {
+        source: '/pune',
+        destination: '/india/pune',
+        statusCode: 301,
+      },
+      {
+        source: '/mississauga',
+        destination: '/canada/mississauga',
+        statusCode: 301,
+      },
+      {
+        source: '/toronto',
+        destination: '/canada/toronto',
+        statusCode: 301,
+      },
+      {
+        source: '/vancouver',
+        destination: '/canada/vancouver',
+        statusCode: 301,
+      },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.bixeltek.com" }],

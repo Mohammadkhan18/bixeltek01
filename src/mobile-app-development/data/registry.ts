@@ -37,13 +37,6 @@ export const CITY_SERVICE_ROUTES: CityServiceRouteEntry[] = [
     data: bangaloreMobileAppData,
   },
   {
-    country: "india",
-    city: "banglore",
-    service: "mobile-app-development",
-    template: "consult-build",
-    data: bangaloreMobileAppData,
-  },
-  {
     country: "saudi-arabia",
     city: "riyadh",
     service: "mobile-app-development",

@@ -68,7 +68,7 @@ const partners: PartnerBadge[] = [
 const HERO_VIDEOS = [
   '/videos/factory.mp4',
   '/videos/dental.mp4',
-  '/videos/construction-site.mp4',
+  '/videos/construction.mp4',
   '/videos/pharma.mp4',
   '/videos/industry.mp4',
 ];
@@ -129,7 +129,7 @@ export default function HeroGrowthSystem({
               loop
               muted
               playsInline
-              preload="auto"
+              preload={idx === activeIndex ? "metadata" : "none"}
               poster={videoPoster}
               className={`absolute inset-0 w-full h-full object-cover object-center brightness-[0.8] transition-opacity duration-700 ease-in-out ${
                 idx === activeIndex ? 'opacity-100' : 'opacity-0'
@@ -164,7 +164,7 @@ export default function HeroGrowthSystem({
           >
             <span className="w-2 h-2 rounded-full bg-[#670EF7] shadow-[0_0_8px_#670EF7]" />
             <span className="text-[10px] md:text-sm font-semibold tracking-wider uppercase text-white">
-              Digital Transformation &amp; Growth · Since 2021
+              Integrated Digital Growth &amp; Technology Agency · Since 2021
             </span>
           </motion.div>
 
@@ -176,9 +176,9 @@ export default function HeroGrowthSystem({
             className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-extrabold tracking-tight text-white leading-[1.08] mb-6 drop-shadow-sm"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            Websites, Apps, Automation and Digital Marketing{' '}
+            Digital Marketing, Web &amp; App Development{' '}
             <span className="text-white">
-              That Bring Your Business More Customers
+              for Growing Businesses
             </span>
           </motion.h1>
 
@@ -190,7 +190,7 @@ export default function HeroGrowthSystem({
             className="text-base sm:text-lg md:text-xl text-white font-normal leading-relaxed mb-9 max-w-4xl"
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
-            Bixeltek is a digital transformation and growth company. Since 2021 we have built websites, online stores, apps and ERP and CRM integrations, kept them secure, and run the Google Ads, SEO and Meta Ads that bring customers to them, for businesses in India, Saudi Arabia, Canada, the USA, the UAE and Germany.
+            Bixeltek helps businesses attract customers with Google Ads and Meta Ads, build websites, online stores and applications, and connect their operations through ERP, CRM and automation.
           </motion.p>
 
           {/* Conversion CTA Group */}
@@ -203,19 +203,19 @@ export default function HeroGrowthSystem({
           >
             {/* Primary Action Button */}
             <button
-              onClick={onOpenAudit}
+              onClick={onOpenBooking ?? onOpenAudit}
               className="w-full md:w-auto px-8 py-4 bg-[#670EF7] hover:bg-[#8B45FF] text-white rounded-full font-bold text-sm sm:text-base shadow-[0_8px_25px_rgba(103,14,247,0.35)] hover:shadow-[0_12px_32px_rgba(139,69,255,0.45)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer"
             >
-              <span>Get a Free Digital Growth Audit</span>
+              <span>Book a Strategy Call</span>
               <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </button>
 
-            {/* Secondary Action: Opens Region Selector Modal */}
+            {/* Secondary Action: Opens Growth Audit Modal */}
             <button
-              onClick={onOpenBooking ?? onOpenAudit}
+              onClick={onOpenAudit}
               className="w-full md:w-auto px-7 py-4 rounded-full border border-white/20 hover:border-white/40 hover:bg-white/5 text-white font-semibold text-sm sm:text-base transition-all duration-300 text-center inline-flex items-center justify-center gap-2 cursor-pointer group"
             >
-              <span>Book a 30-minute call</span>
+              <span>Get a Free Digital Growth Audit</span>
               <ArrowUpRight className="w-4 h-4 text-[#8C45FF] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </button>
           </motion.div>

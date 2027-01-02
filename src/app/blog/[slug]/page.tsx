@@ -59,7 +59,8 @@ const calculateReadTime = (html: string): string => {
 };
 
 // ✅ DYNAMIC META HANDLER
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bixeltek.com'; // set your real domain
+// Canonicals and social URLs always use the production host, including on preview deployments.
+const SITE_URL = 'https://bixeltek.com';
 const SITE_NAME = 'Bixeltek Blog';
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.jpg`; // add a 1200x630 image in /public
 

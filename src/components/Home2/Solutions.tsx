@@ -17,82 +17,90 @@ interface Solution {
 
 const solutions: Solution[] = [
   {
-    number: '01',
-    label: 'MARKETING & GROWTH',
-    title: 'Digital Marketing: Google Ads, SEO and Meta Ads',
-    description:
-      'Campaigns and search work that bring in enquiries and sales you can measure, with tracking that shows which channel paid for itself.',
-    items: [
-      'Google Ads management',
-      'SEO and local SEO',
-      'Meta Ads',
-      'Analytics and conversion tracking',
-      'Conversion rate optimization',
+    "number": "01",
+    "label": "PAID SEARCH",
+    "title": "Google Ads Management",
+    "description": "Reach people actively searching for your products or services and turn that demand into measurable enquiries and sales.",
+    "items": [
+      "Search and shopping campaigns",
+      "Performance Max and remarketing",
+      "Conversion tracking and optimisation",
+      "Landing page strategy"
     ],
-    ctaText: 'Explore Digital Marketing Services',
-    link: '/services/grow',
-    featured: true,
+    "ctaText": "Explore Google Ads Management",
+    "link": "/services/google-ads",
+    "featured": true
   },
   {
-    number: '02',
-    label: 'WEB DEVELOPMENT',
-    title: 'Website Design and Development',
-    description:
-      'Business websites that explain what you do, load fast and turn visitors into enquiries, built on WordPress, Strapi or custom code.',
-    items: [
-      'Website design and redesign',
-      'Custom-coded websites',
-      'WordPress development',
-      'Strapi headless CMS',
-      'Web applications',
+    "number": "02",
+    "label": "PAID SOCIAL",
+    "title": "Meta Ads Management",
+    "description": "Reach new audiences and convert interest into leads, appointments and ecommerce sales across Facebook and Instagram.",
+    "items": [
+      "Lead generation campaigns",
+      "Ecommerce sales campaigns",
+      "Creative testing and retargeting",
+      "Pixel and Conversions API tracking"
     ],
-    ctaText: 'Explore Web Design & Development',
-    link: '/services/web-design',
+    "ctaText": "Explore Meta Ads Management",
+    "link": "/services/meta-ads"
   },
   {
-    number: '03',
-    label: 'ECOMMERCE',
-    title: 'Ecommerce Development',
-    description:
-      'Online stores that make products easy to find and buy, with payments and shipping set up for your market.',
-    items: [
-      'Shopify development',
-      'WooCommerce development',
-      'Headless commerce',
-      'Payment gateway integration',
+    "number": "03",
+    "label": "WEBSITES",
+    "title": "Website Design & Development",
+    "description": "Build a business website that communicates your value, supports search visibility and turns visitors into enquiries.",
+    "items": [
+      "Business and corporate websites",
+      "WordPress development",
+      "Custom-coded websites",
+      "Headless CMS with Strapi"
     ],
-    ctaText: 'Explore Ecommerce Development',
-    link: '/services/ecommerce-development',
+    "ctaText": "Explore Website Development",
+    "link": "/services/web-design"
   },
   {
-    number: '04',
-    label: 'APPS & AUTOMATION',
-    title: 'Apps, Automation and System Integrations',
-    description:
-      'Mobile apps, custom software and connected systems that cut manual work and keep your customer and order data in one place.',
-    items: [
-      'Mobile apps (Flutter and React Native)',
-      'Web applications and portals',
-      'ERP and CRM integrations',
-      'Workflow, WhatsApp and AI automation',
-      'Security and infrastructure',
+    "number": "04",
+    "label": "ECOMMERCE",
+    "title": "Ecommerce Development",
+    "description": "Launch or improve an online store designed around product discovery, checkout and the needs of your customers.",
+    "items": [
+      "Shopify and WooCommerce",
+      "Headless commerce",
+      "Payments and shipping integrations",
+      "Store performance and analytics"
     ],
-    ctaText: 'Explore Custom App Development',
-    link: '/services/custom-app-development',
+    "ctaText": "Explore Ecommerce Development",
+    "link": "/services/ecommerce-development"
   },
   {
-    number: '05',
-    label: 'CREATIVE & CONTENT',
-    title: 'Creative and Content',
-    description:
-      'Ad creatives, graphics and content that keep your brand consistent across ads, social media and your website.',
-    items: [
-      'Graphic design',
-      'Content creation',
+    "number": "05",
+    "label": "APPLICATIONS",
+    "title": "Mobile & Web App Development",
+    "description": "Build tailored applications for customers, employees and operational teams, from mobile apps to browser-based portals.",
+    "items": [
+      "iOS and Android applications",
+      "Flutter and React Native",
+      "Web applications and portals",
+      "Backend and API development"
     ],
-    ctaText: 'Explore Graphic Design',
-    link: '/services/graphic-design',
+    "ctaText": "Explore App Development",
+    "link": "/services/custom-app-development"
   },
+  {
+    "number": "06",
+    "label": "BUSINESS SYSTEMS",
+    "title": "Custom Software, ERP & CRM",
+    "description": "Connect sales, customer data and business processes with software designed around the way your organisation works.",
+    "items": [
+      "Custom business software",
+      "ERP and CRM integrations",
+      "API and data-flow integrations",
+      "Workflow automation"
+    ],
+    "ctaText": "Explore ERP & CRM Integrations",
+    "link": "/services/erp-crm-integrations"
+  }
 ];
 
 export default function Solutions() {
@@ -131,7 +139,7 @@ export default function Solutions() {
             className="text-3xl font-extrabold tracking-tight text-[#08080C] sm:text-4xl md:text-5xl lg:text-6xl"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            Digital Services to Build, Market and Run Your Business Online
+            Digital Marketing, Development & Business Technology Services
           </h2>
 
           <p
@@ -258,6 +266,16 @@ export default function Solutions() {
               </div>
             );
           })}
+        </div>
+        <div className="mt-10 border-t border-neutral-200 pt-8">
+          <h3 className="mb-4 text-xl font-bold text-[#08080C]">Supporting digital services</h3>
+          <div className="flex flex-wrap gap-3">
+            {[["Search Engine Optimisation","/services/seo-services"],["AI Automation","/services/automation/ai-automation"],["Conversion Rate Optimisation","/services/conversion-rate-optimization"],["Graphic Design","/services/graphic-design"],["Content Creation","/services/content-creation"]].map(([label, href]) => (
+              <Link key={href} href={href} className="inline-flex items-center gap-2 rounded-full border border-neutral-200 px-4 py-2.5 text-sm font-semibold text-neutral-700 transition-colors hover:border-[#670EF7] hover:text-[#670EF7]">
+                {label}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
         </div>
       </div>
     </section>

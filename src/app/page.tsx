@@ -172,19 +172,19 @@ import { Metadata } from "next";
 import { Home2View } from "@/components/Home2/Home2View";
 
 export const metadata: Metadata = {
-  title: "Web Development, Apps & Digital Marketing Company | Bixeltek",
+  title: "Digital Marketing, Web & App Development Agency | Bixeltek",
 
   description:
-    "Bixeltek builds websites, online stores and apps, connects your business systems, and runs the Google Ads, SEO and Meta Ads that bring in customers.",
+    "Bixeltek is an integrated digital growth and technology agency delivering Google Ads, Meta Ads, websites, ecommerce, apps and ERP/CRM integrations.",
 
   alternates: {
     canonical: "https://bixeltek.com/",
   },
 
   openGraph: {
-    title: "Web Development, Apps & Digital Marketing Company | Bixeltek",
+    title: "Digital Marketing, Web & App Development Agency | Bixeltek",
     description:
-      "Bixeltek builds websites, online stores and apps, connects your business systems, and runs the Google Ads, SEO and Meta Ads that bring in customers.",
+      "Bixeltek is an integrated digital growth and technology agency delivering Google Ads, Meta Ads, websites, ecommerce, apps and ERP/CRM integrations.",
     siteName: "Bixeltek",
     type: "website",
     url: "https://bixeltek.com/",
@@ -193,16 +193,16 @@ export const metadata: Metadata = {
         url: "https://bixeltek.com/BIXELTEKLOGO.png",
         width: 1200,
         height: 630,
-        alt: "Bixeltek - Web Development, Apps & Digital Marketing Company",
+        alt: "Bixeltek - Digital Marketing, Web & App Development Agency",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Web Development, Apps & Digital Marketing Company | Bixeltek",
+    title: "Digital Marketing, Web & App Development Agency | Bixeltek",
     description:
-      "Bixeltek builds websites, online stores and apps, connects your business systems, and runs the Google Ads, SEO and Meta Ads that bring in customers.",
+      "Bixeltek is an integrated digital growth and technology agency delivering Google Ads, Meta Ads, websites, ecommerce, apps and ERP/CRM integrations.",
     images: ["https://bixeltek.com/BIXELTEKLOGO.png"],
   },
 };

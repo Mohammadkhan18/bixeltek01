@@ -34,12 +34,6 @@ export const META_ADS_CITY_ROUTES: MetaAdsCityRouteEntry[] = [
     data: bangaloreMetaAds,
   },
   {
-    country: "india",
-    city: "banglore",
-    service: "meta-ads",
-    data: bangaloreMetaAds,
-  },
-  {
     country: "saudi-arabia",
     city: "riyadh",
     service: "meta-ads",

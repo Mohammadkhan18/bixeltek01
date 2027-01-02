@@ -38,7 +38,7 @@ export const puneCityData: CityPageData = {
     title: "Digital Marketing Agency in Pune for B2B Companies | Bixeltek",
     description:
       "Bixeltek helps Pune IT and engineering firms win project enquiries with service websites, SEO, Google Ads and CRM follow-up. Discuss your next brief.",
-    canonicalUrl: "https://bixeltek.com/pune",
+    canonicalUrl: "https://bixeltek.com/india/pune",
     breadcrumbLabel: "Pune",
   },
   hero: {

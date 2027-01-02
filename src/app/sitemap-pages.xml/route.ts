@@ -8,6 +8,7 @@ import { CITY_PAGE_REGISTRY } from "@/data/locations/registry";
 import { CITY_SERVICE_ROUTES } from "@/mobile-app-development/data/registry";
 import { META_ADS_CITY_ROUTES } from "@/data/meta-ads-city/registry";
 import { ECOMMERCE_CITY_ROUTES } from "@/ecommerce-development/data/registry";
+import { SEO_CITY_ROUTES } from "@/seo-services/data/registry";
 
 const baseUrl = "https://bixeltek.com";
 
@@ -61,6 +62,28 @@ const EXCLUDED_ROUTE_PATHS = new Set([
   "/dental-marketing",
 ]);
 
+// Redirected URL entries must not appear in the sitemap. Descend into their
+// subdirectories because legacy city service pages may still be canonical.
+const REDIRECTED_STATIC_PATHS = new Set([
+  "/hyderabad",
+  "/bangalore",
+  "/chennai",
+  "/delhi",
+  "/mumbai",
+  "/pune",
+  "/mississauga",
+  "/toronto",
+  "/vancouver",
+  "/services/build",
+  "/services/automate",
+  "/services/ecommerce-development/whatsapp-marketing",
+  "/analytics-and-cro-services",
+  "/custom-coded-websites",
+  "/industries/dental-marketing",
+  "/payment-gateway-integrations",
+  "/web-application-development",
+]);
+
 function getAppRoutes(dirPath: string, prefix = ""): SitemapUrlEntry[] {
   if (!existsSync(dirPath)) return [];
 
@@ -71,8 +94,13 @@ function getAppRoutes(dirPath: string, prefix = ""): SitemapUrlEntry[] {
     if (entry.isDirectory()) {
       const fullPath = path.join(dirPath, entry.name);
 
+      // Next.js route groups are not part of the public URL.
+      if (entry.name.startsWith("(")) {
+        urls.push(...getAppRoutes(fullPath, prefix));
+        continue;
+      }
+
       if (
-        entry.name.startsWith("(") ||
         entry.name.startsWith("_") ||
         entry.name.startsWith("[") ||
         entry.name === "api" ||
@@ -92,9 +120,7 @@ function getAppRoutes(dirPath: string, prefix = ""): SitemapUrlEntry[] {
         entry.name === 'home-2'||
         entry.name.includes("preview") ||
         routePath.includes("preview") ||
-        entry.name === "ecommerce-websites" ||
         routePath === "/ecommerce-websites" ||
-        entry.name === "web-design-services" ||
         routePath === "/web-design-services" ||
         routePath === "/services/app-development" ||
         entry.name === "dental-marketing-usa" ||
@@ -109,7 +135,7 @@ function getAppRoutes(dirPath: string, prefix = ""): SitemapUrlEntry[] {
         continue;
       }
 
-      if (existsSync(path.join(fullPath, "page.tsx"))) {
+      if (!REDIRECTED_STATIC_PATHS.has(routePath) && existsSync(path.join(fullPath, "page.tsx"))) {
         urls.push({
           url: `${baseUrl}${routePath}`,
         });
@@ -127,7 +153,9 @@ export async function GET() {
   const staticRoutes = getAppRoutes(appDir);
   const categoryRoutes = await getCategoryRoutes();
 
+  // The recursive scanner skips the dynamic blog subtree. Include its canonical hub explicitly.
   const homePage: SitemapUrlEntry[] = [{ url: `${baseUrl}/` }];
+  const blogHub: SitemapUrlEntry[] = [{ url: `${baseUrl}/blog` }];
 
   const industryRoutes: SitemapUrlEntry[] = getCanonicalIndustrySlugs().map((slug) => ({
     url: `${baseUrl}/industries/${slug}`,
@@ -157,10 +185,19 @@ export async function GET() {
     url: `${baseUrl}/${entry.country}/${entry.city}/${entry.service}`,
   }));
 
+  // Only submit the canonical version of each SEO route. Some older SEO pages
+  // remain the canonical destination until their search intent is reconciled.
+  const seoCityRoutes: SitemapUrlEntry[] = SEO_CITY_ROUTES.flatMap((entry) => {
+    const url = `${baseUrl}/${entry.country}/${entry.city}/${entry.service}`;
+    const canonical = new URL(entry.data.seo.canonical, baseUrl).href;
+    return canonical === url ? [{ url }] : [];
+  });
+
   const allPages = Array.from(
     new Map(
       [
         ...homePage,
+        ...blogHub,
         ...staticRoutes,
         ...categoryRoutes,
         ...industryRoutes,
@@ -169,6 +206,7 @@ export async function GET() {
         ...mobileAppCityRoutes,
         ...metaAdsCityRoutes,
         ...ecommerceCityRoutes,
+        ...seoCityRoutes,
       ].map((entry) => [entry.url, entry])
     ).values()
   );

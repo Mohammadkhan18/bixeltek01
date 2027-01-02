@@ -39,7 +39,7 @@ export const hyderabadCityData: CityPageData = {
     title: "Digital Marketing Agency in Hyderabad | Bixeltek",
     description:
       "Bixeltek is a digital marketing agency in Hyderabad. One team for web development, Google Ads, Meta Ads, SEO and automation, built to win you enquiries.",
-    canonicalUrl: "https://bixeltek.com/hyderabad",
+    canonicalUrl: "https://bixeltek.com/india/hyderabad",
     breadcrumbLabel: "Hyderabad",
     organizationAddress: {
       streetAddress:
@@ -258,7 +258,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Qualified calls and form enquiries, clearer cost per enquiry and fewer wasted clicks.",
         ctaLabel: "Explore Google Ads Management",
-        href: "/services/google-ads",
+        href: "/google-ads-agency-hyderabad",
       },
       {
         id: "meta-ads",
@@ -303,7 +303,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Page clarity, mobile usability, campaign landing performance and enquiry conversion.",
         ctaLabel: "Explore Web Design and Development",
-        href: "/services/web-design",
+        href: "/web-design-services-hyderabad",
       },
       {
         id: "ecommerce-development",

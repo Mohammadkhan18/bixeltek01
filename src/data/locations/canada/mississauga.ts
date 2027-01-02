@@ -40,7 +40,7 @@ export const mississaugaCityData: CityPageData = {
     title: "Digital Marketing Agency in Mississauga | Bixeltek",
     description:
       "Want more calls from your part of Mississauga? We design your website, run your ads and help you follow up every lead.",
-    canonicalUrl: "https://bixeltek.com/mississauga",
+    canonicalUrl: "https://bixeltek.com/canada/mississauga",
     breadcrumbLabel: "Mississauga",
   },
   hero: {
@@ -150,7 +150,7 @@ export const mississaugaCityData: CityPageData = {
         summary:
           "Service and booking sites designed to read well on a phone, Shopify stores with shipping/tax setup, and focused customer or field-team apps.",
         ctaLabel: "Explore Web Design",
-        href: "/web-design-services",
+        href: "/mississauga/web-design",
       },
       {
         id: "grow",
@@ -159,7 +159,7 @@ export const mississaugaCityData: CityPageData = {
         summary:
           "Radius and postal-code Google Ads, Facebook/Instagram offer testing, Google Business Profile/Maps SEO, and call/form attribution.",
         ctaLabel: "Explore Google Ads",
-        href: "/services/google-ads",
+        href: "/mississauga/google-ads",
       },
       {
         id: "automate",
@@ -216,7 +216,7 @@ export const mississaugaCityData: CityPageData = {
           "We plan your pages around your services, then design them to read well on a phone (with AODA accessibility in mind).",
         whatItShouldImprove: "Phone readability and enquiry rate",
         ctaLabel: "Your new website",
-        href: "/web-design-services",
+        href: "/mississauga/web-design",
       },
       {
         id: "online-stores",
@@ -252,7 +252,7 @@ export const mississaugaCityData: CityPageData = {
           "We target your service radius and cut searches that waste your money.",
         whatItShouldImprove: "Qualified local calls and cost per lead",
         ctaLabel: "Show up in search",
-        href: "/services/google-ads",
+        href: "/mississauga/google-ads",
       },
       {
         id: "social-ads",
@@ -329,7 +329,7 @@ export const mississaugaCityData: CityPageData = {
           "We plan your pages around your services, then design them to read well on a phone.",
         image: webDesignImg,
         imageAlt: "Web design in Mississauga",
-        href: "/web-design-services",
+        href: "/mississauga/web-design",
         ctaLabel: "Your new website",
       },
       {
@@ -365,7 +365,7 @@ export const mississaugaCityData: CityPageData = {
           "We target your service radius and cut searches that waste your money.",
         image: googleAdsImg,
         imageAlt: "Google Ads management in Mississauga",
-        href: "/services/google-ads",
+        href: "/mississauga/google-ads",
         ctaLabel: "Show up in search",
       },
       {
