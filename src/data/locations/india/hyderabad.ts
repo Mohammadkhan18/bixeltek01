@@ -258,7 +258,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Qualified calls and form enquiries, clearer cost per enquiry and fewer wasted clicks.",
         ctaLabel: "Explore Google Ads Management",
-        href: "/services/google-ads",
+        href: "/google-ads-agency-hyderabad",
       },
       {
         id: "meta-ads",
@@ -303,7 +303,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Page clarity, mobile usability, campaign landing performance and enquiry conversion.",
         ctaLabel: "Explore Web Design and Development",
-        href: "/services/web-design",
+        href: "/web-design-services-hyderabad",
       },
       {
         id: "ecommerce-development",

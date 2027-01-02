@@ -5,6 +5,17 @@ const nextConfig = {
 
    async redirects() {
     return [
+      // Redirect historical misspellings to the existing Bangalore service pages.
+      {
+        source: '/india/banglore/mobile-app-development',
+        destination: '/india/bangalore/mobile-app-development',
+        statusCode: 301,
+      },
+      {
+        source: '/india/banglore/meta-ads',
+        destination: '/india/bangalore/meta-ads',
+        statusCode: 301,
+      },
       // Canonical country/city hubs; keep existing city/service URLs unchanged.
       {
         source: '/hyderabad',

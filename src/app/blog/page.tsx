@@ -2,12 +2,14 @@
 export const metadata = {
     title: "Google Ads, SEO, Marketing Tips & News | Bixeltek Blogs",
     description: "Explore expert blogs on Google Ads, SEO, and digital marketing trends to grow your business with Bixeltek’s proven strategies.",
+    alternates: { canonical: "https://bixeltek.com/blog" },
     keywords:
         "Google Ads blog, SEO tips, marketing insights, Bixeltek blogs, digital strategy, web development blog, Hyderabad marketing agency, online growth tips",
     openGraph: {
         title: "Google Ads, SEO, Marketing Tips & News | Bixeltek Blogs",
         description:
             "Explore expert blogs on Google Ads, SEO, and digital marketing trends to grow your business with Bixeltek’s proven strategies.",
+        url: "https://bixeltek.com/blog",
         type: "website",
     },
 };

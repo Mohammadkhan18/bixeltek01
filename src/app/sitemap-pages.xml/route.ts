@@ -152,7 +152,9 @@ export async function GET() {
   const staticRoutes = getAppRoutes(appDir);
   const categoryRoutes = await getCategoryRoutes();
 
+  // The recursive scanner skips the dynamic blog subtree. Include its canonical hub explicitly.
   const homePage: SitemapUrlEntry[] = [{ url: `${baseUrl}/` }];
+  const blogHub: SitemapUrlEntry[] = [{ url: `${baseUrl}/blog` }];
 
   const industryRoutes: SitemapUrlEntry[] = getCanonicalIndustrySlugs().map((slug) => ({
     url: `${baseUrl}/industries/${slug}`,
@@ -186,6 +188,7 @@ export async function GET() {
     new Map(
       [
         ...homePage,
+        ...blogHub,
         ...staticRoutes,
         ...categoryRoutes,
         ...industryRoutes,

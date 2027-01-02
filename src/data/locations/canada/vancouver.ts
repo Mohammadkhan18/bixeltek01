@@ -150,7 +150,7 @@ export const vancouverCityData: CityPageData = {
         summary:
           "Fast, accessible sites in the languages your customers search in, CAD/USD cross-border Shopify & WooCommerce stores, and BC PIPA-ready apps.",
         ctaLabel: "Explore Web Design",
-        href: "/web-design-services",
+        href: "/vancouver/web-design-services",
       },
       {
         id: "grow",
@@ -158,8 +158,8 @@ export const vancouverCityData: CityPageData = {
         title: "Google Ads, Meta Ads, SEO & CRO",
         summary:
           "Campaigns for high-cost Vancouver clicks, neighbourhood & Chinese/Punjabi SEO, and call/form/text conversion tracking.",
-        ctaLabel: "Explore Google Ads & SEO",
-        href: "/services/google-ads",
+        ctaLabel: "Explore Google Ads",
+        href: "/vancouver/google-ads",
       },
       {
         id: "automate",
@@ -216,7 +216,7 @@ export const vancouverCityData: CityPageData = {
           "Fast, accessible sites on WordPress, headless CMS or custom builds, written for the languages your customers search in and quick on a phone.",
         whatItShouldImprove: "Visit-to-inquiry conversion rate",
         ctaLabel: "Web design and development",
-        href: "/web-design-services",
+        href: "/vancouver/web-design-services",
       },
       {
         id: "ecommerce",
@@ -252,7 +252,7 @@ export const vancouverCityData: CityPageData = {
           "Search campaigns for expensive Vancouver clicks, with call tracking and pages that match each ad, so your budget reaches people ready to enquire.",
         whatItShouldImprove: "Qualified calls and cost per inquiry",
         ctaLabel: "Google Ads management",
-        href: "/services/google-ads",
+        href: "/vancouver/google-ads",
       },
       {
         id: "meta-ads",
@@ -329,7 +329,7 @@ export const vancouverCityData: CityPageData = {
           "Fast, accessible sites on WordPress, headless CMS or custom builds, written for the languages your customers search in and quick on a phone.",
         image: webDesignImg,
         imageAlt: "Web design and development in Vancouver",
-        href: "/web-design-services",
+        href: "/vancouver/web-design-services",
         ctaLabel: "Web design and development",
       },
       {
@@ -365,7 +365,7 @@ export const vancouverCityData: CityPageData = {
           "Search campaigns for expensive Vancouver clicks, with call tracking and pages that match each ad, so your budget reaches people ready to enquire.",
         image: googleAdsImg,
         imageAlt: "Google Ads management in Vancouver",
-        href: "/services/google-ads",
+        href: "/vancouver/google-ads",
         ctaLabel: "Google Ads management",
       },
       {
