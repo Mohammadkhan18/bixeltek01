@@ -228,7 +228,7 @@ export const vancouverCityData: CityPageData = {
           "Shopify and WooCommerce stores that sell across the border, with CAD and USD pricing, duties and shipping worked out at checkout.",
         whatItShouldImprove: "Cross-border checkout completion",
         ctaLabel: "Ecommerce development",
-        href: "/services/ecommerce-development",
+        href: "/canada/vancouver/ecommerce-development",
       },
       {
         id: "mobile-apps",
@@ -276,7 +276,7 @@ export const vancouverCityData: CityPageData = {
           "Map-pack and organic visibility for the neighbourhoods you serve, with Chinese-language and Punjabi-language search where your customers use them.",
         whatItShouldImprove: "Neighbourhood map rankings and organic leads",
         ctaLabel: "SEO services",
-        href: "/services/seo-services",
+        href: "/canada/vancouver/seo",
       },
       {
         id: "cro",
@@ -341,7 +341,7 @@ export const vancouverCityData: CityPageData = {
           "Shopify and WooCommerce stores that sell across the border, with CAD and USD pricing, duties and shipping worked out at checkout.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Vancouver",
-        href: "/services/ecommerce-development",
+        href: "/canada/vancouver/ecommerce-development",
         ctaLabel: "Ecommerce development",
       },
       {
@@ -389,7 +389,7 @@ export const vancouverCityData: CityPageData = {
           "Map-pack and organic visibility for the neighbourhoods you serve, with Chinese-language and Punjabi-language search where your customers use them.",
         image: seoImg,
         imageAlt: "SEO services in Vancouver",
-        href: "/services/seo-services",
+        href: "/canada/vancouver/seo",
         ctaLabel: "SEO services",
       },
       {

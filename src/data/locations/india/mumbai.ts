@@ -251,7 +251,7 @@ export const mumbaiCityData: CityPageData = {
         whatItShouldImprove:
           "Organic search visibility, local discovery and enquiries that compound over time.",
         ctaLabel: "Explore SEO Services",
-        href: "/services/seo-services",
+        href: "/india/mumbai/seo",
       },
       {
         id: "google-ads",
@@ -378,7 +378,7 @@ export const mumbaiCityData: CityPageData = {
           "Improve technical foundations, service and category pages, content, internal links and local search.",
         image: seoImg,
         imageAlt: "SEO strategy and organic search visibility for Mumbai businesses",
-        href: "/services/seo-services",
+        href: "/india/mumbai/seo",
         ctaLabel: "Explore SEO Services",
       },
       {
@@ -402,7 +402,7 @@ export const mumbaiCityData: CityPageData = {
           "High-converting D2C and B2B online stores with fast product discovery, checkout optimisation and payment integration.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Mumbai brands",
-        href: "/services/ecommerce-development",
+        href: "/india/mumbai/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {

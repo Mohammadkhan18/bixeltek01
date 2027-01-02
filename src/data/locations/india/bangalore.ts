@@ -302,7 +302,7 @@ export const bangaloreCityData: CityPageData = {
         whatItShouldImprove:
           "A more relevant organic search presence that attracts people whose needs match your offer.",
         ctaLabel: "Explore SEO Services",
-        href: "/services/seo-services",
+        href: "/india/bangalore/seo",
       },
       {
         id: "mobile-app-development",
@@ -377,7 +377,7 @@ export const bangaloreCityData: CityPageData = {
           "Scalable online stores with conversion-focused product pages, seamless checkouts and payment integrations.",
         image: ecomImg,
         imageAlt: "Ecommerce store design and development for Bangalore brands",
-        href: "/services/ecommerce-development",
+        href: "/india/bangalore/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {
@@ -425,7 +425,7 @@ export const bangaloreCityData: CityPageData = {
           "Technical foundations, product and service page structure, and search-led content built to attract qualified buyers.",
         image: seoImg,
         imageAlt: "SEO strategy and organic search visibility in Bangalore",
-        href: "/services/seo-services",
+        href: "/india/bangalore/seo",
         ctaLabel: "Explore SEO",
       },
       {

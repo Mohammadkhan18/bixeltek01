@@ -255,7 +255,7 @@ export const riyadhCityData: CityPageData = {
           "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
         whatItShouldImprove: "Checkout completion and order tracking",
         ctaLabel: "Ecommerce development",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/riyadh/ecommerce-development",
       },
       {
         id: "mobile-apps",
@@ -303,7 +303,7 @@ export const riyadhCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack across Riyadh.",
         whatItShouldImprove: "Map pack rankings and organic leads",
         ctaLabel: "SEO services",
-        href: "/saudi-arabia/riyadh/seo-services",
+        href: "/saudi-arabia/riyadh/seo",
       },
       {
         id: "cro",
@@ -368,7 +368,7 @@ export const riyadhCityData: CityPageData = {
           "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Riyadh",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/riyadh/ecommerce-development",
         ctaLabel: "Ecommerce development",
       },
       {
@@ -416,7 +416,7 @@ export const riyadhCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack and in front of searchers across Riyadh.",
         image: seoImg,
         imageAlt: "SEO services in Riyadh",
-        href: "/saudi-arabia/riyadh/seo-services",
+        href: "/saudi-arabia/riyadh/seo",
         ctaLabel: "SEO services",
       },
       {

@@ -290,7 +290,7 @@ export const dammamCityData: CityPageData = {
         whatItShouldImprove:
           "Organic discovery across equipment types, applications and bilingual trade searches.",
         ctaLabel: "Explore SEO Services",
-        href: "/saudi-arabia/eastern-province/seo-services",
+        href: "/saudi-arabia/dammam/seo",
       },
       {
         id: "google-ads",
@@ -401,7 +401,7 @@ export const dammamCityData: CityPageData = {
           "Dedicated online ordering and ecommerce checkout for standard industrial parts, consumables and repeat B2B orders.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Dammam suppliers",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/dammam/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {
@@ -425,7 +425,7 @@ export const dammamCityData: CityPageData = {
           "Product families and service pages structured around equipment types, applications and Arabic trade terms.",
         image: seoImg,
         imageAlt: "Industrial SEO strategy for Dammam suppliers and contractors",
-        href: "/saudi-arabia/eastern-province/seo-services",
+        href: "/saudi-arabia/dammam/seo",
         ctaLabel: "Explore SEO",
       },
       {

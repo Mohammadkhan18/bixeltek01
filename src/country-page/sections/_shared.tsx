@@ -10,7 +10,7 @@ import {
   ArrowRight, ArrowUpRight, Bell, BriefcaseBusiness, Building2, CalendarDays, CreditCard, Factory, FileText, Gauge, GraduationCap, Hammer,
   Languages, Lock, MapPin, Megaphone, MessageCircle, Plane, Receipt, Rocket, Scale, School, Search,
   ShieldCheck, ShoppingBag, Smartphone, Sparkles, Stethoscope, Store, Table2, TrendingUp, Truck,
-  Users, UtensilsCrossed, Wallet, Workflow, type LucideIcon,
+  Users, UtensilsCrossed, Wallet, Workflow, Car, Cpu, Activity, Gem, Shirt, Ship, Monitor, Package, Boxes, Home, Settings, Globe, Laptop, type LucideIcon,
 } from "lucide-react";
 import type { IconName, SourceRef } from "../types";
 import { cx } from "@/ecommerce-development/sections/_shared";
@@ -55,6 +55,9 @@ const ICONS: Record<IconName, LucideIcon> = {
   sparkles: Sparkles, users: Users, lock: Lock, file: FileText, bell: Bell,
   "credit-card": CreditCard, plane: Plane, "briefcase-business": BriefcaseBusiness,
   "shopping-bag": ShoppingBag, "graduation-cap": GraduationCap, "building-2": Building2,
+  car: Car, cpu: Cpu, activity: Activity, gem: Gem, shirt: Shirt, ship: Ship,
+  monitor: Monitor, package: Package, boxes: Boxes, home: Home,
+  settings: Settings, globe: Globe, laptop: Laptop,
 };
 
 export const Icon = ({ name, className }: { name: IconName; className?: string }) => {

@@ -255,7 +255,7 @@ export const jeddahCityData: CityPageData = {
           "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
         whatItShouldImprove: "Checkout completion and order tracking",
         ctaLabel: "Ecommerce development",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/jeddah/ecommerce-development",
       },
       {
         id: "mobile-apps",
@@ -303,7 +303,7 @@ export const jeddahCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack across Jeddah.",
         whatItShouldImprove: "Map pack rankings and organic leads",
         ctaLabel: "SEO services",
-        href: "/services/seo-services",
+        href: "/saudi-arabia/jeddah/seo",
       },
       {
         id: "cro",
@@ -368,7 +368,7 @@ export const jeddahCityData: CityPageData = {
           "Shopify, WooCommerce and headless stores with Arabic checkout, local payment and delivery options, and order tracking built in.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Jeddah",
-        href: "/services/ecommerce-development",
+        href: "/saudi-arabia/jeddah/ecommerce-development",
         ctaLabel: "Ecommerce development",
       },
       {
@@ -416,7 +416,7 @@ export const jeddahCityData: CityPageData = {
           "Arabic and English, local, technical and on-page SEO that puts you in the map pack and in front of searchers across Jeddah.",
         image: seoImg,
         imageAlt: "SEO services in Jeddah",
-        href: "/services/seo-services",
+        href: "/saudi-arabia/jeddah/seo",
         ctaLabel: "SEO services",
       },
       {

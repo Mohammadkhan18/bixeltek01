@@ -258,7 +258,7 @@ export const chennaiCityData: CityPageData = {
         whatItShouldImprove:
           "Organic search visibility for your core products and services.",
         ctaLabel: "Explore SEO Services",
-        href: "/services/seo-services",
+        href: "/india/chennai/seo",
       },
       {
         id: "google-ads",
@@ -363,7 +363,7 @@ export const chennaiCityData: CityPageData = {
           "Build structured product catalogues, B2B/D2C storefronts and reliable payment and checkout workflows.",
         image: ecomImg,
         imageAlt: "Ecommerce store development for Chennai businesses",
-        href: "/services/ecommerce-development",
+        href: "/india/chennai/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {
@@ -387,7 +387,7 @@ export const chennaiCityData: CityPageData = {
           "Organise product families and use the terms buyers search for, so they can reach the right specification page.",
         image: seoImg,
         imageAlt: "SEO services and search visibility for Chennai businesses",
-        href: "/services/seo-services",
+        href: "/india/chennai/seo",
         ctaLabel: "Explore SEO",
       },
       {

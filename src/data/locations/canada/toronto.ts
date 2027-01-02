@@ -228,7 +228,7 @@ export const torontoCityData: CityPageData = {
           "Shopify and WooCommerce stores that price in CAD, calculate HST by province, and handle Canada Post and cross-border shipping at checkout.",
         whatItShouldImprove: "Checkout completion and average order value",
         ctaLabel: "Ecommerce development",
-        href: "/services/ecommerce-development",
+        href: "/canada/toronto/ecommerce-development",
       },
       {
         id: "mobile-apps",
@@ -276,7 +276,7 @@ export const torontoCityData: CityPageData = {
           "Map-pack and organic visibility for the neighbourhoods you serve, including multilingual and technical SEO.",
         whatItShouldImprove: "Neighbourhood map rankings and organic leads",
         ctaLabel: "SEO services",
-        href: "/toronto/seo-services",
+        href: "/canada/toronto/seo",
       },
       {
         id: "cro",
@@ -341,7 +341,7 @@ export const torontoCityData: CityPageData = {
           "Shopify and WooCommerce stores that price in CAD, calculate HST by province, and handle Canada Post and cross-border shipping at checkout.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Toronto",
-        href: "/services/ecommerce-development",
+        href: "/canada/toronto/ecommerce-development",
         ctaLabel: "Ecommerce development",
       },
       {
@@ -389,7 +389,7 @@ export const torontoCityData: CityPageData = {
           "Map-pack and organic visibility for the neighbourhoods you serve, including multilingual and technical SEO.",
         image: seoImg,
         imageAlt: "SEO services in Toronto",
-        href: "/toronto/seo-services",
+        href: "/canada/toronto/seo",
         ctaLabel: "SEO services",
       },
       {

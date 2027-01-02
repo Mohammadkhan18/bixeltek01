@@ -228,7 +228,7 @@ export const mississaugaCityData: CityPageData = {
           "We set up your catalogue, checkout, shipping zones and sales tax settings for you to verify.",
         whatItShouldImprove: "Online checkout completion",
         ctaLabel: "Sell online",
-        href: "/services/ecommerce-development",
+        href: "/canada/mississauga/ecommerce-development",
       },
       {
         id: "apps",
@@ -276,7 +276,7 @@ export const mississaugaCityData: CityPageData = {
           "We improve your Business Profile, local pages and listings.",
         whatItShouldImprove: "Google Maps visibility and organic calls",
         ctaLabel: "Get found on Maps",
-        href: "/local-seo",
+        href: "/canada/mississauga/seo",
       },
       {
         id: "tracking-cro",
@@ -341,7 +341,7 @@ export const mississaugaCityData: CityPageData = {
           "We set up your catalogue, checkout, shipping zones and sales tax settings for you to verify.",
         image: ecomImg,
         imageAlt: "Ecommerce development in Mississauga",
-        href: "/services/ecommerce-development",
+        href: "/canada/mississauga/ecommerce-development",
         ctaLabel: "Sell online",
       },
       {
@@ -389,7 +389,7 @@ export const mississaugaCityData: CityPageData = {
           "We improve your Business Profile, local pages and listings.",
         image: seoImg,
         imageAlt: "Local SEO in Mississauga",
-        href: "/local-seo",
+        href: "/canada/mississauga/seo",
         ctaLabel: "Get found on Maps",
       },
       {

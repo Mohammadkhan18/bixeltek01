@@ -9,7 +9,11 @@ import { motion } from "framer-motion";
 import {
   MessageCircle, Store, Gauge, Layers, Megaphone, Database, Smartphone, Package,
   Plug, Search, Route, ShieldCheck, Wallet, Truck, Receipt, Bell, Gem, Shirt,
-  Utensils, Boxes, Rocket, ArrowRight, type LucideIcon,
+  Utensils, Boxes, Rocket, ArrowRight, Car, Cpu, Factory, Activity, Ship,
+  RefreshCw, FileText, MessageSquare, Users, ShoppingCart, Monitor, ShoppingBag,
+  Image as ImageIcon, Code2, BriefcaseBusiness, Languages, MapPin,
+  HeartPulse, Building2, GraduationCap,
+  type LucideIcon,
 } from "lucide-react";
 import type { IconName } from "../types";
 
@@ -26,9 +30,16 @@ const ICONS: Record<IconName, LucideIcon> = {
   database: Database, smartphone: Smartphone, package: Package, plug: Plug, search: Search,
   route: Route, shield: ShieldCheck, wallet: Wallet, truck: Truck, receipt: Receipt, bell: Bell,
   gem: Gem, shirt: Shirt, utensils: Utensils, boxes: Boxes, rocket: Rocket,
+  car: Car, cpu: Cpu, factory: Factory, activity: Activity, ship: Ship, "refresh-cw": RefreshCw,
+  "file-text": FileText, "message-square": MessageSquare, "messages-square": MessageSquare,
+  users: Users, "shopping-cart": ShoppingCart,
+  monitor: Monitor, "shopping-bag": ShoppingBag,
+  image: ImageIcon, code: Code2,
+  "briefcase-business": BriefcaseBusiness, languages: Languages, "map-pin": MapPin,
+  "heart-pulse": HeartPulse, "building-2": Building2, "graduation-cap": GraduationCap,
 };
-export const Icon = ({ name, className }: { name: IconName; className?: string }) => {
-  const I = ICONS[name] ?? Store;
+export const Icon = ({ name, className }: { name: IconName | string; className?: string }) => {
+  const I = ICONS[name as IconName] ?? Store;
   return <I className={className} aria-hidden strokeWidth={1.9} />;
 };
 
@@ -110,19 +121,14 @@ export function Eyebrow({ children, dark }: { children: React.ReactNode; dark?: 
   );
 }
 
-/** Wraps `highlight` (if present in `text`) in the brand gradient. */
+/** Wraps `highlight` (if present in `text`) in the solid brand color. */
 export function Highlight({ text, highlight, dark }: { text: string; highlight?: string; dark?: boolean }) {
   if (!highlight || !text.includes(highlight)) return <>{text}</>;
   const i = text.indexOf(highlight);
   return (
     <>
       {text.slice(0, i)}
-      <span
-        className={cx(
-          "bg-clip-text text-transparent",
-          dark ? "bg-gradient-to-r from-[#C9B3FF] via-[#E9A8FF] to-bx-pink" : "bg-gradient-to-r from-bx-primary via-violet-500 to-fuchsia-500"
-        )}
-      >
+      <span className={dark ? "text-bx-pink" : "text-bx-primary"}>
         {highlight}
       </span>
       {text.slice(i + highlight.length)}
@@ -134,18 +140,18 @@ export function SectionHead({
   eyebrow, title, intro, dark, align = "left", className,
 }: { eyebrow: string; title: string; intro?: string; dark?: boolean; align?: "left" | "center"; className?: string }) {
   return (
-    <Reveal className={cx("max-w-3xl", align === "center" && "mx-auto text-center", className)}>
+    <Reveal className={cx("max-w-5xl", align === "center" && "mx-auto text-center", className)}>
       <Eyebrow dark={dark}>{eyebrow}</Eyebrow>
       <h2
         className={cx(
-          "mt-5 font-inter text-3xl font-bold leading-[1.15] tracking-tight md:text-4xl lg:text-5xl",
+          "mt-5 font-inter text-3xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl",
           dark ? "text-white" : "text-bx-ink"
         )}
       >
         {title}
       </h2>
       {intro && (
-        <p className={cx("mt-5 font-poppins text-base leading-relaxed md:text-lg", dark ? "text-white/65" : "text-bx-muted", align === "center" && "mx-auto")}>
+        <p className={cx("mt-5 font-poppins text-base leading-relaxed md:text-lg", dark ? "text-white/65" : "text-bx-muted", align === "center" && "mx-auto max-w-3xl")}>
           {intro}
         </p>
       )}

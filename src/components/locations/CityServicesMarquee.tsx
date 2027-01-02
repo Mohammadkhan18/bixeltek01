@@ -53,76 +53,93 @@ const CITY_SERVICE_HREFS: Record<string, Partial<Record<ServiceKey, string>>> = 
     "mobile-app": "/india/hyderabad/mobile-app-development",
     "google-ads": "/google-ads-agency-hyderabad",
     "meta-ads": "/india/hyderabad/meta-ads",
-    seo: "/seo-agency-hyderabad",
+    seo: "/india/hyderabad/seo",
   },
   bangalore: {
     "web-design": "/bangalore/website-design-company",
+    ecommerce: "/india/bangalore/ecommerce-development",
     "mobile-app": "/india/bangalore/mobile-app-development",
     "google-ads": "/bangalore/google-ads-management",
     "meta-ads": "/india/bangalore/meta-ads",
-    seo: "/bangalore/seo-services",
+    seo: "/india/bangalore/seo",
   },
   riyadh: {
     "web-design": "/saudi-arabia/riyadh/web-design-services",
+    ecommerce: "/saudi-arabia/riyadh/ecommerce-development",
     "mobile-app": "/saudi-arabia/riyadh/mobile-app-development",
     "google-ads": "/saudi-arabia/riyadh/google-ads-management",
     "meta-ads": "/saudi-arabia/riyadh/meta-ads",
-    seo: "/saudi-arabia/riyadh/seo-services",
+    seo: "/saudi-arabia/riyadh/seo",
   },
   dammam: {
     "web-design": "/saudi-arabia/eastern-province/web-design-services",
+    ecommerce: "/saudi-arabia/dammam/ecommerce-development",
     "mobile-app": "/saudi-arabia/dammam/mobile-app-development",
     "google-ads": "/saudi-arabia/eastern-province/google-ads-management",
     "meta-ads": "/saudi-arabia/dammam/meta-ads",
-    seo: "/saudi-arabia/eastern-province/seo-services",
+    seo: "/saudi-arabia/dammam/seo",
   },
   "al-khobar": {
     "web-design": "/saudi-arabia/eastern-province/web-design-services",
-    "mobile-app": "/saudi-arabia/khobar/mobile-app-development",
+    ecommerce: "/saudi-arabia/al-khobar/ecommerce-development",
+    "mobile-app": "/saudi-arabia/al-khobar/mobile-app-development",
     "google-ads": "/saudi-arabia/eastern-province/google-ads-management",
-    "meta-ads": "/saudi-arabia/khobar/meta-ads",
-    seo: "/saudi-arabia/eastern-province/seo-services",
+    "meta-ads": "/saudi-arabia/al-khobar/meta-ads",
+    seo: "/saudi-arabia/al-khobar/seo",
   },
   jeddah: {
+    ecommerce: "/saudi-arabia/jeddah/ecommerce-development",
     "mobile-app": "/saudi-arabia/jeddah/mobile-app-development",
     "meta-ads": "/saudi-arabia/jeddah/meta-ads",
+    seo: "/saudi-arabia/jeddah/seo",
   },
   toronto: {
     "web-design": "/toronto/web-design",
+    ecommerce: "/canada/toronto/ecommerce-development",
     "mobile-app": "/canada/toronto/mobile-app-development",
     "google-ads": "/toronto/google-ads-management",
     "meta-ads": "/canada/toronto/meta-ads",
-    seo: "/toronto/seo-services",
+    seo: "/canada/toronto/seo",
   },
   mississauga: {
     "web-design": "/mississauga/web-design",
+    ecommerce: "/canada/mississauga/ecommerce-development",
     "mobile-app": "/canada/mississauga/mobile-app-development",
     "google-ads": "/mississauga/google-ads",
     "meta-ads": "/canada/mississauga/meta-ads",
-    seo: "/mississauga/seo-services",
+    seo: "/canada/mississauga/seo",
   },
   vancouver: {
     "web-design": "/vancouver/web-design-services",
+    ecommerce: "/canada/vancouver/ecommerce-development",
     "mobile-app": "/canada/vancouver/mobile-app-development",
     "google-ads": "/vancouver/google-ads",
     "meta-ads": "/canada/vancouver/meta-ads",
-    seo: "/vancouver/seo-services",
+    seo: "/canada/vancouver/seo",
   },
   delhi: {
+    ecommerce: "/india/delhi/ecommerce-development",
     "mobile-app": "/india/delhi/mobile-app-development",
     "meta-ads": "/india/delhi/meta-ads",
+    seo: "/india/delhi/seo",
   },
   mumbai: {
+    ecommerce: "/india/mumbai/ecommerce-development",
     "mobile-app": "/india/mumbai/mobile-app-development",
     "meta-ads": "/india/mumbai/meta-ads",
+    seo: "/india/mumbai/seo",
   },
   chennai: {
+    ecommerce: "/india/chennai/ecommerce-development",
     "mobile-app": "/india/chennai/mobile-app-development",
     "meta-ads": "/india/chennai/meta-ads",
+    seo: "/india/chennai/seo",
   },
   pune: {
+    ecommerce: "/india/pune/ecommerce-development",
     "mobile-app": "/india/pune/mobile-app-development",
     "meta-ads": "/india/pune/meta-ads",
+    seo: "/india/pune/seo",
   },
 };
 
@@ -139,11 +156,18 @@ function normalizeServiceKey(cardId: string): ServiceKey | null {
   return null;
 }
 
-function resolveCityServiceHref(citySlug: string, cardId: string, fallbackHref: string): string {
-  const key = normalizeServiceKey(cardId);
-  if (!key) return fallbackHref;
+export function getCityServiceHref(citySlug: string, key: ServiceKey): string {
   const cityOverrides = CITY_SERVICE_HREFS[citySlug.toLowerCase()];
   return cityOverrides?.[key] ?? PILLAR_HREFS[key];
+}
+
+function resolveCityServiceHref(citySlug: string, cardId: string, fallbackHref: string): string {
+  if (fallbackHref && fallbackHref.trim().length > 0 && fallbackHref !== "#") {
+    return fallbackHref;
+  }
+  const key = normalizeServiceKey(cardId);
+  if (!key) return fallbackHref;
+  return getCityServiceHref(citySlug, key);
 }
 
 interface CityServicesMarqueeProps {

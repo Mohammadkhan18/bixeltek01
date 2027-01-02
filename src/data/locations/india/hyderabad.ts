@@ -288,7 +288,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Organic search visibility, local search presence and enquiries that do not depend solely on ad spend.",
         ctaLabel: "Explore SEO Services",
-        href: "/services/seo-services",
+        href: "/india/hyderabad/seo",
       },
       {
         id: "web-design",
@@ -318,7 +318,7 @@ export const hyderabadCityData: CityPageData = {
         whatItShouldImprove:
           "Storefront usability, checkout completion and order-to-fulfilment reliability.",
         ctaLabel: "Explore Ecommerce Development",
-        href: "/services/ecommerce-development",
+        href: "/india/hyderabad/ecommerce-development",
       },
       {
         id: "mobile-app-development",
@@ -420,7 +420,7 @@ export const hyderabadCityData: CityPageData = {
           "Technical fixes, local Google Business Profile optimisation and search-led pages built to compound.",
         image: seoImg,
         imageAlt: "SEO strategy and organic search visibility in Hyderabad",
-        href: "/seo-agency-hyderabad",
+        href: "/india/hyderabad/seo",
         ctaLabel: "Explore SEO",
       },
       {
@@ -444,7 +444,7 @@ export const hyderabadCityData: CityPageData = {
           "High-converting online stores with optimised product pages, checkout flows, payment gateways and inventory sync.",
         image: ecomImg,
         imageAlt: "Ecommerce store design and development for Hyderabad brands",
-        href: "/services/ecommerce-development",
+        href: "/india/hyderabad/ecommerce-development",
         ctaLabel: "Explore Ecommerce",
       },
       {

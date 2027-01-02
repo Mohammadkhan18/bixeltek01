@@ -1,29 +1,28 @@
-"use client";
-
-import { useEffect, useState } from "react";
+import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
 import ScrollToTopButton from "@/components/ScrollToTop";
 import WhatsAppPill from "@/components/WhatsAppPill";
 import { Toaster } from "react-hot-toast";
 import './globals.css'
-import { Preloader } from "@/components/Preloader";
-import DemoPopup from "@/components/CTApopup";
-import TransitionProvider from "@/components/TransitionProvider";
-import PageTransition from "@/components/PageLoader";
-import Loader from "@/components/Loader";
+import { isVercelPreview } from "@/lib/staging";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+
+export const metadata: Metadata = isVercelPreview()
+  ? {
+      robots: {
+        index: false,
+        follow: false,
+      },
+    }
+  : {};
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-
-  const [loaderDone, setLoaderDone] = useState(false);
-
-
   return (
     <html lang="en">
       <head>
