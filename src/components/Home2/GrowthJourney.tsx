@@ -3,7 +3,6 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 import teamImg from '@/assets/bixeltek-team-3.jpeg'
 
 export default function GrowthJourney() {
@@ -19,11 +18,10 @@ export default function GrowthJourney() {
           <div className="lg:col-span-5 relative w-full h-[360px] sm:h-[440px] lg:h-[500px] rounded-3xl overflow-hidden border border-neutral-200 shadow-xl group">
             <Image
               src={teamImg} 
-              alt="From Traditional to Digital Scale"
+              alt="Bixeltek team"
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"
               sizes="(max-width: 1024px) 100vw, 42vw"
-              priority
             />
             {/* Subtle Gradient Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-[#08080C]/40 via-transparent to-transparent pointer-events-none" />
@@ -56,10 +54,10 @@ export default function GrowthJourney() {
               style={{ fontFamily: "'Poppins', sans-serif" }}
             >
               <p>
-                Every stage of a business brings a different digital problem. A new business has to get found and win its first customers. A growing business needs a website, online store and marketing that keep up with demand. An established company often has a strong name offline but a website, app or set of tools that no longer matches the quality of its work.
+                Bixeltek is an integrated digital growth and technology agency based in Hyderabad, India. We work with businesses that need to acquire more customers, launch or improve their digital products, or connect the systems behind their operations.
               </p>
               <p>
-                Bixeltek fixes the part that is holding you back. We are one team for website design and development, ecommerce, mobile and web apps, ERP and CRM integrations, automation, and digital marketing through Google Ads, SEO and Meta Ads. Sometimes the answer is a faster website or a better Google Ads account. Sometimes it is an app, a connected CRM or a new way to handle enquiries. We agree the problem first, then build, run and improve the work with you.
+                Our services can be delivered independently or as part of a connected growth strategy. We combine <Link href="/services/google-ads" className="font-medium text-[#670EF7] hover:underline">Google Ads</Link> and <Link href="/services/meta-ads" className="font-medium text-[#670EF7] hover:underline">Meta Ads</Link> with <Link href="/services/web-design" className="font-medium text-[#670EF7] hover:underline">website development</Link>, ecommerce, applications, SEO and business systems. We establish the business objective first, then build, measure and improve the solution.
               </p>
             </div>
 
