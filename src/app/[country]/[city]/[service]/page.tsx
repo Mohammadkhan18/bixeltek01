@@ -115,17 +115,18 @@ export function generateMetadata({
   const seoEntry = findSeoCityRoute(country, city, service);
   if (seoEntry) {
     const { data } = seoEntry;
+    const canonical = new URL(data.seo.canonical, "https://bixeltek.com").href;
     return {
       title: data.seo.title,
       description: data.seo.description,
       keywords: [data.seo.primaryKeyword, ...data.seo.secondaryKeywords],
       alternates: {
-        canonical: data.seo.canonical,
+        canonical,
       },
       openGraph: {
         title: data.seo.title,
         description: data.seo.description,
-        url: data.seo.canonical,
+        url: canonical,
         type: "website",
       },
     };

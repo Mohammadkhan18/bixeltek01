@@ -8,6 +8,7 @@ import { CITY_PAGE_REGISTRY } from "@/data/locations/registry";
 import { CITY_SERVICE_ROUTES } from "@/mobile-app-development/data/registry";
 import { META_ADS_CITY_ROUTES } from "@/data/meta-ads-city/registry";
 import { ECOMMERCE_CITY_ROUTES } from "@/ecommerce-development/data/registry";
+import { SEO_CITY_ROUTES } from "@/seo-services/data/registry";
 
 const baseUrl = "https://bixeltek.com";
 
@@ -184,6 +185,14 @@ export async function GET() {
     url: `${baseUrl}/${entry.country}/${entry.city}/${entry.service}`,
   }));
 
+  // Only submit the canonical version of each SEO route. Some older SEO pages
+  // remain the canonical destination until their search intent is reconciled.
+  const seoCityRoutes: SitemapUrlEntry[] = SEO_CITY_ROUTES.flatMap((entry) => {
+    const url = `${baseUrl}/${entry.country}/${entry.city}/${entry.service}`;
+    const canonical = new URL(entry.data.seo.canonical, baseUrl).href;
+    return canonical === url ? [{ url }] : [];
+  });
+
   const allPages = Array.from(
     new Map(
       [
@@ -197,6 +206,7 @@ export async function GET() {
         ...mobileAppCityRoutes,
         ...metaAdsCityRoutes,
         ...ecommerceCityRoutes,
+        ...seoCityRoutes,
       ].map((entry) => [entry.url, entry])
     ).values()
   );
