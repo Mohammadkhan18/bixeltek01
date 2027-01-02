@@ -47,7 +47,7 @@ import { Footer } from "@/sections/Footer";
 
 // Visual Assets
 import heroImg from "@/assets/rn-hero.jpg";
-import overviewImg from "@/assets/rn-overview.webp";
+import overviewImg from "@/img27.png";
 import decisionsImg from "@/assets/rn-controlpanels.webp";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-react-native.jpg";
 

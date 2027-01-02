@@ -44,6 +44,8 @@ import {
 import guerrImg from "@/assets/guerr-case-study-1.jpeg";
 import tumbleImg from "@/assets/tumblewash.jpg";
 import omaImg from "@/assets/omacomputers.com_home_(hd screenshot).png";
+import ecomHeroImg14 from "@/img14.png";
+import ecomWhyImg15 from "@/img15.png";
 
 import TechnologiesSection, {
   TechnologyItem,
@@ -214,11 +216,14 @@ export default function EcommerceDevelopmentPage() {
         visualTagSubtitle="Ecommerce Delivery"
         visualTagTitle="Shopify · WooCommerce · Custom"
         visualBadgeText="Sales & Operations"
-        visualImage={ecommerceHeroPreviewData.image}
+        visualImage={ecomHeroImg14}
       />
 
       {/* 04 Why Choose Us */}
-      <ServiceWhyChoose data={ecommerceWhyChoosePreviewData} />
+      <ServiceWhyChoose
+        data={{ ...ecommerceWhyChoosePreviewData, image: ecomWhyImg15 }}
+        defaultImage={ecomWhyImg15}
+      />
 
       {/* 05 Common Challenges */}
       <ServiceProblemSection

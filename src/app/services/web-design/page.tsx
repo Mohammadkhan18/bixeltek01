@@ -45,9 +45,9 @@ import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA
 import WebDesignDeliveryTimeline from "@/components/WebDesign/preview/WebDesignDeliveryTimeline";
 
 // Assets
-import webdevCorporateImg from "@/assets/webdev-corporate-image.jpg";
+import webdevCorporateImg from "@/img02.png";
 import whyChooseImg from "@/assets/campaign-creators-gMsnXqILjp4-unsplash.jpg";
-import weboverview from '@/assets/webdev-overview.webp'
+import weboverview from "@/img04.png";
 
 // Global Layout & Trust Shell Components
 import { Header } from "@/components/navbar/Header";

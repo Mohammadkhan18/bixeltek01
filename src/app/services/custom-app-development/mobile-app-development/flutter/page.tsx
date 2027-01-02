@@ -47,7 +47,7 @@ import { Footer } from "@/sections/Footer";
 
 // Visual Assets
 import flutterHeroImg from "@/assets/Flutter-App-Development.png";
-import flutterOverviewImg from "@/assets/flutter-app-overview.png";
+import flutterOverviewImg from "@/img26.png";
 import flutterDecisionsImg from "@/assets/flutter-app-development-panels.webp";
 import whyChooseFlutterImg from "@/assets/why-choose-bixeltek-for-flutter-apps.webp";
 

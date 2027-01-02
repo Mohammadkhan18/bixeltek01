@@ -35,7 +35,7 @@ import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
-import heroImg from "@/assets/automation-hero.jpg";
+import heroImg from "@/img29.png";
 import overviewImg from "@/assets/automation-overview.jpg";
 import dashboardImg from "@/assets/dashboard-image.png";
 import postLaunchImg from "@/assets/post-launch-automation.jpg";

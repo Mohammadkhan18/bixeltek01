@@ -82,7 +82,7 @@ import { Footer } from "@/sections/Footer";
 // Local Assets
 import wooHeroImg from "@/assets/woocommerce-industry.webp";
 import storeJourneyImg from "@/assets/Flowers Shop Ecommerce Website.png";
-import wooOverview from '@/assets/woo-overview.jpg'
+import wooOverview from "@/img22.png";
 import wooControlPanel from '@/assets/woo-controlpanel.webp'
 import whyChooseWooImg from "@/assets/why-choose-bixeltek-for-woocommerce.webp";
 import wooPostLaunch from '@/assets/woocommerce-postlaunch.webp'

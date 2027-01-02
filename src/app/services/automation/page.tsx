@@ -37,7 +37,7 @@ import { Header } from "@/components/navbar/Header";
 import ProofPointsBar from "@/components/Home2/ProofPointsBar";
 
 import automateHeroImg from "@/assets/automate-hero.png";
-import overviewImg from "@/assets/automation-overview.jpg";
+import overviewImg from "@/img28.png";
 
 export const metadata: Metadata = {
   title: automateMetadata.title,

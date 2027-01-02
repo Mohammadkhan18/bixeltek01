@@ -53,8 +53,8 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
 // Visual Assets
-import heroVisualImg from "@/assets/web-and-mobile.jpg";
-import overviewVisualImg from "@/assets/web-and-mobile-overview.jpg";
+import heroVisualImg from "@/img19.png";
+import overviewVisualImg from "@/img20.png";
 import approachVisualImg from "@/assets/mobile-app-developer-skills.jpeg";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-app-development.png";
 import webAppImg from "@/assets/dashboard-image.png";

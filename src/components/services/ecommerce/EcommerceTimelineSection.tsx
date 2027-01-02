@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import { ArrowLeftRight, ArrowRight, Clock, PackageCheck } from "lucide-react";
 import Eyebrow from "@/components/pillar/Eyebrow";
@@ -16,6 +17,8 @@ export interface EcommerceTimelineSectionProps {
   h2: string;
   intro: string;
   panels: EcommerceTimelinePanel[];
+  image?: StaticImageData | string;
+  imageAlt?: string;
   supportingLink?: {
     text: string;
     destination: string;
@@ -68,6 +71,8 @@ export default function EcommerceTimelineSection({
   h2,
   intro,
   panels,
+  image,
+  imageAlt = "Ecommerce timelines, inclusions and migrations",
   supportingLink,
 }: EcommerceTimelineSectionProps) {
   const [activeIndex, setActiveIndex] = useState<number>(
@@ -218,6 +223,21 @@ export default function EcommerceTimelineSection({
               })}
             </div>
           </div>
+
+          {/* Optional Visual Showcase */}
+          {image && (
+            <div className="relative z-10 mx-auto mt-12 max-w-4xl overflow-hidden rounded-2xl border border-white/10 bg-[#08080C]/80 p-2 shadow-2xl">
+              <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl">
+                <Image
+                  src={image}
+                  alt={imageAlt}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 896px"
+                />
+              </div>
+            </div>
+          )}
 
           {/* Supporting CTA Link */}
           {supportingLink && (

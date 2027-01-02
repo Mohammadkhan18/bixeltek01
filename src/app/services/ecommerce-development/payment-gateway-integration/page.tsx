@@ -51,9 +51,9 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
 // Visual Assets
-import heroImg from "@/assets/payment-hero.png";
+import heroImg from "@/img24.png";
 import decisionsImg from "@/assets/payment-controlpanels.webp";
-import overviewImg from "@/assets/payment-overview.webp"
+import overviewImg from "@/img25.png";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-payment-gateway-integration.png";
 
 // Icons for Engineering Ecosystem & Final CTA

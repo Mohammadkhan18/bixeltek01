@@ -71,9 +71,9 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
 // Visual Assets
-import wpDashboardImg from "@/assets/wordpress-hero.webp";
+import wpDashboardImg from "@/img09.png";
 import wordpresscontrolpanel from '@/assets/wordpress-controlpanel.png'
-import wpoverview from '@/assets/wordpress-overview.jpg'
+import wpoverview from "@/img10.png";
 import whyChooseWpImg from "@/assets/why-choose-bixeltek-for-wordpress.webp";
 
 

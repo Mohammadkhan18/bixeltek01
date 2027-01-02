@@ -77,9 +77,9 @@ import { Footer } from "@/sections/Footer";
 
 // Visual Assets
 import whyChooseAppImg from "@/assets/why-choose-bixeltek-for-strapi.png";
-import strapiHeroImg from '@/assets/strapi-hero.png'
-import  strapiOverviewImg from '@/assets/strapi-overview.png'
-import strapiControlPanelImg from '@/assets/strapicontrolpanels.png' 
+import strapiHeroImg from "@/img11.png";
+import strapiOverviewImg from "@/img12.png";
+import strapiControlPanelImg from "@/img13.png";
 import uiVisualsImg from "@/assets/shopify-ui-components-visuals.png";
 
 export const metadata: Metadata = {

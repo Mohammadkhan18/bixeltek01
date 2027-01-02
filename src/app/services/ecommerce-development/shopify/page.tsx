@@ -75,7 +75,7 @@ import { Footer } from "@/sections/Footer";
 
 // Local Assets
 import shopifyHeroImg from "@/assets/shopify-industry.webp";
-import storeJourneyImg from "@/assets/shopify-overview.jpg";
+import storeJourneyImg from "@/img18.png";
 import shopifyPanels from '@/assets/shopify-ui-components-visuals.png'
 import whyChooseShopifyImg from "@/assets/why-choose-bixeltek-for-shopify.webp";
 
