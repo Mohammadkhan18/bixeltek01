@@ -196,9 +196,6 @@ export default function AIAutomationPage() {
         visualImage={heroImg}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Architectural Purpose */}
       <ServiceOverviewSection
         id="ai-automation-overview"
@@ -224,6 +221,7 @@ export default function AIAutomationPage() {
       />
 
 
+
       {/* 07 Scope / What We Build */}
       <ServiceScopeSection
         id="ai-automation-scope"
@@ -232,6 +230,7 @@ export default function AIAutomationPage() {
         intro="We build AI steps inside controlled business workflows, connecting language models, document parsers, and CRM systems with explicit human validation rules."
         cards={aiAutomationScope}
         scopeNote="Every engagement is scoped around your existing data sources, business rules, and operational risk boundaries."
+        centerHeader
       />
 
       {/* 08 Key Architectural & Implementation Decisions */}
@@ -254,6 +253,10 @@ export default function AIAutomationPage() {
         }}
       />
 
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
+
       {/* 09 Intelligent Workflow Use Cases */}
       <ServiceUseCaseSection
         id="ai-automation-use-cases"
@@ -267,6 +270,7 @@ export default function AIAutomationPage() {
         }))}
         badgeLabel="Workflow Scenario"
         examplesTitle="Measurable Signals"
+        centerHeader
       />
 
       {/* 11 Delivery Process */}

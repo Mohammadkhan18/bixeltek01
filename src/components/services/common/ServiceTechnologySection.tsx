@@ -33,6 +33,7 @@ export interface TechnologiesSectionProps {
   ctaText?: string;
   ctaButtonText?: string;
   ctaHref?: string;
+  singleLineTitle?: boolean;
 }
 
 /* ---------- Hexagon geometry (sizes come from CSS variables) ---------- */
@@ -227,6 +228,7 @@ export default function TechnologiesSection({
   ctaText = "We work with your existing tools, and can recommend or integrate alternatives that fit your setup.",
   ctaButtonText = "Talk to Our Engineers",
   ctaHref = "#final-cta",
+  singleLineTitle = false,
 }: TechnologiesSectionProps) {
   const count = technologies.length;
   const mid = Math.ceil(count / 2);
@@ -285,11 +287,11 @@ export default function TechnologiesSection({
           </div>
 
           {/* Header */}
-          <div className="relative z-10 max-w-3xl mx-auto text-center mb-8 md:mb-12 px-2">
+          <div className={`relative z-10 ${singleLineTitle ? "max-w-5xl" : "max-w-3xl"} mx-auto text-center mb-8 md:mb-12 px-2`}>
             <div className="text-[11px] md:text-xs font-poppins font-semibold uppercase tracking-wider text-[#670EF7] mb-3">
               {eyebrow}
             </div>
-            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.18] mb-4">
+            <h2 className={`text-2xl md:text-4xl lg:text-5xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.18] mb-4 ${singleLineTitle ? "lg:whitespace-nowrap" : ""}`}>
               {h2}
             </h2>
             <p className="text-sm md:text-base text-gray-600 font-poppins leading-relaxed">

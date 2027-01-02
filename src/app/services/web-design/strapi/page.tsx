@@ -77,9 +77,9 @@ import { Footer } from "@/sections/Footer";
 
 // Visual Assets
 import whyChooseAppImg from "@/assets/why-choose-bixeltek-for-strapi.png";
-import strapiHeroImg from '@/assets/strapi-hero.png'
-import  strapiOverviewImg from '@/assets/strapi-overview.png'
-import strapiControlPanelImg from '@/assets/strapicontrolpanels.png' 
+import strapiHeroImg from "@/img11.png";
+import strapiOverviewImg from "@/img12.png";
+import strapiControlPanelImg from "@/img13.png";
 import uiVisualsImg from "@/assets/shopify-ui-components-visuals.png";
 
 export const metadata: Metadata = {
@@ -202,8 +202,6 @@ export default function StrapiDevelopmentPage() {
         visualTagTitle="Content Models · APIs · Next.js"
       />
 
-      <ClientTrustMarquee />
-
       <ServiceOverviewSection
         id="strapi-overview"
         eyebrow={strapiOverview.eyebrow}
@@ -227,6 +225,7 @@ export default function StrapiDevelopmentPage() {
         emptyStateCtaHref="/case-studies"
       />
 
+
       <ServiceProblemSection
         id="strapi-challenges"
         eyebrow="PROBLEMS WE FIX"
@@ -244,6 +243,9 @@ export default function StrapiDevelopmentPage() {
         intro="Setup, content modelling, Next.js or React frontends, APIs, previews, permissions, integrations, migrations and hosting."
         cards={strapiScope}
       />
+
+      <ClientTrustMarquee />
+
 
       {/* 09 Practical Strapi Use Cases */}
       {strapiUseCases && (

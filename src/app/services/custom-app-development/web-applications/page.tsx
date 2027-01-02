@@ -28,7 +28,7 @@ import {
   ServiceSelectedWork,
   ServiceOverviewSection,
   ServiceSuitabilitySection,
-  ServiceScopeSection,
+
   ServiceContentPanels,
   ServiceProcess,
   ServiceInvestment,
@@ -40,6 +40,7 @@ import {
 
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 import { PillarCapabilities, PillarModalProvider } from "@/components/pillar";
+import WebAppTypesAnimatedSection from "@/components/services/web-applications/WebAppTypesAnimatedSection";
 
 // Global Layout & Trust Components
 import { Header } from "@/components/navbar/Header";
@@ -47,8 +48,8 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
 // Visual Assets
-import webAppHeroImg from "@/assets/web-app-hero.jpg";
-import webAppOverviewImg from "@/assets/web-application-overview.webp";
+import webAppHeroImg from "@/img01.png";
+import webAppOverviewImg from "@/img03.png";
 import webApplicationsControlPanelsImage from "@/assets/web-app-controlpanels.webp";
 import whyChooseAppImg from "@/assets/why-choose-bixeltek-for-app-development.png";
 
@@ -151,9 +152,6 @@ export default function WebApplicationsPage() {
         visualTagTitle="Portals · Dashboards · APIs"
       />
 
-      {/* 02 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 03 What a Web Application Is / Overview */}
       <ServiceOverviewSection
         id="web-app-overview"
@@ -177,6 +175,7 @@ export default function WebApplicationsPage() {
         emptyStateCtaText="See All Case Studies"
         emptyStateCtaHref="/case-studies"
       />
+
 
       {/* 05 Problems a Web App Solves */}
       <PillarModalProvider>
@@ -205,13 +204,17 @@ export default function WebApplicationsPage() {
       </PillarModalProvider>
 
       {/* 06 Application Types / Scope */}
-      <ServiceScopeSection
+      <WebAppTypesAnimatedSection
         id="web-app-scope"
         eyebrow="APPLICATION TYPES & SCOPE"
         h2="Types of Web Applications We Build"
         intro="Portals, internal tools, workflow systems and dashboards."
         cards={webApplicationsScope}
       />
+
+      {/* 02 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 07 Control Panels & Operational Interfaces */}
       <ServiceContentPanels

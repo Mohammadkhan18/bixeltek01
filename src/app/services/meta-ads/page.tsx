@@ -412,9 +412,6 @@ export default function MetaAdsPage() {
         logos={metaHeroLogos}
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
-
       {/* 04 Overview / Commercial Purpose */}
       <ServiceOverviewSection
         id="meta-ads-overview"
@@ -436,6 +433,7 @@ export default function MetaAdsPage() {
         cards={metaAdsChallenges.cards}
         gridCols={3}
       />
+
 
       {/* 06 Campaign Objectives (Interactive Tabbed Selector) */}
       <ServicePlatformSection
@@ -465,6 +463,10 @@ export default function MetaAdsPage() {
         speed={55}
         campaigns={metaShowcaseCampaigns}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
       {/* 07 Management Scope */}
       <ServiceScopeSection
         id={metaAdsScope.id}

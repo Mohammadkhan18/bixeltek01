@@ -21,6 +21,7 @@ export interface AutomationSystemsSectionProps {
   intro?: string;
   cards: AutomationSystemCard[];
   supportingNote?: string;
+  centerHeader?: boolean;
 }
 
 const SYSTEM_ICONS: LucideIcon[] = [
@@ -39,6 +40,7 @@ export default function AutomationSystemsSection({
   intro = "Automation depends on clean data movement between platforms. We integrate CRM records, website forms, ad channels, messaging platforms, operations and custom APIs so your tools work as a single coordinated system.",
   cards,
   supportingNote = "Automation should connect the tools your team already uses rather than creating another isolated system. We focus on reliable data flow and clear boundaries between platforms.",
+  centerHeader = false,
 }: AutomationSystemsSectionProps) {
   return (
     <section
@@ -47,7 +49,7 @@ export default function AutomationSystemsSection({
     >
       <div className="w-full lg:max-w-[90%] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16">
+        <div className={`${centerHeader ? "max-w-4xl mx-auto text-center" : "max-w-3xl"} mb-16`}>
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-poppins font-semibold uppercase tracking-wider mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
             <span>{eyebrow}</span>

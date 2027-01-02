@@ -123,8 +123,6 @@ export default function GrowPillarPage() {
           layers={growCapabilities.map((c) => ({ label: c.label, title: c.title }))}
         />
 
-        <ClientTrustMarquee />
-
         {/* 02. Overview: The Growth Layer */}
         <PillarOverview
           id="overview"
@@ -140,6 +138,7 @@ export default function GrowPillarPage() {
           intro="Verified outcomes from Google Ads, local SEO, and landing page rebuilds across local services and clinics."
           cards={selectedWorkCards}
         />
+
 
         {/* 03. Our Digital Marketing Services */}
         <PillarCapabilities
@@ -195,6 +194,9 @@ export default function GrowPillarPage() {
           ]}
           gridCols={3}
         />
+
+        <ClientTrustMarquee />
+
 
         {/* 05. How We Connect the Customer Journey */}
         <PillarConnected

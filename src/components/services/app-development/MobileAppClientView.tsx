@@ -11,11 +11,8 @@ import {
   ServiceProblemSection,
   ServiceOverviewSection,
   ServiceScopeSection,
-  ServiceInvestment,
-  ServiceContentPanels,
   ServiceProcess,
   ServiceWhyChooseUs,
-  ServicePostLaunchSection,
   ServiceRelatedServices,
   ServiceFAQ,
   ServiceFinalCTA,
@@ -24,6 +21,10 @@ import {
 
 // Dedicated Supporting Components for Structured Content
 import AppSystemsSection from "@/components/services/app-development/AppSystemsSection";
+import MobileAppPricingSection from "@/components/services/app-development/MobileAppPricingSection";
+import MobileAppPostLaunchSection from "@/components/services/app-development/MobileAppPostLaunchSection";
+import EcommerceBuyerExperienceSection from "@/components/services/ecommerce/EcommerceBuyerExperienceSection";
+import { Smartphone } from "lucide-react";
 
 // Layout & Trust Components
 import { Header } from "@/components/navbar/Header";
@@ -109,9 +110,6 @@ export default function MobileAppClientView({
           visualImage={heroImg}
         />
 
-        {/* 04 Client Trust Marquee */}
-        <ClientTrustMarquee />
-
         {/* 05 What Mobile App Development Actually Means */}
         <ServiceOverviewSection
           id="what-it-means"
@@ -138,6 +136,7 @@ export default function MobileAppClientView({
           emptyStateCtaHref="/case-studies"
         />
 
+
         {/* 06 Problems an App Solves */}
         <ServiceProblemSection
           id="when-you-need-an-app"
@@ -158,7 +157,13 @@ export default function MobileAppClientView({
           ctaText="Discuss My App"
           ctaVariant="purple"
           onCtaClick={handleOpenBooking}
+          centerHeader
+          titleClassName="lg:whitespace-nowrap"
         />
+
+        {/* 04 Client Trust Marquee */}
+        <ClientTrustMarquee />
+
 
         <ServiceUseCaseSection
           id="app-types"
@@ -168,6 +173,7 @@ export default function MobileAppClientView({
           cards={useCases}
           badgeLabel="App Type"
           examplesTitle="Common Applications"
+          centerHeader
         />
 
         {/* 10 Systems & Integrations */}
@@ -180,7 +186,7 @@ export default function MobileAppClientView({
         />
 
         {/* 10b How Much Does Mobile App Development Cost? */}
-        <ServiceInvestment
+        <MobileAppPricingSection
           id="investment"
           eyebrow="PRICING"
           h2="How Much Does Mobile App Development Cost?"
@@ -192,16 +198,14 @@ export default function MobileAppClientView({
         />
 
         {/* 11 Mobile Experience */}
-        <ServiceContentPanels
+        <EcommerceBuyerExperienceSection
           id="mobile-experience"
           eyebrow={experienceSection.eyebrow}
           h2={experienceSection.h2}
           intro={experienceSection.intro}
           panels={experienceSection.points}
-          image={experienceImg}
-          imageAlt="Real-world mobile experience and performance considerations"
+          icon={<Smartphone className="h-7 w-7" aria-hidden="true" />}
           supportingNote="Engineered for real mobile ergonomics: one-handed use, background transitions, offline resiliency, and responsive data flows."
-          direction="right"
         />
 
         {/* 12 Our Process (How We Work) */}
@@ -219,13 +223,12 @@ export default function MobileAppClientView({
         />
 
         {/* 16 Post Launch (Beyond the First Release) */}
-        <ServicePostLaunchSection
+        <MobileAppPostLaunchSection
           id="post-launch"
           eyebrow={postLaunch.eyebrow}
           h2={postLaunch.h2}
           intro={postLaunch.intro}
           items={postLaunch.points}
-          image={heroImg}
           ctaText="Discuss My App"
           ctaHref="#plan-project"
         />
@@ -259,6 +262,9 @@ export default function MobileAppClientView({
           eyebrow={finalCta.eyebrow}
           h2={finalCta.h2}
           intro={finalCta.description}
+          sectionSubtitle="Mobile Engineering & Backend Stack"
+          tools={techStack}
+          supportingCopy={finalCta.supportingCopy}
         />
 
         {/* 20 Global Footer */}

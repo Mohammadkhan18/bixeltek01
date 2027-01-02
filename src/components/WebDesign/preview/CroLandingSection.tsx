@@ -12,17 +12,13 @@ import {
   Sparkles,
 } from "lucide-react";
 import { croLandingPageData } from "@/data/service/webdesing";
-import defaultLandingImg from "@/assets/cro-wireframe.webp";
+import defaultLandingImg from "@/img05.png";
 
 export default function CroLandingSection() {
   const { eyebrow, h2, image, description, focusTitle, focusPoints, cta } =
     croLandingPageData;
 
-  // Use the verified landing page asset if placeholder path is in data
-  const displayImage =
-    image?.src && !image.src.startsWith("/images/cro-landing-page")
-      ? image.src
-      : defaultLandingImg;
+  const displayImage = defaultLandingImg;
 
   // Ensure canonical target destination without broken routes
   const targetHref = cta.href || "/services/conversion-rate-optimization";

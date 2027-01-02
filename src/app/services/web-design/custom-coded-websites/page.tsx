@@ -33,9 +33,9 @@ import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import ChooseYourBuildSection from "@/components/services/web-design/ChooseYourBuildSection";
 import { Gauge, Search, Layers, BarChart3, CalendarCheck } from "lucide-react";
 
-import heroImg from "@/assets/web-app-hero.jpg";
-import overviewImg from "@/assets/webdev-overview.webp";
-import controlPanelImg from "@/assets/web-app-controlpanels.webp";
+import heroImg from "@/img06.png";
+import overviewImg from "@/img07.png";
+import controlPanelImg from "@/img08.png";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-webdesign.jpg";
 
 export const metadata: Metadata = {
@@ -103,8 +103,6 @@ export default function CustomCodedWebsitesPage() {
         visualTagTitle="Next.js · React · Headless CMS"
       />
 
-      <ClientTrustMarquee />
-
       {/* 2. What a custom-coded website is */}
       <ServiceOverviewSection
         id="what-is-custom-coded"
@@ -126,6 +124,7 @@ export default function CustomCodedWebsitesPage() {
         cards={customCodedProblems.cards}
         gridCols={3}
       />
+
 
       {/* 4. Custom, hybrid or headless */}
       <ChooseYourBuildSection
@@ -152,6 +151,9 @@ export default function CustomCodedWebsitesPage() {
         emptyStateCtaText="See All Case Studies"
         emptyStateCtaHref="/case-studies"
       />
+
+      <ClientTrustMarquee />
+
 
       {/* 6. How much it costs */}
       <ServiceInvestment

@@ -31,6 +31,7 @@ export interface ServiceProcessProps {
   stages: ProcessStageItem[];
   supportingParagraph?: string;
   variant?: "default" | "wave";
+  titleClassName?: string;
 }
 
 // Default icons by position: Discovery, Architecture, Design, Development, Testing, Launch
@@ -64,6 +65,7 @@ export default function ServiceProcess({
   stages,
   supportingParagraph,
   variant = "default",
+  titleClassName = "",
 }: ServiceProcessProps) {
   const total = stages.length;
 
@@ -197,12 +199,12 @@ export default function ServiceProcess({
     >
       <div className="relative w-full lg:max-w-[90%] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header & Intro */}
-        <div className="max-w-6xl mb-16 mx-auto md:text-center">
+        <div className="max-w-7xl mb-16 mx-auto md:text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-poppins font-semibold uppercase tracking-wider mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
             <span>{eyebrow}</span>
           </div>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.15] mb-5">
+          <h2 className={`text-3xl md:text-4xl lg:text-5xl font-bold font-inter text-[#08080C] tracking-tight leading-[1.15] mb-5 ${titleClassName}`}>
             {h2}
           </h2>
           {intro && (

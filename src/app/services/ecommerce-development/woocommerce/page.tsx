@@ -82,7 +82,7 @@ import { Footer } from "@/sections/Footer";
 // Local Assets
 import wooHeroImg from "@/assets/woocommerce-industry.webp";
 import storeJourneyImg from "@/assets/Flowers Shop Ecommerce Website.png";
-import wooOverview from '@/assets/woo-overview.jpg'
+import wooOverview from "@/img22.png";
 import wooControlPanel from '@/assets/woo-controlpanel.webp'
 import whyChooseWooImg from "@/assets/why-choose-bixeltek-for-woocommerce.webp";
 import wooPostLaunch from '@/assets/woocommerce-postlaunch.webp'
@@ -161,8 +161,6 @@ export default function WooCommerceDevelopmentPage() {
         visualTagTitle="Custom Themes · Integrations · Speed"
       />
 
-      {/* 03 Client Trust Marquee */}
-      <ClientTrustMarquee />
       {/* 05 Overview Section */}
       <ServiceOverviewSection
         id="woocommerce-overview"
@@ -203,6 +201,10 @@ export default function WooCommerceDevelopmentPage() {
         intro="Store builds, theme work, catalogue setup, payments and shipping, integrations, speed fixes and migrations."
         cards={woocommerceCapabilities}
       />
+
+      {/* 03 Client Trust Marquee */}
+      <ClientTrustMarquee />
+
 
       {/* 09 Practical WooCommerce Use Cases */}
       {woocommerceUseCases && (

@@ -60,6 +60,7 @@ export interface ServiceIndustryCarouselProps {
   cardColors?: string[];
   className?: string;
   formAnchor?: string;
+  singleLineTitle?: boolean;
 }
 
 /* -------------------------------- component -------------------------------- */
@@ -74,6 +75,7 @@ export default function ServiceIndustryCarousel({
   cardColors = DEFAULT_INDUSTRY_CARD_COLORS,
   className = "",
   formAnchor,
+  singleLineTitle = false,
 }: ServiceIndustryCarouselProps) {
   const resolvedEyebrow = eyebrow || data?.eyebrow || "INDUSTRY EXPERTISE";
   const resolvedH2 = h2 || data?.h2 || "Tailored for Your Business Model";
@@ -146,14 +148,14 @@ export default function ServiceIndustryCarousel({
       className={`scroll-mt-24 relative w-full py-20 md:py-24 lg:py-28 bg-white text-[#08080C] overflow-hidden border-t border-b border-neutral-200 ${className}`}
     >
       {/* ===== Header ===== */}
-      <div className="max-w-5xl mx-auto px-6 text-center mb-14 md:mb-16">
+      <div className={`${singleLineTitle ? "max-w-6xl" : "max-w-5xl"} mx-auto px-6 text-center mb-14 md:mb-16`}>
         {resolvedEyebrow && (
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-poppins font-semibold uppercase tracking-wider mb-5">
             <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
             <span>{resolvedEyebrow}</span>
           </div>
         )}
-        <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold font-inter text-[#08080C] tracking-tight leading-[1.12] mb-5">
+        <h2 className={`text-3xl md:text-4xl lg:text-5xl font-extrabold font-inter text-[#08080C] tracking-tight leading-[1.12] mb-5 ${singleLineTitle ? "lg:whitespace-nowrap" : ""}`}>
           {resolvedH2}
         </h2>
         {resolvedIntro && (
